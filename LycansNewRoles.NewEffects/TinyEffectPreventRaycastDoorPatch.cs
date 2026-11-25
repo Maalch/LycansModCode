@@ -12,10 +12,11 @@ internal class TinyEffectPreventRaycastDoorPatch
 		//IL_0003: Unknown result type (might be due to invalid IL or missing references)
 		//IL_000f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_001c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0029: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.Ref);
-			if (NetworkBool.op_Implicit(player.Tiny) || NetworkBool.op_Implicit(player.Phasing))
+			if (NetworkBool.op_Implicit(player.Tiny) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Polymorph))
 			{
 				__result = false;
 				return false;

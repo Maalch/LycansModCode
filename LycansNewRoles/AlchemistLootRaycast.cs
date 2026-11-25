@@ -14,13 +14,14 @@ internal class AlchemistLootRaycast
 		//IL_0003: Unknown result type (might be due to invalid IL or missing references)
 		//IL_000f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_001c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0039: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0029: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0046: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0095: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0053: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00a2: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.Ref);
-			if (NetworkBool.op_Implicit(player.Tiny) || NetworkBool.op_Implicit(player.Phasing))
+			if (NetworkBool.op_Implicit(player.Tiny) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Polymorph))
 			{
 				__result = false;
 				return false;

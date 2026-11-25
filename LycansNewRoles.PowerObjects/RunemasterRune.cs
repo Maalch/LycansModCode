@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.Linq;
 using System.Runtime.CompilerServices;
 using Fusion;
+using HarmonyLib;
 using UnityEngine;
 using UnityEngine.Scripting;
 
@@ -152,9 +153,31 @@ public class RunemasterRune : NetworkBehaviour
 			}
 			((SimulationBehaviour)this).Runner.Despawn(((Component)this).GetComponent<NetworkObject>(), false);
 		}
-		else if (((SimulationBehaviour)this).Runner.IsServer && _checkWatch.ElapsedMilliseconds >= 250 && _creatorCustom.PrimaryRolePowerCurrentMaterials >= _creatorCustom.PowerMaterialsInfo.RequiredMaterials)
+		else
 		{
-			PlayerCustom playerCustom = PlayerCustomRegistry.AllPlayers.FirstOrDefault((PlayerCustom o) => NetworkBool.op_Implicit(o.PlayerController.IsWolf) && Vector3.Distance(((Component)o.PlayerController).transform.position, ((Component)this).transform.position) <= 4f);
+			if (!((SimulationBehaviour)this).Runner.IsServer || _checkWatch.ElapsedMilliseconds < 250 || _creatorCustom.PrimaryRolePowerCurrentMaterials < _creatorCustom.PowerMaterialsInfo.RequiredMaterials)
+			{
+				return;
+			}
+			PlayerCustom playerCustom = PlayerCustomRegistry.AllPlayers.FirstOrDefault(delegate(PlayerCustom o)
+			{
+				//IL_0006: Unknown result type (might be due to invalid IL or missing references)
+				//IL_001d: Unknown result type (might be due to invalid IL or missing references)
+				//IL_0028: Unknown result type (might be due to invalid IL or missing references)
+				//IL_004f: Unknown result type (might be due to invalid IL or missing references)
+				//IL_0054: Unknown result type (might be due to invalid IL or missing references)
+				int result;
+				if (NetworkBool.op_Implicit(o.PlayerController.IsWolf) && Vector3.Distance(((Component)o.PlayerController).transform.position, ((Component)this).transform.position) <= 4f)
+				{
+					TickTimer value = Traverse.Create((object)o.PlayerController).Property<TickTimer>("WolfDelay", (object[])null).Value;
+					result = ((!((TickTimer)(ref value)).IsRunning) ? 1 : 0);
+				}
+				else
+				{
+					result = 0;
+				}
+				return (byte)result != 0;
+			});
 			if ((Object)(object)playerCustom != (Object)null)
 			{
 				PlayerCustom.ApplyEffectToPlayer(playerCustom.PlayerController, "LycansNewRoles.EffectDetected", ((SimulationBehaviour)this).Runner, 1f, 5f);

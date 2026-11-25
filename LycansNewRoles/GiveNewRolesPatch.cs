@@ -1005,7 +1005,7 @@ internal class GiveNewRolesPatch
 				}
 				foreach (PlayerCustom item12 in PlayerCustomRegistry.Where((PlayerCustom o) => NetworkBool.op_Implicit(o.DeceiverTrickThisMeeting) && !NetworkBool.op_Implicit(o.PlayerController.IsDead)))
 				{
-					List<string> list = new List<string> { "LycansNewRoles.EffectConfused", "Paranoia", "Mute" };
+					List<string> list = new List<string> { "LycansNewRoles.EffectConfused", "Paranoia", "Polymorph" };
 					string text = CollectionsUtil.Grab<string>(list, 1).First();
 					switch (text)
 					{
@@ -1021,9 +1021,9 @@ internal class GiveNewRolesPatch
 						}
 						break;
 					}
-					case "Mute":
+					case "Polymorph":
 					{
-						Effect val = EffectManager.GetEffects().FirstOrDefault((Effect o) => o is MuteEffect);
+						Effect val = EffectManager.GetEffects().FirstOrDefault((Effect o) => o is PolymorphEffect);
 						if ((Object)(object)val != (Object)null)
 						{
 							PlayerCustom.ApplyEffectToPlayer(item12.PlayerController, val, ((SimulationBehaviour)gameState).Runner, 1f, 3600f);

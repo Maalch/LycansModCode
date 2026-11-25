@@ -117,6 +117,8 @@ public static class BalancingValues
 
 	public const float EffectDurationPotionImmune = 80f;
 
+	public const float EffectDurationPotionPolymorph = 60f;
+
 	public const float EffectModifiedDurationFlatulence = 75f;
 
 	public const float EffectModifiedDurationGlowing = 90f;
@@ -458,7 +460,7 @@ public static class BalancingValues
 
 	public const float RitualistChargePerSecondRange = 25f;
 
-	public const float RitualistMuteDuration = 45f;
+	public const float RitualistPolymorphDuration = 10f;
 
 	public const float RitualistDeafDuration = 15f;
 
@@ -1418,6 +1420,10 @@ public static class BalancingValues
 
 	public const float ConfusionMovementSpeedMultiplier = 0.9f;
 
+	public const float PolymorphMovementSpeedMultiplierHuman = 1.15f;
+
+	public const float PolymorphMovementSpeedMultiplierWolf = 0.4f;
+
 	public const float EnduranceHungerMultiplier = 0.2f;
 
 	public const float ResilienceEffectsDurationMultiplier = 0.5f;
@@ -1514,7 +1520,7 @@ public static class BalancingValues
 
 	public const float RadarAreaOnHumans = 15f;
 
-	public const float RadarAreaOnWolves = 40f;
+	public const float RadarAreaOnWolves = 30f;
 
 	public const float SleepingGasPrepareTime = 4f;
 
@@ -1743,6 +1749,14 @@ public static class BalancingValues
 				Duration = 3f,
 				Ponderation = 1
 			}
+		},
+		{
+			AccessorySpellbook.PossibleEffects.Polymorph,
+			new AccessorySpellbook.SpellbookEffectDetails
+			{
+				Duration = 15f,
+				Ponderation = 2
+			}
 		}
 	};
 
@@ -1857,6 +1871,14 @@ public static class BalancingValues
 			new AccessorySpellbook.SpellbookEffectDetails
 			{
 				Duration = 15f,
+				Ponderation = 2
+			}
+		},
+		{
+			AccessorySpellbook.PossibleEffects.Polymorph,
+			new AccessorySpellbook.SpellbookEffectDetails
+			{
+				Duration = 10f,
 				Ponderation = 2
 			}
 		}
@@ -2313,6 +2335,10 @@ public static class BalancingValues
 		{
 			return null;
 		}
+		if (effect is PolymorphEffect)
+		{
+			return null;
+		}
 		return null;
 	}
 
@@ -2391,6 +2417,10 @@ public static class BalancingValues
 			return 10;
 		}
 		if (effect is ConfusedEffect)
+		{
+			return 10;
+		}
+		if (effect is PolymorphEffect)
 		{
 			return 10;
 		}
@@ -2492,6 +2522,10 @@ public static class BalancingValues
 			return null;
 		}
 		if (effect is ConfusedEffect)
+		{
+			return null;
+		}
+		if (effect is PolymorphEffect)
 		{
 			return null;
 		}
@@ -2749,6 +2783,10 @@ public static class BalancingValues
 		{
 			return new ModifiedEffectData(23, 75, 15f, null);
 		}
+		if (effect is PolymorphEffect)
+		{
+			return new ModifiedEffectData(25, 75, 15f, 15f);
+		}
 		return new ModifiedEffectData(99, 60, null, null);
 	}
 
@@ -2979,11 +3017,15 @@ public static class BalancingValues
 																				{
 																					if (!(effect is MuteEffect))
 																					{
-																						if (effect is ConfusedEffect)
+																						if (!(effect is ConfusedEffect))
 																						{
-																							return 2;
+																							if (effect is PolymorphEffect)
+																							{
+																								return 2;
+																							}
+																							return 0;
 																						}
-																						return 0;
+																						return 2;
 																					}
 																					return 2;
 																				}
@@ -3068,11 +3110,15 @@ public static class BalancingValues
 																				{
 																					if (!(effect is MuteEffect))
 																					{
-																						if (effect is ConfusedEffect)
+																						if (!(effect is ConfusedEffect))
 																						{
-																							return 2;
+																							if (effect is PolymorphEffect)
+																							{
+																								return 2;
+																							}
+																							return 1;
 																						}
-																						return 1;
+																						return 2;
 																					}
 																					return 2;
 																				}

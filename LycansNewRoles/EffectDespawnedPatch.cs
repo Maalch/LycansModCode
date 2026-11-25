@@ -70,7 +70,19 @@ internal class EffectDespawnedPatch
 		}
 		if (!(__instance is SprintEffect) && !(__instance is DisorientedEffect) && !(__instance is DiseasedEffect) && !(__instance is WoundedEffect) && !(__instance is EmpoweredEffect) && !(__instance is NauseatedEffect) && !(__instance is PanicEffect) && !(__instance is FleeingEffect) && !(__instance is SleepyEffect) && !(__instance is PortalEffect) && !(__instance is EscapingEffect) && !(__instance is TenacityEffect) && !(__instance is HubrisEffect) && !(__instance is SneakyEffect) && !(__instance is StrenghtenedEffect))
 		{
-			if (__instance is BurningEffect || __instance is PurifierBurnEffect || __instance is SanctuaryEffect)
+			if (!(__instance is BurningEffect) && !(__instance is PurifierBurnEffect) && !(__instance is SanctuaryEffect))
+			{
+				if (__instance is PolymorphEffect)
+				{
+					player.UpdateMoveSpeed();
+					player.UpdateVisibility();
+					if (player.IsCurrentlyPlayedOrObserved)
+					{
+						player.PlayerController.UpdateCameraAnchorOffset();
+					}
+				}
+			}
+			else
 			{
 				player.UpdateMoveSpeed();
 				player.UpdateVisibility();

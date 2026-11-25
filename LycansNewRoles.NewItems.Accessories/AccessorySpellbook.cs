@@ -34,7 +34,8 @@ public class AccessorySpellbook : Accessory
 		Satiated,
 		Camouflage,
 		TransformWolf,
-		WolfIllusion
+		WolfIllusion,
+		Polymorph
 	}
 
 	public class SpellbookEffectDetails
@@ -194,25 +195,25 @@ public class AccessorySpellbook : Accessory
 	{
 		//IL_0002: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0087: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03f7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0412: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0422: Unknown result type (might be due to invalid IL or missing references)
-		//IL_05b6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_05c1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04ea: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04f5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04ff: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0504: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0509: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0518: Unknown result type (might be due to invalid IL or missing references)
-		//IL_051d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0529: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03fb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0416: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0426: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05d9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05e4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04ee: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04f9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0503: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0508: Unknown result type (might be due to invalid IL or missing references)
+		//IL_050d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_051c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0521: Unknown result type (might be due to invalid IL or missing references)
 		//IL_052d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0537: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0553: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0569: Expected O, but got Unknown
-		//IL_0574: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0595: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0531: Unknown result type (might be due to invalid IL or missing references)
+		//IL_053b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0557: Unknown result type (might be due to invalid IL or missing references)
+		//IL_056d: Expected O, but got Unknown
+		//IL_0578: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0599: Unknown result type (might be due to invalid IL or missing references)
 		Dictionary<PossibleEffects, SpellbookEffectDetails> dictionary = (NetworkBool.op_Implicit(targetPlayer.IsWolf) ? BalancingValues.SpellbookPossibleEffectsAndDurationsOnWolves : BalancingValues.SpellbookPossibleEffectsAndDurationsOnHumans);
 		List<PossibleEffects> list = new List<PossibleEffects>();
 		foreach (KeyValuePair<PossibleEffects, SpellbookEffectDetails> item in dictionary)
@@ -316,6 +317,9 @@ public class AccessorySpellbook : Accessory
 			((Component)val).GetComponent<WolfIllusion>().SetCreatorRef(targetPlayer.Ref);
 			break;
 		}
+		case PossibleEffects.Polymorph:
+			PlayerCustom.ApplyEffectToPlayer(targetPlayer, "LycansNewRoles.EffectPolymorph", runner, 1f, spellbookEffectDetails.Duration);
+			break;
 		}
 		PlayerCustom.Rpc_Effect_On_Player(runner, targetPlayerCustom.Index, 1);
 		GameManager.Rpc_BroadcastFollowSound(runner, NetworkString<_16>.op_Implicit("SUCCESS_SHOT"), ((Component)targetPlayer).transform.position, 15f, 0.5f);

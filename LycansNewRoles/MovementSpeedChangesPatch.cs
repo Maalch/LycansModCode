@@ -152,19 +152,18 @@ internal class MovementSpeedChangesPatch
 		//IL_09eb: Unknown result type (might be due to invalid IL or missing references)
 		//IL_08f8: Unknown result type (might be due to invalid IL or missing references)
 		//IL_08fa: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e2d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e32: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e37: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e7b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e7d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e95: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e26: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0b54: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0af2: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0af7: Unknown result type (might be due to invalid IL or missing references)
 		//IL_09fe: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e3a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0dfa: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0b71: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0b76: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e5a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e5c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e6d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0d6e: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0d73: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0d77: Unknown result type (might be due to invalid IL or missing references)
@@ -176,17 +175,13 @@ internal class MovementSpeedChangesPatch
 		//IL_0b97: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0b99: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0b18: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ee0: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ee2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0eee: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e79: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e7f: Invalid comparison between Unknown and I4
 		//IL_0db0: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0db5: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bc4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bc6: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bcb: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1333: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f06: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f0b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bf6: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bfb: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0c06: Unknown result type (might be due to invalid IL or missing references)
@@ -195,25 +190,31 @@ internal class MovementSpeedChangesPatch
 		//IL_0c2d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0be2: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0be4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12b9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12be: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12c2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12d4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12d9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12dd: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f1e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f20: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f2c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f2e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f13: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f15: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f21: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e96: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e9b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ea0: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0dd6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12f1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12f6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1366: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f39: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f3e: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0de3: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0de5: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0c61: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0fed: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1312: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1007: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12ec: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12f1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12f5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1307: Unknown result type (might be due to invalid IL or missing references)
+		//IL_130c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1310: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f51: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f53: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f5f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f61: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1324: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1329: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0c88: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0c8f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0c9a: Unknown result type (might be due to invalid IL or missing references)
@@ -221,33 +222,36 @@ internal class MovementSpeedChangesPatch
 		//IL_0ca6: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0cab: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0d23: Unknown result type (might be due to invalid IL or missing references)
-		//IL_131f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1321: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1025: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1018: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1031: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1033: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1038: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1020: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1345: Unknown result type (might be due to invalid IL or missing references)
+		//IL_103a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1352: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1354: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1058: Unknown result type (might be due to invalid IL or missing references)
+		//IL_104b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1064: Unknown result type (might be due to invalid IL or missing references)
 		//IL_1066: Unknown result type (might be due to invalid IL or missing references)
 		//IL_106b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1076: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1082: Unknown result type (might be due to invalid IL or missing references)
-		//IL_108c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_109d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1052: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1054: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1102: Unknown result type (might be due to invalid IL or missing references)
-		//IL_113a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_115c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1293: Unknown result type (might be due to invalid IL or missing references)
-		//IL_129a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1179: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1180: Unknown result type (might be due to invalid IL or missing references)
-		//IL_118b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1192: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1197: Unknown result type (might be due to invalid IL or missing references)
-		//IL_119c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1208: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1099: Unknown result type (might be due to invalid IL or missing references)
+		//IL_109e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10a9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10b5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10bf: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10d0: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1085: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1087: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1135: Unknown result type (might be due to invalid IL or missing references)
+		//IL_116d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_118f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12c6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12cd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11ac: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11b3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11be: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11c5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11ca: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11cf: Unknown result type (might be due to invalid IL or missing references)
+		//IL_123b: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			PlayerController value = Traverse.Create((object)__instance).Field<PlayerController>("_playerController").Value;
@@ -552,25 +556,28 @@ internal class MovementSpeedChangesPatch
 			}
 			if (((NetworkBehaviour)__instance).GetInput<NetworkInputData>(ref val3))
 			{
-				NetworkButtons pressed2 = ((NetworkButtons)(ref val3.buttons)).GetPressed(__instance.ButtonsPrevious);
-				bool flag = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.PrimaryInteract);
-				bool flag2 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.SecondaryInteract);
-				bool flag3 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.PrimaryAction);
-				bool flag4 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.SecondaryAction);
-				bool flag5 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.Item);
+				bool flag = !NetworkBool.op_Implicit(player.Polymorph) && ((NetworkButtons)(ref val3.buttons)).WasPressed<Buttons>(__instance.ButtonsPrevious, Buttons.Crouch);
 				Traverse.Create((object)__instance).Field<bool>("_sprinting").Value = NetworkBool.op_Implicit(val3.sprinting);
-				bool flag6 = ((NetworkButtons)(ref val3.buttons)).WasPressed<Buttons>(__instance.ButtonsPrevious, Buttons.Crouch);
-				if (flag || flag2)
+				if (!NetworkBool.op_Implicit(player.Polymorph) || (int)GameManager.LocalGameState == 4)
 				{
-					value.InteractInput(flag);
-				}
-				if (flag3 || flag4)
-				{
-					value.ActionInput(flag3);
-				}
-				if (flag5)
-				{
-					value.UseItem();
+					NetworkButtons pressed2 = ((NetworkButtons)(ref val3.buttons)).GetPressed(__instance.ButtonsPrevious);
+					bool flag2 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.PrimaryInteract);
+					bool flag3 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.SecondaryInteract);
+					bool flag4 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.PrimaryAction);
+					bool flag5 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.SecondaryAction);
+					bool flag6 = ((NetworkButtons)(ref pressed2)).IsSet<Buttons>(Buttons.Item);
+					if (flag2 || flag3)
+					{
+						value.InteractInput(flag2);
+					}
+					if (flag4 || flag5)
+					{
+						value.ActionInput(flag4);
+					}
+					if (flag6)
+					{
+						value.UseItem();
+					}
 				}
 				__instance.ButtonsPrevious = val3.buttons;
 				if (!NetworkBool.op_Implicit(value.IsDead))
@@ -591,7 +598,7 @@ internal class MovementSpeedChangesPatch
 							{
 								Traverse.Create((object)__instance).Field<bool>("_sprinting").Value = false;
 							}
-							Traverse.Create((object)__instance).Method("UpdateMovementAction", new List<Type> { typeof(bool) }.ToArray(), (object[])null).GetValue(new object[1] { flag6 });
+							Traverse.Create((object)__instance).Method("UpdateMovementAction", new List<Type> { typeof(bool) }.ToArray(), (object[])null).GetValue(new object[1] { flag });
 						}
 						if (NetworkBool.op_Implicit(value.IsClimbing))
 						{

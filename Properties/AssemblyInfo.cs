@@ -8,7 +8,7 @@ using System.Security.Permissions;
 [assembly: AssemblyCompany("LycansNewRoles")]
 [assembly: AssemblyConfiguration("Debug")]
 [assembly: AssemblyFileVersion("1.0.0.0")]
-[assembly: AssemblyInformationalVersion("1.0.0+1ef7e153c57e094840ffa3a3d8a763dfe40523f2")]
+[assembly: AssemblyInformationalVersion("1.0.0+e4e0de56339e36272c402c05350015d7d4b19753")]
 [assembly: AssemblyProduct("My first plugin")]
 [assembly: AssemblyTitle("LycansNewRoles")]
 [assembly: AssemblyVersion("1.0.0.0")]

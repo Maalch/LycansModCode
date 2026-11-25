@@ -200,275 +200,275 @@ public class PlayerCustom : NetworkBehaviour
 
 		public static Func<PlayerPrimaryRolePower, bool> _003C_003E9__93_0;
 
-		public static Predicate<PlayerCustom> _003C_003E9__568_0;
+		public static Predicate<PlayerCustom> _003C_003E9__572_0;
 
-		public static Predicate<HauntedEffect.HauntedPossibleEffect> _003C_003E9__571_0;
+		public static Predicate<HauntedEffect.HauntedPossibleEffect> _003C_003E9__575_0;
 
-		public static Predicate<HauntedEffect.HauntedPossibleEffect> _003C_003E9__571_1;
+		public static Predicate<HauntedEffect.HauntedPossibleEffect> _003C_003E9__575_1;
 
-		public static Func<Effect, bool> _003C_003E9__571_2;
+		public static Func<Effect, bool> _003C_003E9__575_2;
 
-		public static Func<Effect, bool> _003C_003E9__571_3;
+		public static Func<Effect, bool> _003C_003E9__575_3;
 
-		public static Func<Effect, bool> _003C_003E9__571_4;
+		public static Func<Effect, bool> _003C_003E9__575_4;
 
-		public static Func<Effect, bool> _003C_003E9__571_5;
+		public static Func<Effect, bool> _003C_003E9__575_5;
 
-		public static Predicate<ChaosEffect.ChaosPossibleEffect> _003C_003E9__571_7;
+		public static Predicate<ChaosEffect.ChaosPossibleEffect> _003C_003E9__575_7;
 
-		public static Func<Door, bool> _003C_003E9__571_11;
+		public static Func<Door, bool> _003C_003E9__575_11;
 
-		public static Predicate<ChaosEffect.ChaosPossibleEffect> _003C_003E9__571_9;
+		public static Predicate<ChaosEffect.ChaosPossibleEffect> _003C_003E9__575_9;
 
-		public static Func<Door, bool> _003C_003E9__571_12;
+		public static Func<Door, bool> _003C_003E9__575_12;
 
-		public static Predicate<ChaosEffect.ChaosPossibleEffect> _003C_003E9__571_10;
+		public static Predicate<ChaosEffect.ChaosPossibleEffect> _003C_003E9__575_10;
 
-		public static Func<Item, bool> _003C_003E9__571_13;
+		public static Func<Item, bool> _003C_003E9__575_13;
 
-		public static Func<Door, bool> _003C_003E9__571_14;
+		public static Func<Door, bool> _003C_003E9__575_14;
 
-		public static Func<Door, bool> _003C_003E9__571_15;
+		public static Func<Door, bool> _003C_003E9__575_15;
 
-		public static Func<Item, bool> _003C_003E9__571_16;
+		public static Func<Item, bool> _003C_003E9__575_16;
 
-		public static Func<Effect, bool> _003C_003E9__571_20;
+		public static Func<Effect, bool> _003C_003E9__575_20;
 
-		public static Predicate<PlayerCustom> _003C_003E9__571_22;
+		public static Predicate<PlayerCustom> _003C_003E9__575_22;
 
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__571_23;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__575_23;
 
-		public static Predicate<PlayerCustom> _003C_003E9__571_24;
+		public static Predicate<PlayerCustom> _003C_003E9__575_24;
 
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__571_25;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__575_25;
 
-		public static Predicate<PlayerCustom> _003C_003E9__571_26;
+		public static Predicate<PlayerCustom> _003C_003E9__575_26;
 
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__571_27;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__575_27;
 
-		public static Predicate<PlayerCustom> _003C_003E9__571_28;
+		public static Predicate<PlayerCustom> _003C_003E9__575_28;
 
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__571_29;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__575_29;
 
-		public static Predicate<PlayerCustom> _003C_003E9__571_30;
+		public static Predicate<PlayerCustom> _003C_003E9__575_30;
 
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__571_31;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__575_31;
 
-		public static Func<PlayerRef, bool> _003C_003E9__571_33;
+		public static Func<PlayerRef, bool> _003C_003E9__575_33;
 
-		public static Func<Effect, Effect> _003C_003E9__578_0;
+		public static Func<Effect, Effect> _003C_003E9__582_0;
 
-		public static Func<Item, bool> _003C_003E9__578_3;
+		public static Func<Item, bool> _003C_003E9__582_3;
 
-		public static Func<Item, bool> _003C_003E9__578_4;
+		public static Func<Item, bool> _003C_003E9__582_4;
 
-		public static Func<Item, bool> _003C_003E9__579_0;
+		public static Func<Item, bool> _003C_003E9__583_0;
 
-		public static Func<Item, bool> _003C_003E9__579_1;
+		public static Func<Item, bool> _003C_003E9__583_1;
 
-		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__591_0;
+		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__595_0;
 
-		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__591_1;
+		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__595_1;
 
-		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__591_2;
+		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__595_2;
 
-		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__591_3;
+		public static Predicate<PlayerDetectiveIntel.PlayerDetectiveIntelType> _003C_003E9__595_3;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_16;
+		public static Predicate<PlayerCustom> _003C_003E9__595_16;
 
-		public static Predicate<PlayerController> _003C_003E9__591_17;
+		public static Predicate<PlayerController> _003C_003E9__595_17;
 
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__591_18;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__595_18;
 
-		public static Func<PlayerCustom, bool> _003C_003E9__591_20;
+		public static Func<PlayerCustom, bool> _003C_003E9__595_20;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_7;
+		public static Predicate<PlayerCustom> _003C_003E9__595_7;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_8;
+		public static Predicate<PlayerCustom> _003C_003E9__595_8;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_9;
+		public static Predicate<PlayerCustom> _003C_003E9__595_9;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_10;
+		public static Predicate<PlayerCustom> _003C_003E9__595_10;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_12;
+		public static Predicate<PlayerCustom> _003C_003E9__595_12;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_13;
+		public static Predicate<PlayerCustom> _003C_003E9__595_13;
 
-		public static Predicate<PlayerCustom> _003C_003E9__591_14;
+		public static Predicate<PlayerCustom> _003C_003E9__595_14;
 
-		public static Func<Effect, bool> _003C_003E9__598_9;
+		public static Func<Effect, bool> _003C_003E9__602_9;
 
-		public static Func<Item, bool> _003C_003E9__598_3;
-
-		public static Func<Item, bool> _003C_003E9__598_10;
-
-		public static Func<Effect, bool> _003C_003E9__598_11;
-
-		public static Func<PlayerCustom, bool> _003C_003E9__598_12;
-
-		public static OnBeforeSpawned _003C_003E9__600_5;
-
-		public static Func<Effect, bool> _003C_003E9__600_7;
-
-		public static Func<Effect, bool> _003C_003E9__600_8;
-
-		public static Func<Effect, bool> _003C_003E9__600_9;
-
-		public static Func<Effect, bool> _003C_003E9__600_10;
-
-		public static Func<PlayerCustom, PlayerRef> _003C_003E9__602_1;
-
-		public static Predicate<PlayerController> _003C_003E9__602_2;
-
-		public static Func<Item, bool> _003C_003E9__602_4;
-
-		public static Func<Item, bool> _003C_003E9__602_8;
-
-		public static Func<Item, bool> _003C_003E9__602_9;
+		public static Func<Item, bool> _003C_003E9__602_3;
 
 		public static Func<Item, bool> _003C_003E9__602_10;
 
-		public static Func<Item, bool> _003C_003E9__602_11;
+		public static Func<Effect, bool> _003C_003E9__602_11;
 
-		public static Func<Item, bool> _003C_003E9__602_12;
+		public static Func<PlayerCustom, bool> _003C_003E9__602_12;
 
-		public static Func<Item, bool> _003C_003E9__602_13;
+		public static OnBeforeSpawned _003C_003E9__604_5;
 
-		public static Func<Item, bool> _003C_003E9__602_14;
+		public static Func<Effect, bool> _003C_003E9__604_7;
 
-		public static Func<Item, bool> _003C_003E9__602_15;
+		public static Func<Effect, bool> _003C_003E9__604_8;
 
-		public static Func<Item, bool> _003C_003E9__602_16;
+		public static Func<Effect, bool> _003C_003E9__604_9;
 
-		public static Func<Effect, bool> _003C_003E9__603_5;
+		public static Func<Effect, bool> _003C_003E9__604_10;
 
-		public static Func<Effect, bool> _003C_003E9__603_6;
+		public static Func<PlayerCustom, PlayerRef> _003C_003E9__606_1;
 
-		public static Predicate<PlayerCustom> _003C_003E9__605_0;
+		public static Predicate<PlayerController> _003C_003E9__606_2;
 
-		public static Predicate<PlayerCustom> _003C_003E9__605_1;
+		public static Func<Item, bool> _003C_003E9__606_4;
+
+		public static Func<Item, bool> _003C_003E9__606_8;
+
+		public static Func<Item, bool> _003C_003E9__606_9;
+
+		public static Func<Item, bool> _003C_003E9__606_10;
+
+		public static Func<Item, bool> _003C_003E9__606_11;
+
+		public static Func<Item, bool> _003C_003E9__606_12;
+
+		public static Func<Item, bool> _003C_003E9__606_13;
+
+		public static Func<Item, bool> _003C_003E9__606_14;
+
+		public static Func<Item, bool> _003C_003E9__606_15;
+
+		public static Func<Item, bool> _003C_003E9__606_16;
+
+		public static Func<Effect, bool> _003C_003E9__607_5;
+
+		public static Func<Effect, bool> _003C_003E9__607_6;
 
 		public static Predicate<PlayerCustom> _003C_003E9__609_0;
 
-		public static Predicate<PlayerController> _003C_003E9__609_1;
+		public static Predicate<PlayerCustom> _003C_003E9__609_1;
 
-		public static Func<Effect, bool> _003C_003E9__609_4;
+		public static Predicate<PlayerCustom> _003C_003E9__613_0;
 
-		public static Func<Teleporter, bool> _003C_003E9__609_5;
+		public static Predicate<PlayerController> _003C_003E9__613_1;
 
-		public static Predicate<PlayerCustom> _003C_003E9__609_6;
+		public static Func<Effect, bool> _003C_003E9__613_4;
 
-		public static Func<Effect, bool> _003C_003E9__624_0;
+		public static Func<Teleporter, bool> _003C_003E9__613_5;
 
-		public static Func<Effect, bool> _003C_003E9__627_0;
+		public static Predicate<PlayerCustom> _003C_003E9__613_6;
 
-		public static Predicate<PlayerCustom> _003C_003E9__641_0;
+		public static Func<Effect, bool> _003C_003E9__628_0;
 
-		public static Predicate<PlayerCustom> _003C_003E9__644_0;
+		public static Func<Effect, bool> _003C_003E9__631_0;
 
-		public static Func<Effect, bool> _003C_003E9__645_0;
+		public static Predicate<PlayerCustom> _003C_003E9__645_0;
 
-		public static Func<Effect, bool> _003C_003E9__654_0;
+		public static Predicate<PlayerCustom> _003C_003E9__648_0;
 
-		public static Func<Effect, bool> _003C_003E9__656_0;
+		public static Func<Effect, bool> _003C_003E9__649_0;
 
 		public static Func<Effect, bool> _003C_003E9__658_0;
 
-		public static Predicate<PlayerCustom> _003C_003E9__668_0;
+		public static Func<Effect, bool> _003C_003E9__660_0;
 
-		public static Func<Effect, bool> _003C_003E9__686_0;
+		public static Func<Effect, bool> _003C_003E9__662_0;
 
-		public static Func<Effect, bool> _003C_003E9__688_1;
+		public static Predicate<PlayerCustom> _003C_003E9__672_0;
 
-		public static Func<Effect, bool> _003C_003E9__688_0;
+		public static Func<Effect, bool> _003C_003E9__690_0;
 
-		public static Func<Effect, bool> _003C_003E9__691_0;
+		public static Func<Effect, bool> _003C_003E9__692_1;
 
-		public static Predicate<PlayerCustom> _003C_003E9__691_1;
+		public static Func<Effect, bool> _003C_003E9__692_0;
 
-		public static Func<Effect, bool> _003C_003E9__694_0;
+		public static Func<Effect, bool> _003C_003E9__695_0;
 
-		public static Func<Effect, bool> _003C_003E9__694_1;
+		public static Predicate<PlayerCustom> _003C_003E9__695_1;
 
-		public static Func<Effect, bool> _003C_003E9__694_2;
+		public static Func<Effect, bool> _003C_003E9__698_0;
 
-		public static Func<Effect, bool> _003C_003E9__694_3;
+		public static Func<Effect, bool> _003C_003E9__698_1;
 
-		public static Func<Effect, bool> _003C_003E9__694_4;
+		public static Func<Effect, bool> _003C_003E9__698_2;
 
-		public static Func<Accessory, bool> _003C_003E9__696_1;
+		public static Func<Effect, bool> _003C_003E9__698_3;
 
-		public static Func<Effect, Effect> _003C_003E9__696_2;
+		public static Func<Effect, bool> _003C_003E9__698_4;
 
-		public static Func<Item, bool> _003C_003E9__696_5;
+		public static Func<Accessory, bool> _003C_003E9__700_1;
 
-		public static Func<Item, bool> _003C_003E9__696_6;
+		public static Func<Effect, Effect> _003C_003E9__700_2;
 
-		public static Func<Effect, bool> _003C_003E9__728_0;
+		public static Func<Item, bool> _003C_003E9__700_5;
 
-		public static Func<Accessory, bool> _003C_003E9__728_1;
+		public static Func<Item, bool> _003C_003E9__700_6;
 
-		public static Predicate<PlayerCustom> _003C_003E9__741_0;
+		public static Func<Effect, bool> _003C_003E9__732_0;
 
-		public static Func<Item, bool> _003C_003E9__742_0;
+		public static Func<Accessory, bool> _003C_003E9__732_1;
 
-		public static Func<Accessory, bool> _003C_003E9__742_1;
+		public static Predicate<PlayerCustom> _003C_003E9__745_0;
 
-		public static Func<Item, bool> _003C_003E9__742_2;
+		public static Func<Item, bool> _003C_003E9__746_0;
 
-		public static Func<Accessory, bool> _003C_003E9__742_3;
+		public static Func<Accessory, bool> _003C_003E9__746_1;
 
-		public static Predicate<PlayerCustom> _003C_003E9__742_4;
+		public static Func<Item, bool> _003C_003E9__746_2;
 
-		public static Predicate<PlayerCustom> _003C_003E9__742_5;
+		public static Func<Accessory, bool> _003C_003E9__746_3;
 
-		public static Predicate<PlayerCustom> _003C_003E9__742_6;
+		public static Predicate<PlayerCustom> _003C_003E9__746_4;
 
-		public static Func<Teleporter, bool> _003C_003E9__742_8;
+		public static Predicate<PlayerCustom> _003C_003E9__746_5;
 
-		public static Predicate<PlayerCustom> _003C_003E9__746_1;
+		public static Predicate<PlayerCustom> _003C_003E9__746_6;
 
-		public static Func<Effect, bool> _003C_003E9__746_2;
+		public static Func<Teleporter, bool> _003C_003E9__746_8;
 
-		public static Func<Effect, bool> _003C_003E9__746_3;
+		public static Predicate<PlayerCustom> _003C_003E9__750_1;
 
-		public static Func<Effect, bool> _003C_003E9__746_4;
+		public static Func<Effect, bool> _003C_003E9__750_2;
 
-		public static Func<Effect, bool> _003C_003E9__761_0;
+		public static Func<Effect, bool> _003C_003E9__750_3;
 
-		public static Func<Teleporter, bool> _003C_003E9__764_0;
+		public static Func<Effect, bool> _003C_003E9__750_4;
 
-		public static Predicate<PlayerCustom> _003C_003E9__776_0;
+		public static Func<Effect, bool> _003C_003E9__765_0;
 
-		public static Predicate<PlayerCustom> _003C_003E9__776_1;
+		public static Func<Teleporter, bool> _003C_003E9__768_0;
 
-		public static Func<PlayerCustom, bool> _003C_003E9__776_2;
+		public static Predicate<PlayerCustom> _003C_003E9__780_0;
 
-		public static Predicate<PlayerCustom> _003C_003E9__776_5;
+		public static Predicate<PlayerCustom> _003C_003E9__780_1;
 
-		public static Predicate<PlayerCustom> _003C_003E9__776_6;
+		public static Func<PlayerCustom, bool> _003C_003E9__780_2;
 
-		public static Func<PlayerCustom, PlayerController> _003C_003E9__776_7;
+		public static Predicate<PlayerCustom> _003C_003E9__780_5;
 
-		public static Func<PlayerCustom, PlayerController> _003C_003E9__776_3;
+		public static Predicate<PlayerCustom> _003C_003E9__780_6;
 
-		public static Predicate<PlayerCustom> _003C_003E9__776_4;
+		public static Func<PlayerCustom, PlayerController> _003C_003E9__780_7;
 
-		public static Predicate<PlayerController> _003C_003E9__776_8;
+		public static Func<PlayerCustom, PlayerController> _003C_003E9__780_3;
 
-		public static Predicate<PlayerController> _003C_003E9__776_9;
+		public static Predicate<PlayerCustom> _003C_003E9__780_4;
 
-		public static Predicate<PlayerController> _003C_003E9__776_10;
+		public static Predicate<PlayerController> _003C_003E9__780_8;
 
-		public static Predicate<PlayerController> _003C_003E9__776_11;
+		public static Predicate<PlayerController> _003C_003E9__780_9;
 
-		public static Predicate<PlayerController> _003C_003E9__776_12;
+		public static Predicate<PlayerController> _003C_003E9__780_10;
 
-		public static Predicate<PlayerController> _003C_003E9__776_13;
+		public static Predicate<PlayerController> _003C_003E9__780_11;
 
-		public static Predicate<PlayerController> _003C_003E9__776_14;
+		public static Predicate<PlayerController> _003C_003E9__780_12;
 
-		public static Predicate<PlayerController> _003C_003E9__776_15;
+		public static Predicate<PlayerController> _003C_003E9__780_13;
+
+		public static Predicate<PlayerController> _003C_003E9__780_14;
+
+		public static Predicate<PlayerController> _003C_003E9__780_15;
 
 		internal bool _003Cget_AllVillagerJobs_003Eb__91_0(PlayerPrimaryRolePower o)
 		{
@@ -480,260 +480,260 @@ public class PlayerCustom : NetworkBehaviour
 			return IsPrimaryRolePowerForWolves(o);
 		}
 
-		internal bool _003CDespawned_003Eb__568_0(PlayerCustom o)
+		internal bool _003CDespawned_003Eb__572_0(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.Kidnapped);
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_0(HauntedEffect.HauntedPossibleEffect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_0(HauntedEffect.HauntedPossibleEffect o)
 		{
 			return o == HauntedEffect.HauntedPossibleEffect.HealthGain;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_1(HauntedEffect.HauntedPossibleEffect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_1(HauntedEffect.HauntedPossibleEffect o)
 		{
 			return o == HauntedEffect.HauntedPossibleEffect.HealthLoss;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_2(Effect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_2(Effect o)
 		{
 			return o is FlatulenceEffect;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_3(Effect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_3(Effect o)
 		{
 			return o is InvisibilityEffect;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_4(Effect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_4(Effect o)
 		{
 			return o is ParanoiaEffect;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_5(Effect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_5(Effect o)
 		{
 			return o is SpeedEffect;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_7(ChaosEffect.ChaosPossibleEffect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_7(ChaosEffect.ChaosPossibleEffect o)
 		{
 			return o == ChaosEffect.ChaosPossibleEffect.UseScrollOnNearbyPlayer || o == ChaosEffect.ChaosPossibleEffect.UseDiamondOnNearbyPlayer;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_11(Door o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_11(Door o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.IsLocked);
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_9(ChaosEffect.ChaosPossibleEffect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_9(ChaosEffect.ChaosPossibleEffect o)
 		{
 			return o == ChaosEffect.ChaosPossibleEffect.UnlockNearbyDoor;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_12(Door o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_12(Door o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.IsLocked);
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_10(ChaosEffect.ChaosPossibleEffect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_10(ChaosEffect.ChaosPossibleEffect o)
 		{
 			return o == ChaosEffect.ChaosPossibleEffect.LockNearbyDoor;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_13(Item o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_13(Item o)
 		{
 			return o is TrapItem;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_14(Door o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_14(Door o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.IsLocked);
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_15(Door o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_15(Door o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.IsLocked);
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_16(Item o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_16(Item o)
 		{
 			return o is SmokeItem;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_20(Effect o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_20(Effect o)
 		{
 			return o is RecuperatingEffect;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_22(PlayerCustom o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_22(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.BeastMark);
 		}
 
-		internal PlayerRef _003CFixedUpdateNetwork_003Eb__571_23(PlayerCustom o)
+		internal PlayerRef _003CFixedUpdateNetwork_003Eb__575_23(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_24(PlayerCustom o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_24(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Zombie;
 		}
 
-		internal PlayerRef _003CFixedUpdateNetwork_003Eb__571_25(PlayerCustom o)
+		internal PlayerRef _003CFixedUpdateNetwork_003Eb__575_25(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_26(PlayerCustom o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_26(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.Kidnapped);
 		}
 
-		internal PlayerRef _003CFixedUpdateNetwork_003Eb__571_27(PlayerCustom o)
+		internal PlayerRef _003CFixedUpdateNetwork_003Eb__575_27(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_28(PlayerCustom o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_28(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.Parasite);
 		}
 
-		internal PlayerRef _003CFixedUpdateNetwork_003Eb__571_29(PlayerCustom o)
+		internal PlayerRef _003CFixedUpdateNetwork_003Eb__575_29(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_30(PlayerCustom o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_30(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.Tracked);
 		}
 
-		internal PlayerRef _003CFixedUpdateNetwork_003Eb__571_31(PlayerCustom o)
+		internal PlayerRef _003CFixedUpdateNetwork_003Eb__575_31(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CFixedUpdateNetwork_003Eb__571_33(PlayerRef o)
+		internal bool _003CFixedUpdateNetwork_003Eb__575_33(PlayerRef o)
 		{
 			//IL_0005: Unknown result type (might be due to invalid IL or missing references)
 			return !PlayersWithSpecificColor.Contains(o);
 		}
 
-		internal Effect _003CGiveRandomItem_003Eb__578_0(Effect e)
+		internal Effect _003CGiveRandomItem_003Eb__582_0(Effect e)
 		{
 			return e;
 		}
 
-		internal bool _003CGiveRandomItem_003Eb__578_3(Item o)
+		internal bool _003CGiveRandomItem_003Eb__582_3(Item o)
 		{
 			return Plugin.CustomConfig.GadgetsAvailability[ItemUtility.ItemToTranslateKey(o)];
 		}
 
-		internal bool _003CGiveRandomItem_003Eb__578_4(Item o)
+		internal bool _003CGiveRandomItem_003Eb__582_4(Item o)
 		{
 			return o is LockItem || o is TrapItem || o is SmokeItem || o is SpyglassItem || o is MagicScrollItem || o is PhasingDiamondItem || o is GrenadeItem || o is SleepingGasItem || o is MolotovItem || o is RadarItem;
 		}
 
-		internal bool _003CGiveScientistGadget_003Eb__579_0(Item o)
+		internal bool _003CGiveScientistGadget_003Eb__583_0(Item o)
 		{
 			return Plugin.CustomConfig.GadgetsAvailability[ItemUtility.ItemToTranslateKey(o)];
 		}
 
-		internal bool _003CGiveScientistGadget_003Eb__579_1(Item o)
+		internal bool _003CGiveScientistGadget_003Eb__583_1(Item o)
 		{
 			return o is SmokeItem || o is GrenadeItem || o is SleepingGasItem || o is PhasingDiamondItem;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_0(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_0(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
 		{
 			return o == PlayerDetectiveIntel.PlayerDetectiveIntelType.DifferentSides;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_1(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_1(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
 		{
 			return o == PlayerDetectiveIntel.PlayerDetectiveIntelType.OneIsEvil;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_2(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_2(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
 		{
 			return o == PlayerDetectiveIntel.PlayerDetectiveIntelType.TransformationsAndDetransformations;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_3(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_3(PlayerDetectiveIntel.PlayerDetectiveIntelType o)
 		{
 			return o == PlayerDetectiveIntel.PlayerDetectiveIntelType.WolvesAndSoloRolesRemaining;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_16(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_16(PlayerCustom o)
 		{
 			return o.SecondaryRole == PlayerSecondaryRole.BothTelepath;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_17(PlayerController o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_17(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.IsDead);
 		}
 
-		internal PlayerRef _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_18(PlayerCustom o)
+		internal PlayerRef _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_18(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_20(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_20(PlayerCustom o)
 		{
 			//IL_000e: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0014: Invalid comparison between Unknown and I4
 			return o.NewPrimaryRole != PlayerNewPrimaryRole.None || (int)o.PlayerController.Role == 1;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_7(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_7(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			//IL_000c: Invalid comparison between Unknown and I4
 			return (int)o.PlayerController.Role == 1 || o.NewPrimaryRole == PlayerNewPrimaryRole.Traitor;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_8(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_8(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Lover;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_9(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_9(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			//IL_000c: Invalid comparison between Unknown and I4
 			return (int)o.PlayerController.Role != 1 && o.NewPrimaryRole == PlayerNewPrimaryRole.None;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_10(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_10(PlayerCustom o)
 		{
 			return o.SecondaryRole == PlayerSecondaryRole.BothTelepath;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_12(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_12(PlayerCustom o)
 		{
 			return o.SecondaryRole == PlayerSecondaryRole.BothTelepath;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_13(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_13(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0013: Unknown result type (might be due to invalid IL or missing references)
@@ -742,478 +742,478 @@ public class PlayerCustom : NetworkBehaviour
 			return !NetworkBool.op_Implicit(o.PlayerController.IsDead) && !NetworkBool.op_Implicit(o.ResurrectedByNecromancer) && (int)o.PlayerController.Role == 1;
 		}
 
-		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__591_14(PlayerCustom o)
+		internal bool _003CPrimaryRolePowerCurrentMaterialsChanged_003Eb__595_14(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.NewPrimaryRole != PlayerNewPrimaryRole.None && o.NewPrimaryRole != PlayerNewPrimaryRole.Traitor && o.NewPrimaryRole != PlayerNewPrimaryRole.Zombie;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__598_9(Effect o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__602_9(Effect o)
 		{
 			return o is FlatulenceEffect;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__598_3(Item o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__602_3(Item o)
 		{
 			return Plugin.CustomConfig.GadgetsAvailability[ItemUtility.ItemToTranslateKey(o)];
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__598_10(Item o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__602_10(Item o)
 		{
 			return o is MagicScrollItem;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__598_11(Effect o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__602_11(Effect o)
 		{
 			return o is TelepathyEffect;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__598_12(PlayerCustom o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_Without_Target_003Eb__602_12(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.PlayerController.IsWolf);
 		}
 
-		internal void _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__600_5(NetworkRunner _, NetworkObject no)
+		internal void _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__604_5(NetworkRunner _, NetworkObject no)
 		{
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__600_7(Effect o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__604_7(Effect o)
 		{
 			return o is InvisibilityEffect;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__600_8(Effect o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__604_8(Effect o)
 		{
 			return o is SpeedEffect;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__600_9(Effect o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__604_9(Effect o)
 		{
 			return o is NightVision;
 		}
 
-		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__600_10(Effect o)
+		internal bool _003CRpc_Activate_Secondary_Role_Power_With_Target_003Eb__604_10(Effect o)
 		{
 			//IL_0018: Unknown result type (might be due to invalid IL or missing references)
 			//IL_001e: Invalid comparison between Unknown and I4
 			return Plugin.CustomConfig.PotionsAvailability[o.GetTranslateKey()] && (int)o.GetEffectType() == 0;
 		}
 
-		internal PlayerRef _003CSecondaryRoleActionTimerExpired_003Eb__602_1(PlayerCustom o)
+		internal PlayerRef _003CSecondaryRoleActionTimerExpired_003Eb__606_1(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return o.Ref;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_2(PlayerController o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_2(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.IsDead);
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_4(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_4(Item o)
 		{
 			return o is MagicScrollItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_8(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_8(Item o)
 		{
 			return o is LockItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_9(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_9(Item o)
 		{
 			return o is TrapItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_10(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_10(Item o)
 		{
 			return o is SmokeItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_11(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_11(Item o)
 		{
 			return o is SpyglassItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_12(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_12(Item o)
 		{
 			return o is PhasingDiamondItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_13(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_13(Item o)
 		{
 			return o is GrenadeItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_14(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_14(Item o)
 		{
 			return o is SleepingGasItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_15(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_15(Item o)
 		{
 			return o is MolotovItem;
 		}
 
-		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__602_16(Item o)
+		internal bool _003CSecondaryRoleActionTimerExpired_003Eb__606_16(Item o)
 		{
 			return o is RadarItem;
 		}
 
-		internal bool _003CRpc_Activate_Primary_Role_Power_Without_Target_003Eb__603_5(Effect o)
+		internal bool _003CRpc_Activate_Primary_Role_Power_Without_Target_003Eb__607_5(Effect o)
 		{
 			return o is TelepathyEffect;
 		}
 
-		internal bool _003CRpc_Activate_Primary_Role_Power_Without_Target_003Eb__603_6(Effect o)
+		internal bool _003CRpc_Activate_Primary_Role_Power_Without_Target_003Eb__607_6(Effect o)
 		{
 			return o is KidnapperSilenceEffect;
 		}
 
-		internal bool _003CRpc_Activate_Primary_Role_Power_With_Target_003Eb__605_0(PlayerCustom o)
+		internal bool _003CRpc_Activate_Primary_Role_Power_With_Target_003Eb__609_0(PlayerCustom o)
 		{
 			//IL_0010: Unknown result type (might be due to invalid IL or missing references)
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Shadow && !NetworkBool.op_Implicit(o.PlayerController.IsDead);
 		}
 
-		internal bool _003CRpc_Activate_Primary_Role_Power_With_Target_003Eb__605_1(PlayerCustom o)
+		internal bool _003CRpc_Activate_Primary_Role_Power_With_Target_003Eb__609_1(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return NetworkBool.op_Implicit(o.Parasite);
 		}
 
-		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__609_0(PlayerCustom o)
+		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__613_0(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Zombie;
 		}
 
-		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__609_1(PlayerController o)
+		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__613_1(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.IsDead);
 		}
 
-		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__609_4(Effect o)
+		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__613_4(Effect o)
 		{
 			return o is DisguisedEffect;
 		}
 
-		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__609_5(Teleporter o)
+		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__613_5(Teleporter o)
 		{
 			return o.MapID == GameManager.Instance.MapID;
 		}
 
-		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__609_6(PlayerCustom o)
+		internal bool _003CPrimaryRoleActionTimerExpired_003Eb__613_6(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0020: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.PlayerController.IsDead) && !o.IsOutOfTheWorld && !NetworkBool.op_Implicit(o.PlayerController.IsWolf) && o.NewPrimaryRole != PlayerNewPrimaryRole.Zombie;
 		}
 
-		internal bool _003CRpc_Assassinate_003Eb__624_0(Effect o)
+		internal bool _003CRpc_Assassinate_003Eb__628_0(Effect o)
 		{
 			return o is AssassinEffect;
 		}
 
-		internal bool _003CRpc_Petrify_003Eb__627_0(Effect o)
+		internal bool _003CRpc_Petrify_003Eb__631_0(Effect o)
 		{
 			return o is MidasEffect;
 		}
 
-		internal bool _003CKidnappedChanged_003Eb__641_0(PlayerCustom o)
+		internal bool _003CKidnappedChanged_003Eb__645_0(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Kidnapper;
 		}
 
-		internal bool _003CPossessedChanged_003Eb__644_0(PlayerCustom o)
+		internal bool _003CPossessedChanged_003Eb__648_0(PlayerCustom o)
 		{
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Possessor;
 		}
 
-		internal bool _003CRpc_Manipulate_Item_003Eb__645_0(Effect o)
+		internal bool _003CRpc_Manipulate_Item_003Eb__649_0(Effect o)
 		{
 			//IL_0018: Unknown result type (might be due to invalid IL or missing references)
 			//IL_001e: Invalid comparison between Unknown and I4
 			return Plugin.CustomConfig.PotionsAvailability[o.GetTranslateKey()] && (int)o.GetEffectType() == 0;
 		}
 
-		internal bool _003CUpdateIconAbovePlayer_003Eb__654_0(Effect o)
+		internal bool _003CUpdateIconAbovePlayer_003Eb__658_0(Effect o)
 		{
 			return o is SpiritResistanceEffect;
 		}
 
-		internal bool _003CRpc_Give_Bomb_003Eb__656_0(Effect o)
+		internal bool _003CRpc_Give_Bomb_003Eb__660_0(Effect o)
 		{
 			return o is BombEffect;
 		}
 
-		internal bool _003CBombActiveChanged_003Eb__658_0(Effect o)
+		internal bool _003CBombActiveChanged_003Eb__662_0(Effect o)
 		{
 			return o is FleeingEffect;
 		}
 
-		internal bool _003CRpc_Ritualist_Ritual_003Eb__668_0(PlayerCustom o)
+		internal bool _003CRpc_Ritualist_Ritual_003Eb__672_0(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0018: Unknown result type (might be due to invalid IL or missing references)
 			return !NetworkBool.op_Implicit(o.PlayerController.IsDead) && !NetworkBool.op_Implicit(o.PlayerController.IsWolf);
 		}
 
-		internal bool _003CRpc_Save_003Eb__686_0(Effect o)
+		internal bool _003CRpc_Save_003Eb__690_0(Effect o)
 		{
 			return o is DyingEffect;
 		}
 
-		internal bool _003CFinishSurvivalistSave_003Eb__688_1(Effect o)
+		internal bool _003CFinishSurvivalistSave_003Eb__692_1(Effect o)
 		{
 			return o is CapturedEffect;
 		}
 
-		internal bool _003CFinishSurvivalistSave_003Eb__688_0(Effect o)
+		internal bool _003CFinishSurvivalistSave_003Eb__692_0(Effect o)
 		{
 			return o is DyingEffect;
 		}
 
-		internal bool _003CRpc_Wolf_Attack_003Eb__691_0(Effect o)
+		internal bool _003CRpc_Wolf_Attack_003Eb__695_0(Effect o)
 		{
 			return o is MoleClockEffect;
 		}
 
-		internal bool _003CRpc_Wolf_Attack_003Eb__691_1(PlayerCustom o)
+		internal bool _003CRpc_Wolf_Attack_003Eb__695_1(PlayerCustom o)
 		{
 			//IL_0010: Unknown result type (might be due to invalid IL or missing references)
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Shadow && !NetworkBool.op_Implicit(o.PlayerController.IsDead);
 		}
 
-		internal bool _003CRpc_Spirit_Attack_003Eb__694_0(Effect o)
+		internal bool _003CRpc_Spirit_Attack_003Eb__698_0(Effect o)
 		{
 			return o is NightVision;
 		}
 
-		internal bool _003CRpc_Spirit_Attack_003Eb__694_1(Effect o)
+		internal bool _003CRpc_Spirit_Attack_003Eb__698_1(Effect o)
 		{
 			return o is SpeedEffect;
 		}
 
-		internal bool _003CRpc_Spirit_Attack_003Eb__694_2(Effect o)
+		internal bool _003CRpc_Spirit_Attack_003Eb__698_2(Effect o)
 		{
 			return o is SpiritResistanceEffect;
 		}
 
-		internal bool _003CRpc_Spirit_Attack_003Eb__694_3(Effect o)
+		internal bool _003CRpc_Spirit_Attack_003Eb__698_3(Effect o)
 		{
 			return o is ParanoiaEffect;
 		}
 
-		internal bool _003CRpc_Spirit_Attack_003Eb__694_4(Effect o)
+		internal bool _003CRpc_Spirit_Attack_003Eb__698_4(Effect o)
 		{
 			return o is FlatulenceEffect;
 		}
 
-		internal bool _003CRpc_Spirit_Spell_003Eb__696_1(Accessory o)
+		internal bool _003CRpc_Spirit_Spell_003Eb__700_1(Accessory o)
 		{
 			return Plugin.CustomConfig.AccessoriesAvailability[ItemUtility.ItemToTranslateKey((Item)(object)o)];
 		}
 
-		internal Effect _003CRpc_Spirit_Spell_003Eb__696_2(Effect e)
+		internal Effect _003CRpc_Spirit_Spell_003Eb__700_2(Effect e)
 		{
 			return e;
 		}
 
-		internal bool _003CRpc_Spirit_Spell_003Eb__696_5(Item o)
+		internal bool _003CRpc_Spirit_Spell_003Eb__700_5(Item o)
 		{
 			return Plugin.CustomConfig.GadgetsAvailability[ItemUtility.ItemToTranslateKey(o)];
 		}
 
-		internal bool _003CRpc_Spirit_Spell_003Eb__696_6(Item o)
+		internal bool _003CRpc_Spirit_Spell_003Eb__700_6(Item o)
 		{
 			return o is LockItem || o is TrapItem || o is SmokeItem || o is SpyglassItem || o is MagicScrollItem || o is PhasingDiamondItem || o is GrenadeItem || o is SleepingGasItem || o is MolotovItem || o is RadarItem;
 		}
 
-		internal bool _003CGiveSecondaryRole_003Eb__728_0(Effect o)
+		internal bool _003CGiveSecondaryRole_003Eb__732_0(Effect o)
 		{
 			return o is AuditionEffect || o is NightVision || o is StinkingEffect || o is HauntedEffect || o is FlatulenceEffect || o is DeafnessEffect;
 		}
 
-		internal bool _003CGiveSecondaryRole_003Eb__728_1(Accessory o)
+		internal bool _003CGiveSecondaryRole_003Eb__732_1(Accessory o)
 		{
 			return Plugin.CustomConfig.AccessoriesAvailability[ItemUtility.ItemToTranslateKey((Item)(object)o)];
 		}
 
-		internal bool _003CUpdatePrimaryRole_003Eb__741_0(PlayerCustom o)
+		internal bool _003CUpdatePrimaryRole_003Eb__745_0(PlayerCustom o)
 		{
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			//IL_000c: Invalid comparison between Unknown and I4
 			return (int)o.PlayerController.Role == 1;
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_0(Item o)
+		internal bool _003CInitForGameStart_003Eb__746_0(Item o)
 		{
 			return (o is LockItem || o is PhasingDiamondItem || o is GrenadeItem) && Plugin.CustomConfig.GadgetsAvailability[ItemUtility.ItemToTranslateKey(o)];
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_1(Accessory o)
+		internal bool _003CInitForGameStart_003Eb__746_1(Accessory o)
 		{
 			return o is AccessorySpellbook;
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_2(Item o)
+		internal bool _003CInitForGameStart_003Eb__746_2(Item o)
 		{
 			return o is MagicScrollItem;
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_3(Accessory o)
+		internal bool _003CInitForGameStart_003Eb__746_3(Accessory o)
 		{
 			return Plugin.CustomConfig.AccessoriesAvailability[ItemUtility.ItemToTranslateKey((Item)(object)o)];
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_4(PlayerCustom o)
+		internal bool _003CInitForGameStart_003Eb__746_4(PlayerCustom o)
 		{
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Warlock;
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_5(PlayerCustom o)
+		internal bool _003CInitForGameStart_003Eb__746_5(PlayerCustom o)
 		{
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Bomber;
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_6(PlayerCustom o)
+		internal bool _003CInitForGameStart_003Eb__746_6(PlayerCustom o)
 		{
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Saboteur;
 		}
 
-		internal bool _003CInitForGameStart_003Eb__742_8(Teleporter o)
+		internal bool _003CInitForGameStart_003Eb__746_8(Teleporter o)
 		{
 			return o.MapID == GameManager.Instance.MapID;
 		}
 
-		internal bool _003CUpdateVisible_003Eb__746_1(PlayerCustom o)
+		internal bool _003CUpdateVisible_003Eb__750_1(PlayerCustom o)
 		{
 			//IL_000b: Unknown result type (might be due to invalid IL or missing references)
 			return o.PrimaryRolePower == PlayerPrimaryRolePower.Shadow && NetworkBool.op_Implicit(o.NewPrimaryRoleUniqueBool);
 		}
 
-		internal bool _003CUpdateVisible_003Eb__746_2(Effect o)
+		internal bool _003CUpdateVisible_003Eb__750_2(Effect o)
 		{
 			return o is CamouflageEffect;
 		}
 
-		internal bool _003CUpdateVisible_003Eb__746_3(Effect o)
+		internal bool _003CUpdateVisible_003Eb__750_3(Effect o)
 		{
 			return o is VampireEffect;
 		}
 
-		internal bool _003CUpdateVisible_003Eb__746_4(Effect o)
+		internal bool _003CUpdateVisible_003Eb__750_4(Effect o)
 		{
 			return o is HauntedEffect;
 		}
 
-		internal bool _003CUpdateMoveSpeed_003Eb__761_0(Effect o)
+		internal bool _003CUpdateMoveSpeed_003Eb__765_0(Effect o)
 		{
 			return o is ChasingEffect;
 		}
 
-		internal bool _003CFindRandomTeleporter_003Eb__764_0(Teleporter o)
+		internal bool _003CFindRandomTeleporter_003Eb__768_0(Teleporter o)
 		{
 			return o.MapID == GameManager.Instance.MapID;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_0(PlayerCustom o)
+		internal bool _003CRpc_End_Game_003Eb__780_0(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Agent;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_1(PlayerCustom o)
+		internal bool _003CRpc_End_Game_003Eb__780_1(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Lover;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_2(PlayerCustom o)
+		internal bool _003CRpc_End_Game_003Eb__780_2(PlayerCustom o)
 		{
 			//IL_000f: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0015: Invalid comparison between Unknown and I4
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Lover && (int)o.PlayerController.Role == 1;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_5(PlayerCustom o)
+		internal bool _003CRpc_End_Game_003Eb__780_5(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Traitor;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_6(PlayerCustom o)
+		internal bool _003CRpc_End_Game_003Eb__780_6(PlayerCustom o)
 		{
 			return o.NewPrimaryRole == PlayerNewPrimaryRole.Traitor;
 		}
 
-		internal PlayerController _003CRpc_End_Game_003Eb__776_7(PlayerCustom o)
+		internal PlayerController _003CRpc_End_Game_003Eb__780_7(PlayerCustom o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return PlayerRegistry.GetPlayer(o.Ref);
 		}
 
-		internal PlayerController _003CRpc_End_Game_003Eb__776_3(PlayerCustom o)
+		internal PlayerController _003CRpc_End_Game_003Eb__780_3(PlayerCustom o)
 		{
 			return o.PlayerController;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_4(PlayerCustom o)
+		internal bool _003CRpc_End_Game_003Eb__780_4(PlayerCustom o)
 		{
 			//IL_0013: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0019: Invalid comparison between Unknown and I4
 			return IsPrimaryRolePowerForEliteVillagers(o.InitialPower) && (int)o.PlayerController.Role != 1;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_8(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_8(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return o.PlayerData.ID == "76561198034021995";
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_9(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_9(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return o.PlayerData.ID == "76561198045789440";
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_10(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_10(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return o.PlayerData.ID == "76561199060053791";
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_11(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_11(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return o.PlayerData.ID == "76561197973106144";
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_12(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_12(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			return PlayerRef.op_Implicit(o.Ref) >= 1000;
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_13(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_13(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return o.PlayerData.ID == "76561198034021995";
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_14(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_14(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
 			return o.PlayerData.ID == "76561198045789440";
 		}
 
-		internal bool _003CRpc_End_Game_003Eb__776_15(PlayerController o)
+		internal bool _003CRpc_End_Game_003Eb__780_15(PlayerController o)
 		{
 			//IL_0001: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0006: Unknown result type (might be due to invalid IL or missing references)
@@ -1484,6 +1484,8 @@ public class PlayerCustom : NetworkBehaviour
 	public bool WolfForcedTransformationWarningIssued = false;
 
 	public Stopwatch WolfPreventSprintingTimer = new Stopwatch();
+
+	public PlayerPolymorphComponent PolymorphComponent = new PlayerPolymorphComponent();
 
 	public bool DraftWantsSecondAgent = true;
 
@@ -4854,6 +4856,33 @@ public class PlayerCustom : NetworkBehaviour
 		}
 	}
 
+	[Networked]
+	[NetworkedWeaved(142, 1)]
+	public unsafe NetworkBool Polymorph
+	{
+		get
+		{
+			//IL_002a: Unknown result type (might be due to invalid IL or missing references)
+			//IL_002f: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0032: Unknown result type (might be due to invalid IL or missing references)
+			if (base.Ptr == null)
+			{
+				throw new InvalidOperationException("Error when accessing PlayerCustom.Polymorph. Networked properties can only be accessed when Spawned() has been called.");
+			}
+			return (NetworkBool)base.Ptr[142];
+		}
+		set
+		{
+			//IL_002a: Unknown result type (might be due to invalid IL or missing references)
+			//IL_002b: Unknown result type (might be due to invalid IL or missing references)
+			if (base.Ptr == null)
+			{
+				throw new InvalidOperationException("Error when accessing PlayerCustom.Polymorph. Networked properties can only be accessed when Spawned() has been called.");
+			}
+			Unsafe.Write(base.Ptr + 142, value);
+		}
+	}
+
 	public PlayerController PlayerController
 	{
 		get
@@ -4936,7 +4965,7 @@ public class PlayerCustom : NetworkBehaviour
 			//IL_09ce: Unknown result type (might be due to invalid IL or missing references)
 			//IL_09d5: Unknown result type (might be due to invalid IL or missing references)
 			//IL_09dc: Unknown result type (might be due to invalid IL or missing references)
-			//IL_0b19: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0b3c: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0a5b: Unknown result type (might be due to invalid IL or missing references)
 			if ((Object)(object)_playerController == (Object)null)
 			{
@@ -5101,6 +5130,8 @@ public class PlayerCustom : NetworkBehaviour
 					InventorDeviceInfo = ((Component)this).gameObject.AddComponent<PlayerInventorDeviceComponent>();
 					InventorDeviceInfo.Init(this);
 					((Component)_playerController).gameObject.AddComponent<PlayerAskForSpeechIconComponent>();
+					PolymorphComponent = ((Component)_playerController).gameObject.AddComponent<PlayerPolymorphComponent>();
+					PolymorphComponent.Init(this);
 					if (PlayerRef.op_Implicit(Ref) >= 1000 && ((SimulationBehaviour)this).Runner.IsServer)
 					{
 						SkinIndex = Random.RandomRangeInt(0, Plugin.Skins.Count);
@@ -5203,18 +5234,19 @@ public class PlayerCustom : NetworkBehaviour
 			//IL_0038: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0048: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0058: Unknown result type (might be due to invalid IL or missing references)
-			//IL_0073: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0068: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0083: Unknown result type (might be due to invalid IL or missing references)
-			//IL_009a: Unknown result type (might be due to invalid IL or missing references)
-			//IL_00a7: Unknown result type (might be due to invalid IL or missing references)
-			//IL_00d1: Unknown result type (might be due to invalid IL or missing references)
-			//IL_00d6: Unknown result type (might be due to invalid IL or missing references)
-			//IL_00eb: Unknown result type (might be due to invalid IL or missing references)
-			//IL_00f0: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0093: Unknown result type (might be due to invalid IL or missing references)
+			//IL_00aa: Unknown result type (might be due to invalid IL or missing references)
+			//IL_00b7: Unknown result type (might be due to invalid IL or missing references)
+			//IL_00e1: Unknown result type (might be due to invalid IL or missing references)
+			//IL_00e6: Unknown result type (might be due to invalid IL or missing references)
+			//IL_00fb: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0100: Unknown result type (might be due to invalid IL or missing references)
 			try
 			{
 				int result;
-				if (!NetworkBool.op_Implicit(PlayerController.IsDead) && !NetworkBool.op_Implicit(Dying) && !NetworkBool.op_Implicit(Asleep) && !NetworkBool.op_Implicit(Petrified) && !NetworkBool.op_Implicit(Downed) && !NetworkBool.op_Implicit(Tiny) && !IsOutOfTheWorld && !NetworkBool.op_Implicit(Banished) && !NetworkBool.op_Implicit(CapturedByCultist) && !NetworkBool.op_Implicit(PlayerController.PlayerEffectManager.Giant) && !NetworkBool.op_Implicit(Jump))
+				if (!NetworkBool.op_Implicit(PlayerController.IsDead) && !NetworkBool.op_Implicit(Dying) && !NetworkBool.op_Implicit(Asleep) && !NetworkBool.op_Implicit(Petrified) && !NetworkBool.op_Implicit(Downed) && !NetworkBool.op_Implicit(Tiny) && !NetworkBool.op_Implicit(Polymorph) && !IsOutOfTheWorld && !NetworkBool.op_Implicit(Banished) && !NetworkBool.op_Implicit(CapturedByCultist) && !NetworkBool.op_Implicit(PlayerController.PlayerEffectManager.Giant) && !NetworkBool.op_Implicit(Jump))
 				{
 					if ((Object)(object)PlayerController.Item != (Object)null)
 					{
@@ -6300,11 +6332,11 @@ public class PlayerCustom : NetworkBehaviour
 			{
 				if (((SimulationBehaviour)this).Runner.IsServer)
 				{
-					ModVersion = float.Parse("0.379", CultureInfo.InvariantCulture.NumberFormat);
+					ModVersion = float.Parse("0.381", CultureInfo.InvariantCulture.NumberFormat);
 				}
 				else
 				{
-					Rpc_Set_Validation(((SimulationBehaviour)this).Runner, Index, float.Parse("0.379", CultureInfo.InvariantCulture.NumberFormat));
+					Rpc_Set_Validation(((SimulationBehaviour)this).Runner, Index, float.Parse("0.381", CultureInfo.InvariantCulture.NumberFormat));
 				}
 			}
 			GameObject val = Object.Instantiate<GameObject>(MinimapPlayerComponent.MinimapPlayerPrefab);
@@ -8995,13 +9027,13 @@ public class PlayerCustom : NetworkBehaviour
 						BulletItem value8 = Traverse.Create((object)GameManager.Instance).Field<BulletItem>("bulletPrefab").Value;
 						Vector3? val2 = Vector3.zero;
 						Quaternion? val3 = Quaternion.identity;
-						object obj2 = _003C_003Ec._003C_003E9__600_5;
+						object obj2 = _003C_003Ec._003C_003E9__604_5;
 						if (obj2 == null)
 						{
 							OnBeforeSpawned val4 = delegate
 							{
 							};
-							_003C_003Ec._003C_003E9__600_5 = val4;
+							_003C_003Ec._003C_003E9__604_5 = val4;
 							obj2 = (object)val4;
 						}
 						((Item)runner.Spawn<BulletItem>(value8, val2, val3, (PlayerRef?)null, (OnBeforeSpawned)obj2, (NetworkObjectPredictionKey?)null, true)).Rpc_ClaimItem(playerController.Ref);
@@ -13392,9 +13424,9 @@ public class PlayerCustom : NetworkBehaviour
 			}
 			Effect effect = EffectManager.GetEffect(effectIndex);
 			float value = 0f;
-			if (effect is MuteEffect)
+			if (effect is PolymorphEffect)
 			{
-				value = 45f;
+				value = 10f;
 			}
 			if (effect is DeafnessEffect)
 			{
@@ -16803,66 +16835,69 @@ public class PlayerCustom : NetworkBehaviour
 		//IL_029b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0318: Unknown result type (might be due to invalid IL or missing references)
 		//IL_031e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_036c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03c1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0452: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03e4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03e9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03f3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03f8: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04b1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0590: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0656: Unknown result type (might be due to invalid IL or missing references)
-		//IL_069d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06aa: Unknown result type (might be due to invalid IL or missing references)
-		//IL_073d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0773: Unknown result type (might be due to invalid IL or missing references)
-		//IL_07a9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0829: Unknown result type (might be due to invalid IL or missing references)
-		//IL_083b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_087b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0890: Unknown result type (might be due to invalid IL or missing references)
-		//IL_08b7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_08a2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a1c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_08e3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_08ce: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a33: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a4a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a50: Invalid comparison between Unknown and I4
-		//IL_093b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ab6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a62: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a72: Unknown result type (might be due to invalid IL or missing references)
-		//IL_098b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0957: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0967: Unknown result type (might be due to invalid IL or missing references)
-		//IL_09e4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0997: Unknown result type (might be due to invalid IL or missing references)
-		//IL_099d: Invalid comparison between Unknown and I4
-		//IL_0ae3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ae8: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0aed: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b17: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b27: Unknown result type (might be due to invalid IL or missing references)
-		//IL_09f1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_09f6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_09af: Unknown result type (might be due to invalid IL or missing references)
-		//IL_09bf: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b63: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b91: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ba1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0bdd: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0bf9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0c09: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0c41: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0cd9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0cdf: Invalid comparison between Unknown and I4
-		//IL_0de0: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d02: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d08: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d1a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d30: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0354: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0374: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03a7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03fc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_048d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_041f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0424: Unknown result type (might be due to invalid IL or missing references)
+		//IL_042e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0433: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04ec: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05cb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0691: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06d8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06e5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0778: Unknown result type (might be due to invalid IL or missing references)
+		//IL_07ae: Unknown result type (might be due to invalid IL or missing references)
+		//IL_07e4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0864: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0876: Unknown result type (might be due to invalid IL or missing references)
+		//IL_08b6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_08cb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_08f2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_08dd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a57: Unknown result type (might be due to invalid IL or missing references)
+		//IL_091e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0909: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a6e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a85: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a8b: Invalid comparison between Unknown and I4
+		//IL_0976: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0af1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a9d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0aad: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09c6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0992: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09a2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a1f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09d2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09d8: Invalid comparison between Unknown and I4
+		//IL_0b1e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b23: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b28: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b52: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b62: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a2c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a31: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09ea: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09fa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b9e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0bcc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0bdc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c18: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c34: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c44: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c7c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d14: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d1a: Invalid comparison between Unknown and I4
+		//IL_0e51: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d3d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d43: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d55: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d6b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0dfc: Unknown result type (might be due to invalid IL or missing references)
 		Visible = visible;
 		PlayerCustom povPlayerCustom = PlayerCustomRegistry.GetPlayer(PlayerController.Local.LocalCameraHandler.PovPlayer.Ref);
 		CamouflageLevelForPovPlayer = 0;
@@ -16919,7 +16954,8 @@ public class PlayerCustom : NetworkBehaviour
 			CamouflageLevelForPovPlayer = 0;
 		}
 		bool flag = visible && CamouflageLevelForPovPlayer == 0;
-		PlayerController.ShowThirdPersonModels(visible);
+		PlayerController.ShowThirdPersonModels(visible && !NetworkBool.op_Implicit(Polymorph));
+		PolymorphComponent.SetActive(visible && NetworkBool.op_Implicit(Polymorph) && !IsCurrentlyPlayedOrObserved);
 		UpdateIconAbovePlayer(flag);
 		ParticleSystem component = StinkingParticleSystem.GetComponent<ParticleSystem>();
 		if (NetworkBool.op_Implicit(Stinking) && flag)
@@ -17143,6 +17179,8 @@ public class PlayerCustom : NetworkBehaviour
 			LycansUtility.ResetSkinColor(Traverse.Create((object)PlayerController).Field<SkinnedMeshRenderer>("villagerMeshRenderer").Value, SkinIndex);
 			((Renderer)Traverse.Create((object)PlayerController).Field<SkinnedMeshRenderer>("villagerMeshRenderer").Value).material.shader = SeeThroughShaderHuman;
 			((Renderer)Traverse.Create((object)PlayerController).Field<SkinnedMeshRenderer>("wolfMeshRenderer").Value).material.shader = SeeThroughShaderWolf;
+			PolymorphComponent.SetActive(NetworkBool.op_Implicit(Polymorph) && !IsCurrentlyPlayedOrObserved);
+			PolymorphComponent.UpdateShader(SeeThroughShaderHuman);
 			UpdateModelIfNeeded(ShaderType.Detected);
 		}
 		else
@@ -17192,6 +17230,7 @@ public class PlayerCustom : NetworkBehaviour
 			{
 				PlayerController.hatsContainer.SetActive(false);
 			}
+			PolymorphComponent.UpdateShader(PlayerPolymorphComponent.DefaultSheepShader);
 		}
 		if ((Object)(object)CurrentPet != (Object)null)
 		{
@@ -17509,22 +17548,26 @@ public class PlayerCustom : NetworkBehaviour
 		//IL_031a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0389: Unknown result type (might be due to invalid IL or missing references)
 		//IL_035d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03bd: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03ce: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03fb: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0434: Unknown result type (might be due to invalid IL or missing references)
-		//IL_044f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_046a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0485: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04a0: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04bb: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04fa: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0515: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0527: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0545: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0560: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0592: Unknown result type (might be due to invalid IL or missing references)
-		//IL_05a3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03a6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03b8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03f2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0403: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0430: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0469: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0484: Unknown result type (might be due to invalid IL or missing references)
+		//IL_049f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04ba: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04d5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04f0: Unknown result type (might be due to invalid IL or missing references)
+		//IL_052f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_054a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_055c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_057a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0595: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05b0: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05c2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05f7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0608: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			PlayerController playerController = PlayerController;
@@ -17608,6 +17651,10 @@ public class PlayerCustom : NetworkBehaviour
 			{
 				num2 += 0.65f;
 			}
+			if (NetworkBool.op_Implicit(Polymorph) && !NetworkBool.op_Implicit(PlayerController.IsWolf))
+			{
+				num2 += 0.14999998f;
+			}
 			if (GameManagerCustom.Instance.EventsManager.CurrentEvent == EventsManager.EventType.FullMoon && NetworkBool.op_Implicit(PlayerController.IsWolf) && !NetworkBool.op_Implicit(BeastManager.Instance.BeastActive))
 			{
 				num2 += 0.20000005f;
@@ -17660,6 +17707,10 @@ public class PlayerCustom : NetworkBehaviour
 			if (NetworkBool.op_Implicit(Confused))
 			{
 				num *= 0.9f;
+			}
+			if (NetworkBool.op_Implicit(Polymorph) && NetworkBool.op_Implicit(PlayerController.IsWolf))
+			{
+				num *= 0.4f;
 			}
 			if (GameManagerCustom.Instance.EventsManager.CurrentEvent == EventsManager.EventType.Eclipse && NetworkBool.op_Implicit(PlayerController.IsWolf) && !NetworkBool.op_Implicit(BeastManager.Instance.BeastActive))
 			{
@@ -17946,23 +17997,25 @@ public class PlayerCustom : NetworkBehaviour
 	public bool CanBeHeardByObservedPlayer()
 	{
 		//IL_0026: Unknown result type (might be due to invalid IL or missing references)
-		//IL_004e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0082: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0094: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00a5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00f3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00b6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0100: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0139: Unknown result type (might be due to invalid IL or missing references)
-		//IL_014a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_015c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01a5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01b7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01c9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01e5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01f7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0212: Unknown result type (might be due to invalid IL or missing references)
-		if ((Object)(object)PlayerController.Local == (Object)null || (Object)(object)PlayerController.Local.LocalCameraHandler.PovPlayer == (Object)null || NetworkBool.op_Implicit(IsSpectator))
+		//IL_005e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0032: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0038: Invalid comparison between Unknown and I4
+		//IL_0092: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00a4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00b5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0103: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00c6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0110: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0149: Unknown result type (might be due to invalid IL or missing references)
+		//IL_015a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_016c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01b5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01c7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01d9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01f5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0207: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0222: Unknown result type (might be due to invalid IL or missing references)
+		if ((Object)(object)PlayerController.Local == (Object)null || (Object)(object)PlayerController.Local.LocalCameraHandler.PovPlayer == (Object)null || (NetworkBool.op_Implicit(IsSpectator) && (int)GameManager.LocalGameState != 1))
 		{
 			return false;
 		}

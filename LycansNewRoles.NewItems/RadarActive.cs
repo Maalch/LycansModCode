@@ -174,7 +174,7 @@ public class RadarActive : NetworkBehaviour
 		//IL_0118: Unknown result type (might be due to invalid IL or missing references)
 		GameManager.Rpc_BroadcastFollowSound(((SimulationBehaviour)this).Runner, NetworkString<_16>.op_Implicit("Radar"), ((Component)this).transform.position, 40f, 0.8f);
 		IEnumerable<PlayerCustom> enumerable = PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && !NetworkBool.op_Implicit(o.Phasing) && ((_detectsWolves && NetworkBool.op_Implicit(o.PlayerController.IsWolf)) || (!_detectsWolves && !NetworkBool.op_Implicit(o.PlayerController.IsWolf))));
-		float num = (_detectsWolves ? (40f * BalancingValues.ScoutRadarRadiusMultiplierByMap(GameManager.Instance.MapID)) : (15f * BalancingValues.ScoutRadarRadiusMultiplierByMap(GameManager.Instance.MapID)));
+		float num = (_detectsWolves ? (30f * BalancingValues.ScoutRadarRadiusMultiplierByMap(GameManager.Instance.MapID)) : (15f * BalancingValues.ScoutRadarRadiusMultiplierByMap(GameManager.Instance.MapID)));
 		foreach (PlayerCustom item in enumerable)
 		{
 			float num2 = Vector3.Distance(((Component)this).transform.position, ((Component)item.PlayerController).transform.position);

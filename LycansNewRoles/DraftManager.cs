@@ -914,18 +914,39 @@ public class DraftManager : NetworkBehaviour
 				runner.SendRpc(ptr);
 			}
 		}
-		if (runner.IsServer)
+		if (!runner.IsServer)
 		{
-			PlayerDraftData playerDraftData = Instance.PlayersDraftDataByPlayerIndex[playerIndex];
-			if (playerDraftData.MainRole == DraftPlayerMainRole.Solo)
+			return;
+		}
+		PlayerDraftData playerDraftData = Instance.PlayersDraftDataByPlayerIndex[playerIndex];
+		if (playerDraftData.MainRole == DraftPlayerMainRole.Solo)
+		{
+			if (playerDraftData.OfferedSoloRoles.Contains((PlayerCustom.PlayerNewPrimaryRole)powerOrSoloRoleIndex))
 			{
 				playerDraftData.SelectedSoloRole = (PlayerCustom.PlayerNewPrimaryRole)powerOrSoloRoleIndex;
 			}
-			else
+		}
+		else if (powerOrSoloRoleIndex > -1)
+		{
+			if (playerDraftData.OfferedPowers.Contains((PlayerCustom.PlayerPrimaryRolePower)powerOrSoloRoleIndex))
 			{
-				playerDraftData.SelectedPower = ((powerOrSoloRoleIndex > -1) ? ((PlayerCustom.PlayerPrimaryRolePower)powerOrSoloRoleIndex) : PlayerCustom.PlayerPrimaryRolePower.None);
+				playerDraftData.SelectedPower = (PlayerCustom.PlayerPrimaryRolePower)powerOrSoloRoleIndex;
 			}
-			playerDraftData.SelectedSecondaryRole = ((secondaryRoleIndex > -1) ? ((PlayerCustom.PlayerSecondaryRole)secondaryRoleIndex) : PlayerCustom.PlayerSecondaryRole.None);
+		}
+		else
+		{
+			playerDraftData.SelectedPower = PlayerCustom.PlayerPrimaryRolePower.None;
+		}
+		if (secondaryRoleIndex > -1)
+		{
+			if (playerDraftData.OfferedSecondaryRoles.Contains((PlayerCustom.PlayerSecondaryRole)secondaryRoleIndex))
+			{
+				playerDraftData.SelectedSecondaryRole = (PlayerCustom.PlayerSecondaryRole)secondaryRoleIndex;
+			}
+		}
+		else
+		{
+			playerDraftData.SelectedSecondaryRole = PlayerCustom.PlayerSecondaryRole.None;
 		}
 	}
 

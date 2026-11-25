@@ -167,10 +167,10 @@ public class UIGenericChoicePanel : MonoBehaviour
 		List<GameObject> list = new List<GameObject>();
 		EffectManager value = Traverse.Create(typeof(EffectManager)).Field<EffectManager>("_instance").Value;
 		Effect[] value2 = Traverse.Create((object)value).Field<Effect[]>("effects").Value;
-		Effect val = value2.FirstOrDefault((Effect o) => o is MuteEffect);
+		Effect val = value2.FirstOrDefault((Effect o) => o is PolymorphEffect);
 		if ((Object)(object)val != (Object)null)
 		{
-			list.Add(GetRitualistEffectButton(val, 45f));
+			list.Add(GetRitualistEffectButton(val, 10f));
 		}
 		Effect val2 = value2.FirstOrDefault((Effect o) => o is DeafnessEffect);
 		if ((Object)(object)val2 != (Object)null)

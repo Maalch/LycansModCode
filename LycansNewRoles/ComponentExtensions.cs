@@ -129,6 +129,11 @@ public static class ComponentExtensions
 		}
 	}
 
+	public static Transform FindPlayerBody(this PlayerController playerController)
+	{
+		return ((Component)playerController).transform.Find("Body");
+	}
+
 	public static Transform FindVillagerHandLeft(this PlayerController playerController)
 	{
 		return playerController.FindVillagerBaseSpine().Find("shoulder.L").Find("upper_arm.L")

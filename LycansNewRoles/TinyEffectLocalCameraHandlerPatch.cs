@@ -14,14 +14,16 @@ internal class TinyEffectLocalCameraHandlerPatch
 		//IL_001d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_003b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_005e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00df: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00f6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0103: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01b6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01bb: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01bf: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01c8: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01d6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0071: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00f5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_010c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0119: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0126: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01fb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0200: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0204: Unknown result type (might be due to invalid IL or missing references)
+		//IL_020d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_021b: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			if ((int)GameManager.LocalGameState == 0 || !((Object)(object)__instance.PovPlayer != (Object)null) || NetworkBool.op_Implicit(__instance.PovPlayer.IsDead))
@@ -30,7 +32,7 @@ internal class TinyEffectLocalCameraHandlerPatch
 			}
 			PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.PovPlayer.Ref);
 			Traverse<bool> val = Traverse.Create((object)__instance).Field<bool>("_giant");
-			if (val.Value != NetworkBool.op_Implicit(player.Tiny))
+			if (val.Value != NetworkBool.op_Implicit(player.Tiny) || val.Value != NetworkBool.op_Implicit(player.Polymorph))
 			{
 				Transform value = Traverse.Create((object)__instance).Field<Transform>("localCameraAnchorPoint").Value;
 				int value2 = Traverse.Create((object)__instance).Field<int>("_movementStatus").Value;
@@ -40,8 +42,13 @@ internal class TinyEffectLocalCameraHandlerPatch
 				bool flag = NetworkBool.op_Implicit(__instance.PovPlayer.IsWolf);
 				bool flag2 = NetworkBool.op_Implicit(__instance.PovPlayer.PlayerEffectManager.Giant);
 				bool flag3 = NetworkBool.op_Implicit(player.Tiny);
+				bool flag4 = NetworkBool.op_Implicit(player.Polymorph);
 				float num = ((movementAction == 1) ? (value3 - 0.5f) : value3);
-				if (flag)
+				if (flag4)
+				{
+					num = ((movementAction == 1) ? 0.7f : 1f);
+				}
+				else if (flag)
 				{
 					num = (flag3 ? ((movementAction == 1) ? 0.35f : 0.5f) : ((!flag2) ? (num + 0.25f) : ((movementAction == 1) ? 7.2f : 10.2f)));
 				}
@@ -58,7 +65,7 @@ internal class TinyEffectLocalCameraHandlerPatch
 				value.localPosition = localPosition;
 				value2 = movementAction;
 				val2.Value = flag;
-				val.Value = flag2 || flag3;
+				val.Value = flag2 || flag3 || flag4;
 			}
 		}
 		catch (Exception ex)

@@ -180,6 +180,8 @@ public static class GlobalManager
 
 	public const string TiredEffectName = "LycansNewRoles.EffectTired";
 
+	public const string PolymorphEffectName = "LycansNewRoles.EffectPolymorph";
+
 	public const string DeceiverIllusionName = "LycansNewRoles.GameObjectDeceiverIllusion";
 
 	public const string AstralSpiritName = "LycansNewRoles.GameObjectAstralSpirit";
