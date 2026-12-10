@@ -47,18 +47,18 @@ public class FogChangesPatch
 		//IL_0437: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0488: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0476: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0681: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06a1: Unknown result type (might be due to invalid IL or missing references)
 		//IL_03d8: Unknown result type (might be due to invalid IL or missing references)
 		//IL_04c7: Unknown result type (might be due to invalid IL or missing references)
 		//IL_04b5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06a4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06c4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0506: Unknown result type (might be due to invalid IL or missing references)
 		//IL_04f4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06c2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06b5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06e2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06d5: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0545: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0533: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06cf: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06ef: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0584: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0572: Unknown result type (might be due to invalid IL or missing references)
 		//IL_05c3: Unknown result type (might be due to invalid IL or missing references)
@@ -66,7 +66,9 @@ public class FogChangesPatch
 		//IL_0614: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0642: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0633: Unknown result type (might be due to invalid IL or missing references)
-		//IL_066f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0662: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0653: Unknown result type (might be due to invalid IL or missing references)
+		//IL_068f: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			EGameState localGameState = GameManager.LocalGameState;
@@ -214,6 +216,10 @@ public class FogChangesPatch
 					RenderSettings.fogColor = BalancingValues.SleepingGasSleepyFogColor;
 				}
 				else if (player.NewPrimaryRole == PlayerCustom.PlayerNewPrimaryRole.Zombie)
+				{
+					RenderSettings.fogColor = BalancingValues.ZombieFogColor;
+				}
+				else if (NetworkBool.op_Implicit(player.Polymorph))
 				{
 					RenderSettings.fogColor = BalancingValues.ZombieFogColor;
 				}

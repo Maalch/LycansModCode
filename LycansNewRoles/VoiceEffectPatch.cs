@@ -121,34 +121,34 @@ internal class VoiceEffectPatch
 		//IL_033d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0345: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0394: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0407: Unknown result type (might be due to invalid IL or missing references)
+		//IL_040a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_03d7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0414: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0421: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0417: Unknown result type (might be due to invalid IL or missing references)
 		//IL_042e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04aa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04ba: Unknown result type (might be due to invalid IL or missing references)
 		//IL_043b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0461: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0448: Unknown result type (might be due to invalid IL or missing references)
 		//IL_046e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04df: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0515: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0652: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0642: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0670: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0665: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0682: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0690: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0574: Unknown result type (might be due to invalid IL or missing references)
-		//IL_057f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06f2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06cc: Unknown result type (might be due to invalid IL or missing references)
-		//IL_05c2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_05cd: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0615: Unknown result type (might be due to invalid IL or missing references)
-		//IL_061d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0781: Unknown result type (might be due to invalid IL or missing references)
-		//IL_072d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0455: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04ef: Unknown result type (might be due to invalid IL or missing references)
+		//IL_047b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0525: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0669: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0659: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0687: Unknown result type (might be due to invalid IL or missing references)
+		//IL_067c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0699: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06a7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_058b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0596: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0709: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06e3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05d9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05e4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_062c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0634: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0798: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0744: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			if ((int)GameManager.LocalGameState == 0)
@@ -265,10 +265,12 @@ internal class VoiceEffectPatch
 				value2.mute = true;
 				return;
 			}
-			if (NetworkBool.op_Implicit(player.Mute) || NetworkBool.op_Implicit(player.Polymorph) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Petrified) || (NetworkBool.op_Implicit(player.Isolation) && !NetworkBool.op_Implicit(povPlayer.IsWolf) && player2.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Zombie) || (NetworkBool.op_Implicit(player2.Isolation) && !NetworkBool.op_Implicit(value.IsWolf)))
+			bool flag = false;
+			if (NetworkBool.op_Implicit(player.Mute) || NetworkBool.op_Implicit(player.Polymorph) || player.IsSeenAsSheepByPlayer(player2) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Petrified) || (NetworkBool.op_Implicit(player.Isolation) && !NetworkBool.op_Implicit(povPlayer.IsWolf) && player2.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Zombie) || (NetworkBool.op_Implicit(player2.Isolation) && !NetworkBool.op_Implicit(value.IsWolf)))
 			{
 				value2.maxDistance = 0f;
 				value2.mute = true;
+				flag = true;
 			}
 			if (player2.SecondaryRole == PlayerCustom.PlayerSecondaryRole.BothTelepath && NetworkBool.op_Implicit(player2.SecondaryRolePowerActive))
 			{
@@ -280,7 +282,7 @@ internal class VoiceEffectPatch
 				value2.maxDistance = 0f;
 				value2.mute = true;
 			}
-			if (player2.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Tracker && NetworkBool.op_Implicit(player2.NewPrimaryRoleUniqueBool))
+			if (player2.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Tracker && NetworkBool.op_Implicit(player2.NewPrimaryRoleUniqueBool) && !flag)
 			{
 				float num4 = 99f;
 				foreach (PlayerCustom item in PlayerCustomRegistry.Where((PlayerCustom o) => NetworkBool.op_Implicit(o.Tracked)))

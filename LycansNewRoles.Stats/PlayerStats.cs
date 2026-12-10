@@ -131,6 +131,8 @@ public class PlayerStats
 
 	public const string DeathTypeVengeance = "VENGEANCE";
 
+	public const string DeathTypeGuard = "GUARD";
+
 	public string ID;
 
 	public string Username;
@@ -227,6 +229,7 @@ public class PlayerStats
 			"HUNT_FAILED" => 23, 
 			"MOLE" => 24, 
 			"VENGEANCE" => 25, 
+			"GUARD" => 26, 
 			_ => 0, 
 		};
 	}
@@ -260,6 +263,7 @@ public class PlayerStats
 			23 => "HUNT_FAILED", 
 			24 => "MOLE", 
 			25 => "VENGEANCE", 
+			26 => "GUARD", 
 			_ => "", 
 		};
 	}

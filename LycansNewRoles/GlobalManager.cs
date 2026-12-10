@@ -214,6 +214,8 @@ public static class GlobalManager
 
 	public const string CultistSpiritName = "LycansNewRoles.GameObjectCultistSpirit";
 
+	public const string InquisitorSpiritName = "LycansNewRoles.GameObjectInquisitorSpirit";
+
 	public const string HermitHideoutName = "LycansNewRoles.GameObjectHermitHideout";
 
 	public const string HostParasiteName = "LycansNewRoles.GameObjectHostParasite";

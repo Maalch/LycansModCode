@@ -10,8 +10,6 @@ namespace LycansNewRoles.NewItems;
 [NetworkBehaviourWeaved(2)]
 public class RadarActive : NetworkBehaviour
 {
-	public static GameObject GrenadeExplosionParticleSystemPrefab;
-
 	private Rigidbody _rigidbody;
 
 	private Stopwatch _pulseWatch = new Stopwatch();

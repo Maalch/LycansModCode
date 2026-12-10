@@ -42,7 +42,7 @@ public static class UpdateRoleUtility
 		switch ((int)playerRole)
 		{
 		case 0:
-			result = (((uint)(primaryRolePower - 29) > 1u) ? GameUI.VillagerColor : PlayerCustom.GetPrimaryRolePowerColor(primaryRolePower));
+			result = (((uint)(primaryRolePower - 30) > 3u) ? GameUI.VillagerColor : PlayerCustom.GetPrimaryRolePowerColor(primaryRolePower));
 			break;
 		case 1:
 			result = GameUI.WolfColor;
@@ -140,11 +140,11 @@ public static class UpdateRoleUtility
 		//IL_0adb: Unknown result type (might be due to invalid IL or missing references)
 		//IL_096d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0972: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1019: Unknown result type (might be due to invalid IL or missing references)
-		//IL_101e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1573: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1e15: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1e5c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1025: Unknown result type (might be due to invalid IL or missing references)
+		//IL_102a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_157f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1e21: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1e68: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0416: Unknown result type (might be due to invalid IL or missing references)
 		//IL_041b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0602: Unknown result type (might be due to invalid IL or missing references)
@@ -152,16 +152,19 @@ public static class UpdateRoleUtility
 		//IL_09ef: Unknown result type (might be due to invalid IL or missing references)
 		//IL_09f4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00a9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e3d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e42: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0edc: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ee1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1046: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1429: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1cff: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1d09: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1c5b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1c65: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e49: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e4e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ee8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0eed: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1052: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1435: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1d0b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1d15: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1c67: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1c71: Unknown result type (might be due to invalid IL or missing references)
+		//IL_20e8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_20ed: Unknown result type (might be due to invalid IL or missing references)
+		//IL_20a9: Unknown result type (might be due to invalid IL or missing references)
 		//IL_046d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0472: Unknown result type (might be due to invalid IL or missing references)
 		//IL_051c: Unknown result type (might be due to invalid IL or missing references)
@@ -178,13 +181,15 @@ public static class UpdateRoleUtility
 		//IL_0a57: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0ba8: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bad: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0dbd: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e67: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e6c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f06: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f0b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1132: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1070: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0dc9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e73: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e78: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f12: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f17: Unknown result type (might be due to invalid IL or missing references)
+		//IL_113e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_107c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_21ad: Unknown result type (might be due to invalid IL or missing references)
+		//IL_2101: Unknown result type (might be due to invalid IL or missing references)
 		//IL_08ef: Unknown result type (might be due to invalid IL or missing references)
 		//IL_08f4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0791: Unknown result type (might be due to invalid IL or missing references)
@@ -195,24 +200,28 @@ public static class UpdateRoleUtility
 		//IL_0c1f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_029b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02a0: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1144: Unknown result type (might be due to invalid IL or missing references)
-		//IL_110b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1110: Unknown result type (might be due to invalid IL or missing references)
-		//IL_109c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_10a1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1150: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1117: Unknown result type (might be due to invalid IL or missing references)
+		//IL_111c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10a8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_10ad: Unknown result type (might be due to invalid IL or missing references)
+		//IL_2174: Unknown result type (might be due to invalid IL or missing references)
+		//IL_2179: Unknown result type (might be due to invalid IL or missing references)
+		//IL_2127: Unknown result type (might be due to invalid IL or missing references)
+		//IL_212c: Unknown result type (might be due to invalid IL or missing references)
 		//IL_081f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0824: Unknown result type (might be due to invalid IL or missing references)
 		//IL_071d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0722: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02d0: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02d5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1152: Unknown result type (might be due to invalid IL or missing references)
+		//IL_115e: Unknown result type (might be due to invalid IL or missing references)
 		//IL_016f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0174: Unknown result type (might be due to invalid IL or missing references)
-		//IL_11c5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_11ca: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1184: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1189: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11d1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11d6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1190: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1195: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01a7: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01ac: Unknown result type (might be due to invalid IL or missing references)
 		TickTimer primaryRolePowerCooldownTimer;
@@ -311,9 +320,9 @@ public static class UpdateRoleUtility
 			primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
 			if (((TickTimer)(ref primaryRolePowerCooldownTimer)).IsRunning)
 			{
-				string translation3 = TranslationManager.Instance.GetTranslation("NALES_ROLE_BEAST_AVAILABLE_IN");
+				string translation5 = TranslationManager.Instance.GetTranslation("NALES_ROLE_BEAST_AVAILABLE_IN");
 				primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
-				return translation3.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
+				return translation5.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
 			}
 			return TranslationManager.Instance.GetTranslation("NALES_ROLE_BEAST_UNAVAILABLE");
 		case PlayerCustom.PlayerNewPrimaryRole.Mercenary:
@@ -408,9 +417,9 @@ public static class UpdateRoleUtility
 				primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
 				if (((TickTimer)(ref primaryRolePowerCooldownTimer)).IsRunning)
 				{
-					string translation2 = TranslationManager.Instance.GetTranslation("NALES_ROLE_DECEIVER_AVAILABLE_IN");
+					string translation = TranslationManager.Instance.GetTranslation("NALES_ROLE_DECEIVER_AVAILABLE_IN");
 					primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
-					return translation2.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
+					return translation.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
 				}
 				return TranslationManager.Instance.GetTranslation("NALES_ROLE_DECEIVER_UNAVAILABLE");
 			case PlayerCustom.PlayerPrimaryRolePower.Warlock:
@@ -421,9 +430,9 @@ public static class UpdateRoleUtility
 				primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
 				if (((TickTimer)(ref primaryRolePowerCooldownTimer)).IsRunning)
 				{
-					string translation = TranslationManager.Instance.GetTranslation("NALES_ROLE_WARLOCK_AVAILABLE_IN");
+					string translation4 = TranslationManager.Instance.GetTranslation("NALES_ROLE_WARLOCK_AVAILABLE_IN");
 					primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
-					return translation.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
+					return translation4.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
 				}
 				return TranslationManager.Instance.GetTranslation("NALES_ROLE_WARLOCK_UNAVAILABLE");
 			case PlayerCustom.PlayerPrimaryRolePower.Saboteur:
@@ -591,6 +600,39 @@ public static class UpdateRoleUtility
 					return TranslationManager.Instance.GetTranslation("NALES_ROLE_PURIFIER_AVAILABLE").Replace("{0}", Mathf.FloorToInt((float)(playerCustom.PrimaryRolePowerCurrentMaterials * 100 / playerCustom.PowerMaterialsInfo.RequiredMaterials)).ToString());
 				}
 				return TranslationManager.Instance.GetTranslation("NALES_ROLE_PURIFIER_UNAVAILABLE").Replace("{0}", Mathf.FloorToInt((float)(playerCustom.PrimaryRolePowerCurrentMaterials * 100 / playerCustom.PowerMaterialsInfo.RequiredMaterials)).ToString());
+			case PlayerCustom.PlayerPrimaryRolePower.Guard:
+				if (playerCustom.PrimaryRolePowerRemainingUses > 0)
+				{
+					if (NetworkBool.op_Implicit(playerCustom.NewPrimaryRoleUniqueBool))
+					{
+						return TranslationManager.Instance.GetTranslation("NALES_ROLE_GUARD_AVAILABLE_ARMOR_ACTIVE");
+					}
+					return TranslationManager.Instance.GetTranslation("NALES_ROLE_GUARD_AVAILABLE_ARMOR_INACTIVE");
+				}
+				primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
+				if (((TickTimer)(ref primaryRolePowerCooldownTimer)).IsRunning)
+				{
+					if (NetworkBool.op_Implicit(playerCustom.NewPrimaryRoleUniqueBool))
+					{
+						string translation2 = TranslationManager.Instance.GetTranslation("NALES_ROLE_GUARD_AVAILABLE_IN_ARMOR_ACTIVE");
+						primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
+						return translation2.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
+					}
+					string translation3 = TranslationManager.Instance.GetTranslation("NALES_ROLE_GUARD_AVAILABLE_IN_ARMOR_INACTIVE");
+					primaryRolePowerCooldownTimer = playerCustom.PrimaryRolePowerCooldownTimer;
+					return translation3.Replace("{0}", Mathf.CeilToInt(((TickTimer)(ref primaryRolePowerCooldownTimer)).RemainingTime(((SimulationBehaviour)playerCustom).Runner).Value).ToString());
+				}
+				if (NetworkBool.op_Implicit(playerCustom.NewPrimaryRoleUniqueBool))
+				{
+					return TranslationManager.Instance.GetTranslation("NALES_ROLE_GUARD_UNAVAILABLE_ARMOR_ACTIVE");
+				}
+				return TranslationManager.Instance.GetTranslation("NALES_ROLE_GUARD_UNAVAILABLE_ARMOR_INACTIVE");
+			case PlayerCustom.PlayerPrimaryRolePower.Inquisitor:
+				if (playerCustom.PrimaryRolePowerCurrentMaterials >= playerCustom.PowerMaterialsInfo.RequiredMaterials)
+				{
+					return TranslationManager.Instance.GetTranslation("NALES_ROLE_INQUISITOR_AVAILABLE").Replace("{0}", Mathf.FloorToInt((float)(playerCustom.PrimaryRolePowerCurrentMaterials * 100 / playerCustom.PowerMaterialsInfo.RequiredMaterials)).ToString());
+				}
+				return TranslationManager.Instance.GetTranslation("NALES_ROLE_INQUISITOR_UNAVAILABLE").Replace("{0}", Mathf.FloorToInt((float)(playerCustom.PrimaryRolePowerCurrentMaterials * 100 / playerCustom.PowerMaterialsInfo.RequiredMaterials)).ToString());
 			default:
 				return null;
 			}

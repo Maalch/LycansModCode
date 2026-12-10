@@ -17,6 +17,8 @@ public class PlayerAstralSpiritComponent : NetworkBehaviour
 
 	public bool Movable = false;
 
+	private GameObject _visual;
+
 	private Stopwatch _movableWatch = new Stopwatch();
 
 	public bool CanShift = false;
@@ -46,6 +48,13 @@ public class PlayerAstralSpiritComponent : NetworkBehaviour
 			}
 			Unsafe.Write(base.Ptr, value);
 		}
+	}
+
+	public PlayerAstralSpiritCameraHandler CameraHandler => _cameraHandler;
+
+	private void Awake()
+	{
+		_visual = ((Component)((Component)this).transform.Find("Visual")).gameObject;
 	}
 
 	public override void Spawned()
@@ -89,17 +98,15 @@ public class PlayerAstralSpiritComponent : NetworkBehaviour
 		//IL_0008: Unknown result type (might be due to invalid IL or missing references)
 		//IL_000d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0027: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0056: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0068: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0072: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0099: Unknown result type (might be due to invalid IL or missing references)
-		//IL_009e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_017b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0046: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0050: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0077: Unknown result type (might be due to invalid IL or missing references)
+		//IL_007c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0159: Unknown result type (might be due to invalid IL or missing references)
 		if (!(changed.Behaviour.Ref == PlayerRef.None))
 		{
 			PlayerCustom player = PlayerCustomRegistry.GetPlayer(changed.Behaviour.Ref);
 			player.AstralSpirit = changed.Behaviour;
-			((Component)changed.Behaviour).transform.position = ((Component)player.PlayerController).transform.position;
 			if (changed.Behaviour.Ref == PlayerController.Local.Ref)
 			{
 				Quaternion rotation = ((Component)player.PlayerController.LocalCameraHandler.LocalCamera).transform.rotation;
@@ -193,5 +200,10 @@ public class PlayerAstralSpiritComponent : NetworkBehaviour
 			GameManager.Instance.gameUI.HideInteraction();
 			CanShift = false;
 		}
+	}
+
+	public void SetVisible(bool visible)
+	{
+		_visual.SetActive(visible);
 	}
 }

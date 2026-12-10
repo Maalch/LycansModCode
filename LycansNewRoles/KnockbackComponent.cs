@@ -160,6 +160,7 @@ public class KnockbackComponent : MonoBehaviour
 			if (((CustomTickTimer)(ref effectTimer)).NormalizedValue(((SimulationBehaviour)_playerController).Runner) >= 0.25f)
 			{
 				_playerController.PlayerEffectManager.RemoveEffect(((SimulationBehaviour)val).Object.Id);
+				PlayerCustom.ApplyEffectToPlayer(_playerController, "LycansNewRoles.EffectChasing", ((SimulationBehaviour)player).Runner, 1f, 4f);
 			}
 		}
 	}

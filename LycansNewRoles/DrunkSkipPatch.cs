@@ -23,10 +23,10 @@ internal class DrunkSkipPatch
 				PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.Ref);
 				if (NetworkBool.op_Implicit(player.Confused) && Random.value < 0.65f)
 				{
-					PlayerController val = CollectionsUtil.Grab<PlayerController>(PlayerRegistry.Where((Predicate<PlayerController>)((PlayerController o) => !NetworkBool.op_Implicit(o.IsDead) && o.Ref != __instance.Ref)).ToList(), 1).First();
+					PlayerCustom playerCustom = CollectionsUtil.Grab<PlayerCustom>(PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != __instance.Ref).ToList(), 1).First();
 					PlayerController obj = __instance;
-					PlayerRef val2 = val.Ref;
-					obj.IdVoted = ((PlayerRef)(ref val2)).PlayerId;
+					PlayerRef val = playerCustom.Ref;
+					obj.IdVoted = ((PlayerRef)(ref val)).PlayerId;
 					return false;
 				}
 			}

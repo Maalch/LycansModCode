@@ -638,14 +638,14 @@ internal class GiveNewRolesPatch
 		obj3.onExit = (Action<EGameState>)Delegate.Combine(obj3.onExit, (Action<EGameState>)delegate(EGameState state)
 		{
 			//IL_0018: Unknown result type (might be due to invalid IL or missing references)
-			//IL_07e5: Unknown result type (might be due to invalid IL or missing references)
+			//IL_07f2: Unknown result type (might be due to invalid IL or missing references)
 			//IL_009f: Unknown result type (might be due to invalid IL or missing references)
-			//IL_0762: Unknown result type (might be due to invalid IL or missing references)
-			//IL_0764: Invalid comparison between Unknown and I4
+			//IL_076f: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0771: Invalid comparison between Unknown and I4
 			//IL_0124: Unknown result type (might be due to invalid IL or missing references)
 			//IL_010b: Unknown result type (might be due to invalid IL or missing references)
-			//IL_077a: Unknown result type (might be due to invalid IL or missing references)
-			//IL_0780: Invalid comparison between Unknown and I4
+			//IL_0787: Unknown result type (might be due to invalid IL or missing references)
+			//IL_078d: Invalid comparison between Unknown and I4
 			//IL_0167: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0174: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0180: Unknown result type (might be due to invalid IL or missing references)
@@ -684,6 +684,7 @@ internal class GiveNewRolesPatch
 			//IL_06e2: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0725: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0739: Unknown result type (might be due to invalid IL or missing references)
+			//IL_0746: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0707: Unknown result type (might be due to invalid IL or missing references)
 			//IL_0718: Unknown result type (might be due to invalid IL or missing references)
 			if (((SimulationBehaviour)gameState).Runner.IsServer && !NetworkBool.op_Implicit(GameManager.Instance.BattleRoyale))
@@ -839,6 +840,7 @@ internal class GiveNewRolesPatch
 						allPlayer6.MayorVoteTarget = PlayerRef.None;
 						allPlayer6.LootCollectedTodayDuringDay = 0;
 						allPlayer6.ForcedTransformation = NetworkBool.op_Implicit(false);
+						allPlayer6.MarkedByInquisitor = NetworkBool.op_Implicit(false);
 					}
 					if ((int)state == 2)
 					{
@@ -1164,7 +1166,7 @@ internal class GiveNewRolesPatch
 					}
 					if (NetworkBool.op_Implicit(Plugin.CustomConfig.ForceWolfTransformation) && !NetworkBool.op_Implicit(BeastManager.Instance.BeastActive) && !NetworkBool.op_Implicit(CultistManager.Instance.CultistActive))
 					{
-						foreach (PlayerCustom item15 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && (int)o.PlayerController.Role == 1 && o.WolfDaysWithoutTransformation >= 3))
+						foreach (PlayerCustom item15 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && (int)o.PlayerController.Role == 1 && !NetworkBool.op_Implicit(o.IsWolfPup) && o.WolfDaysWithoutTransformation >= 3))
 						{
 							item15.ForcedTransformation = NetworkBool.op_Implicit(true);
 							PlayerCustom.ApplyEffectToPlayer(item15.PlayerController, "LycansNewRoles.EffectTransformation", ((SimulationBehaviour)gameState).Runner, 1f, 20f);
@@ -1280,7 +1282,7 @@ internal class GiveNewRolesPatch
 			}, (NetworkObjectPredictionKey?)null, true, (NetworkObject)null);
 			((Component)val).transform.position = position;
 			((Component)val).GetComponent<PlayerSummonedSpiritComponent>().Init(specificNewPrimaryRole2.Ref);
-			PlayerCustom.ApplyEffectToPlayer(specificNewPrimaryRole2.PlayerController, "LycansNewRoles.EffectParalyzed", ((SimulationBehaviour)gameState).Runner, 1f, 8f);
+			PlayerCustom.ApplyEffectToPlayer(specificNewPrimaryRole2.PlayerController, "LycansNewRoles.EffectParalyzed", ((SimulationBehaviour)gameState).Runner, 1f, 6f);
 		}
 	}
 }

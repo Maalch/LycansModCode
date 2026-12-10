@@ -36,12 +36,16 @@ public class PlayerPolymorphComponent : MonoBehaviour
 
 	private void Update()
 	{
-		//IL_0015: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0076: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00b9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0112: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0127: Unknown result type (might be due to invalid IL or missing references)
-		if (!((Object)(object)_playerCustom == (Object)null) && NetworkBool.op_Implicit(_playerCustom.Polymorph))
+		//IL_0012: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0031: Unknown result type (might be due to invalid IL or missing references)
+		//IL_003e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00c4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_005a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0060: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0107: Unknown result type (might be due to invalid IL or missing references)
+		PlayerController povPlayer = PlayerController.Local.LocalCameraHandler.PovPlayer;
+		PlayerCustom player = PlayerCustomRegistry.GetPlayer(povPlayer.Ref);
+		if ((Object)(object)_playerCustom != (Object)null && (NetworkBool.op_Implicit(_playerCustom.Polymorph) || (NetworkBool.op_Implicit(povPlayer.IsWolf) && player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Enraged && _playerCustom.Ref != povPlayer.Ref)))
 		{
 			switch (_playerCustom.PlayerController.MovementAction)
 			{
@@ -58,7 +62,7 @@ public class PlayerPolymorphComponent : MonoBehaviour
 			if (NetworkBool.op_Implicit(_playerCustom.PlayerController.IsTalking) && (!_sheepSoundCooldown.IsRunning || _sheepSoundCooldown.ElapsedMilliseconds >= 3000))
 			{
 				string text = CollectionsUtil.Grab<string>(SheepSoundNames, 1).First();
-				GameManager.Rpc_BroadcastFollowSound(((SimulationBehaviour)_playerCustom).Runner, NetworkString<_16>.op_Implicit(text), ((Component)_playerCustom.PlayerController).transform.position, 10f, 1f);
+				AudioManager.PlayAndFollow(text, ((Component)_playerCustom.PlayerController).transform, (MixerTarget)2, 10f, 0.6f);
 				_sheepSoundCooldown.Restart();
 			}
 		}

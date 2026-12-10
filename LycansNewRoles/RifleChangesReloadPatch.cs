@@ -12,8 +12,9 @@ internal class RifleChangesReloadPatch
 	{
 		//IL_0003: Unknown result type (might be due to invalid IL or missing references)
 		//IL_002f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_009d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00a3: Invalid comparison between Unknown and I4
+		//IL_00c5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00cb: Invalid comparison between Unknown and I4
+		//IL_0079: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			PlayerCustom player = PlayerCustomRegistry.GetPlayer(((Item)__instance).Owner);
@@ -24,6 +25,11 @@ internal class RifleChangesReloadPatch
 			}
 			if (PlayerCustom.IsPrimaryRolePowerForEliteVillagers(player.PrimaryRolePower) && player.PrimaryRolePower != PlayerCustom.PlayerPrimaryRolePower.Hunter)
 			{
+				if (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Guard)
+				{
+					__result = !NetworkBool.op_Implicit(player.NewPrimaryRoleUniqueBool);
+					return false;
+				}
 				__result = (float)player.PrimaryRolePowerCurrentMaterials < (float)player.PowerMaterialsInfo.RequiredMaterials * player.PowerMaterialsInfo.MaximumMaterialsPercentage;
 				return false;
 			}

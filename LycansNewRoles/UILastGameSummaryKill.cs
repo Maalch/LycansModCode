@@ -64,8 +64,8 @@ public class UILastGameSummaryKill : MonoBehaviour
 
 	public void UpdateData(LastGameSummaryKill data)
 	{
-		//IL_0589: Unknown result type (might be due to invalid IL or missing references)
-		//IL_05ad: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05b8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05dc: Unknown result type (might be due to invalid IL or missing references)
 		((Component)_timingIcon).gameObject.SetActive(true);
 		switch (data.Timing)
 		{
@@ -131,6 +131,7 @@ public class UILastGameSummaryKill : MonoBehaviour
 		case "OTHER_AGENT":
 		case "ASSASSIN":
 		case "VENGEANCE":
+		case "GUARD":
 			_deathTypeIcon.sprite = DeathTypeSpriteAssassin;
 			break;
 		}

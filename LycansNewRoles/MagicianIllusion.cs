@@ -241,8 +241,8 @@ public class MagicianIllusion : NetworkBehaviour
 			changed.Behaviour._layerMask = Traverse.Create((object)((Component)changed.Behaviour._creatorCustom.PlayerController).GetComponent<PlayerGroundDetection>()).Field<LayerMask>("layerMask").Value;
 			if (((SimulationBehaviour)changed.Behaviour).Runner.IsServer)
 			{
-				PlayerController val = CollectionsUtil.Grab<PlayerController>(PlayerRegistry.Where((Predicate<PlayerController>)((PlayerController o) => !NetworkBool.op_Implicit(o.IsDead) && (int)o.Role != 1)).ToList(), 1).First();
-				changed.Behaviour.TargetRef = val.Ref;
+				PlayerCustom playerCustom = CollectionsUtil.Grab<PlayerCustom>(PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && (int)o.PlayerController.Role != 1).ToList(), 1).First();
+				changed.Behaviour.TargetRef = playerCustom.Ref;
 			}
 			changed.Behaviour._nextCheckWatch.Restart();
 			changed.Behaviour.UpdateVisibility();

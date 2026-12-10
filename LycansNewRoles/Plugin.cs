@@ -19,7 +19,7 @@ using UnityEngine;
 
 namespace LycansNewRoles;
 
-[BepInPlugin("LycansNewRoles", "Lycans New Roles", "0.381")]
+[BepInPlugin("LycansNewRoles", "Lycans New Roles", "0.386")]
 public class Plugin : BaseUnityPlugin
 {
 	public static NetworkObject NetworkObject;
@@ -143,6 +143,8 @@ public class Plugin : BaseUnityPlugin
 	public const string SoundConfusionStun = "ConfusionStun";
 
 	public const string SoundPolymorph = "Polymorph";
+
+	public const string SoundGuardAttack = "GuardAttack";
 
 	public const string SoundSheepTalking1 = "SheepTalking1";
 
@@ -268,14 +270,14 @@ public class Plugin : BaseUnityPlugin
 		//IL_01ba: Expected O, but got Unknown
 		//IL_01e4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01eb: Expected O, but got Unknown
-		//IL_2115: Unknown result type (might be due to invalid IL or missing references)
-		//IL_2131: Unknown result type (might be due to invalid IL or missing references)
-		//IL_215f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_217b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_3256: Unknown result type (might be due to invalid IL or missing references)
-		//IL_3298: Unknown result type (might be due to invalid IL or missing references)
-		//IL_3926: Unknown result type (might be due to invalid IL or missing references)
-		//IL_39ac: Unknown result type (might be due to invalid IL or missing references)
+		//IL_219a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_21b6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_21e4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_2200: Unknown result type (might be due to invalid IL or missing references)
+		//IL_39fc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_3a82: Unknown result type (might be due to invalid IL or missing references)
+		//IL_330b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_334d: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			NewEffects.Clear();
@@ -653,18 +655,28 @@ public class Plugin : BaseUnityPlugin
 			((Component)val51.transform.Find("Camera")).gameObject.AddComponent<PlayerSummonedSpiritCameraHandler>();
 			((Object)val51).name = "LycansNewRoles.GameObjectCultistSpirit";
 			RegisterGameObject(val51, "LycansNewRoles.GameObjectCultistSpirit");
-			GameObject val52 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PurifierActive"));
+			GameObject val52 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PlayerInquisitorSpirit"));
 			val52.AddComponent<NetworkObject>();
-			val52.AddComponent<NetworkTransform>();
-			val52.AddComponent<PurifierActive>();
-			((Object)val52).name = "LycansNewRoles.ItemPurifierActive";
-			RegisterGameObject(val52, "LycansNewRoles.ItemPurifierActive");
-			GameObject val53 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PurifierFire"));
+			val52.AddComponent<PlayerAstralSpiritComponent>();
+			PlayerAstralSpiritNetworkCharacterController playerAstralSpiritNetworkCharacterController2 = val52.AddComponent<PlayerAstralSpiritNetworkCharacterController>();
+			((NetworkCharacterControllerPrototypeCustom)playerAstralSpiritNetworkCharacterController2).acceleration = 500f;
+			((NetworkCharacterControllerPrototypeCustom)playerAstralSpiritNetworkCharacterController2).braking = 500f;
+			val52.AddComponent<PlayerAstralSpiritInputHandler>();
+			((Component)val52.transform.Find("Camera")).gameObject.AddComponent<PlayerAstralSpiritCameraHandler>();
+			((Object)val52).name = "LycansNewRoles.GameObjectInquisitorSpirit";
+			RegisterGameObject(val52, "LycansNewRoles.GameObjectInquisitorSpirit");
+			GameObject val53 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PurifierActive"));
 			val53.AddComponent<NetworkObject>();
 			val53.AddComponent<NetworkTransform>();
-			val53.AddComponent<PurifierFire>();
-			((Object)val53).name = "LycansNewRoles.ItemPurifierFire";
-			RegisterGameObject(val53, "LycansNewRoles.ItemPurifierFire");
+			val53.AddComponent<PurifierActive>();
+			((Object)val53).name = "LycansNewRoles.ItemPurifierActive";
+			RegisterGameObject(val53, "LycansNewRoles.ItemPurifierActive");
+			GameObject val54 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PurifierFire"));
+			val54.AddComponent<NetworkObject>();
+			val54.AddComponent<NetworkTransform>();
+			val54.AddComponent<PurifierFire>();
+			((Object)val54).name = "LycansNewRoles.ItemPurifierFire";
+			RegisterGameObject(val54, "LycansNewRoles.ItemPurifierFire");
 			AddGameObjectToList("LycansNewRoles.GameObjectDeceiverIllusion", typeof(DeceiverIllusionComponent));
 			PlayerCustom.PlayerCustomColliderPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PlayerCustomCollider"));
 			PlayerCustom.PlayerCustomColliderPrefab.SetActive(false);
@@ -785,6 +797,8 @@ public class Plugin : BaseUnityPlugin
 			PlayerPolymorphComponent.PolymorphSheepPrefab.SetActive(false);
 			PlayerPolymorphComponent.PolymorphEffectPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("PolymorphEffect"));
 			PlayerPolymorphComponent.PolymorphEffectPrefab.SetActive(false);
+			PlayerCustom.GuardAttackParticleSystemPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("GuardAttackParticleSystem"));
+			PlayerCustom.GuardAttackParticleSystemPrefab.SetActive(false);
 			MinimapPlayerComponent.MinimapPlayerPrefab = Object.Instantiate<GameObject>(NewMapsCoreBundle.LoadAsset<GameObject>("MinimapPlayer"));
 			MinimapPlayerComponent.MinimapPlayerPrefab.AddComponent<MinimapPlayerComponent>();
 			MinimapPlayerComponent.MinimapPlayerPrefab.SetActive(false);
@@ -827,111 +841,111 @@ public class Plugin : BaseUnityPlugin
 			MinimapAcrobatSpotComponent.MinimapAcrobatSpotPrefab = Object.Instantiate<GameObject>(NewMapsCoreBundle.LoadAsset<GameObject>("MinimapAcrobatSpot"));
 			MinimapAcrobatSpotComponent.MinimapAcrobatSpotPrefab.AddComponent<MinimapAcrobatSpotComponent>();
 			MinimapAcrobatSpotComponent.MinimapAcrobatSpotPrefab.SetActive(false);
-			GameObject val54 = Object.Instantiate<GameObject>(NewMapsCoreBundle.LoadAsset<GameObject>("MinimapParent"), ((Component)Traverse.Create((object)GameManager.Instance).Field<GameUI>("gameUI").Value).transform.Find("Canvas"));
-			Minimap = val54.AddComponent<MinimapComponent>();
+			GameObject val55 = Object.Instantiate<GameObject>(NewMapsCoreBundle.LoadAsset<GameObject>("MinimapParent"), ((Component)Traverse.Create((object)GameManager.Instance).Field<GameUI>("gameUI").Value).transform.Find("Canvas"));
+			Minimap = val55.AddComponent<MinimapComponent>();
 			Minimap.SetState(MinimapComponent.MinimapState.Inactive);
-			GameObject val55 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("ExorcistDetector"));
-			val55.AddComponent<NetworkObject>();
-			val55.AddComponent<NetworkTransform>();
-			val55.AddComponent<ExorcistDetector>();
-			((Object)val55).name = "LycansNewRoles.GameObjectExorcistDetector";
-			RegisterGameObject(val55, "LycansNewRoles.GameObjectExorcistDetector");
-			GameObject val56 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("SpiritSpell"));
+			GameObject val56 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("ExorcistDetector"));
 			val56.AddComponent<NetworkObject>();
 			val56.AddComponent<NetworkTransform>();
-			val56.AddComponent<SpiritSpell>();
-			val56.AddComponent<SelfDestroyingObjectComponent>();
-			((Object)val56).name = "LycansNewRoles.GameObjectSpiritSpell";
-			RegisterGameObject(val56, "LycansNewRoles.GameObjectSpiritSpell");
-			GameObject val57 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("MerchantCoin"));
+			val56.AddComponent<ExorcistDetector>();
+			((Object)val56).name = "LycansNewRoles.GameObjectExorcistDetector";
+			RegisterGameObject(val56, "LycansNewRoles.GameObjectExorcistDetector");
+			GameObject val57 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("SpiritSpell"));
 			val57.AddComponent<NetworkObject>();
 			val57.AddComponent<NetworkTransform>();
-			val57.AddComponent<MerchantCoin>();
-			((Object)val57).name = "LycansNewRoles.GameObjectMerchantCoin";
-			RegisterGameObject(val57, "LycansNewRoles.GameObjectMerchantCoin");
-			GameObject val58 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("ScoutRadar"));
+			val57.AddComponent<SpiritSpell>();
+			val57.AddComponent<SelfDestroyingObjectComponent>();
+			((Object)val57).name = "LycansNewRoles.GameObjectSpiritSpell";
+			RegisterGameObject(val57, "LycansNewRoles.GameObjectSpiritSpell");
+			GameObject val58 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("MerchantCoin"));
 			val58.AddComponent<NetworkObject>();
 			val58.AddComponent<NetworkTransform>();
-			val58.AddComponent<ScoutRadar>();
-			((Object)val58).name = "LycansNewRoles.GameObjectScoutRadar";
-			RegisterGameObject(val58, "LycansNewRoles.GameObjectScoutRadar");
-			GameObject val59 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InvestigatorHint"));
+			val58.AddComponent<MerchantCoin>();
+			((Object)val58).name = "LycansNewRoles.GameObjectMerchantCoin";
+			RegisterGameObject(val58, "LycansNewRoles.GameObjectMerchantCoin");
+			GameObject val59 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("ScoutRadar"));
 			val59.AddComponent<NetworkObject>();
 			val59.AddComponent<NetworkTransform>();
-			val59.AddComponent<InvestigatorHint>();
-			((Object)val59).name = "LycansNewRoles.GameObjectInvestigatorHint";
-			RegisterGameObject(val59, "LycansNewRoles.GameObjectInvestigatorHint");
-			GameObject val60 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("SurvivalistHint"));
+			val59.AddComponent<ScoutRadar>();
+			((Object)val59).name = "LycansNewRoles.GameObjectScoutRadar";
+			RegisterGameObject(val59, "LycansNewRoles.GameObjectScoutRadar");
+			GameObject val60 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InvestigatorHint"));
 			val60.AddComponent<NetworkObject>();
 			val60.AddComponent<NetworkTransform>();
-			val60.AddComponent<SurvivalistHint>();
-			((Object)val60).name = "LycansNewRoles.GameObjectSurvivalistHint";
-			RegisterGameObject(val60, "LycansNewRoles.GameObjectSurvivalistHint");
-			GameObject val61 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("DiscipleAnchor"));
+			val60.AddComponent<InvestigatorHint>();
+			((Object)val60).name = "LycansNewRoles.GameObjectInvestigatorHint";
+			RegisterGameObject(val60, "LycansNewRoles.GameObjectInvestigatorHint");
+			GameObject val61 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("SurvivalistHint"));
 			val61.AddComponent<NetworkObject>();
 			val61.AddComponent<NetworkTransform>();
-			val61.AddComponent<DiscipleAnchor>();
-			((Object)val61).name = "LycansNewRoles.GameObjectDiscipleAnchor";
-			RegisterGameObject(val61, "LycansNewRoles.GameObjectDiscipleAnchor");
-			GameObject val62 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("MagicianBeacon"));
+			val61.AddComponent<SurvivalistHint>();
+			((Object)val61).name = "LycansNewRoles.GameObjectSurvivalistHint";
+			RegisterGameObject(val61, "LycansNewRoles.GameObjectSurvivalistHint");
+			GameObject val62 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("DiscipleAnchor"));
 			val62.AddComponent<NetworkObject>();
 			val62.AddComponent<NetworkTransform>();
-			val62.AddComponent<MagicianBeacon>();
-			((Object)val62).name = "LycansNewRoles.GameObjectMagicianBeaconName";
-			RegisterGameObject(val62, "LycansNewRoles.GameObjectMagicianBeaconName");
-			GameObject val63 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("CultistSkull"));
+			val62.AddComponent<DiscipleAnchor>();
+			((Object)val62).name = "LycansNewRoles.GameObjectDiscipleAnchor";
+			RegisterGameObject(val62, "LycansNewRoles.GameObjectDiscipleAnchor");
+			GameObject val63 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("MagicianBeacon"));
 			val63.AddComponent<NetworkObject>();
 			val63.AddComponent<NetworkTransform>();
-			val63.AddComponent<CultistSkull>();
-			((Object)val63).name = "LycansNewRoles.GameObjectCultistSkull";
-			RegisterGameObject(val63, "LycansNewRoles.GameObjectCultistSkull");
-			GameObject val64 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("CultistSkullSpirit"));
+			val63.AddComponent<MagicianBeacon>();
+			((Object)val63).name = "LycansNewRoles.GameObjectMagicianBeaconName";
+			RegisterGameObject(val63, "LycansNewRoles.GameObjectMagicianBeaconName");
+			GameObject val64 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("CultistSkull"));
 			val64.AddComponent<NetworkObject>();
 			val64.AddComponent<NetworkTransform>();
-			val64.AddComponent<CultistSkullSpirit>();
-			((Object)val64).name = "LycansNewRoles.GameObjectCultistSkullSpirit";
-			RegisterGameObject(val64, "LycansNewRoles.GameObjectCultistSkullSpirit");
-			GameObject val65 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("HermitHideout"));
+			val64.AddComponent<CultistSkull>();
+			((Object)val64).name = "LycansNewRoles.GameObjectCultistSkull";
+			RegisterGameObject(val64, "LycansNewRoles.GameObjectCultistSkull");
+			GameObject val65 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("CultistSkullSpirit"));
 			val65.AddComponent<NetworkObject>();
 			val65.AddComponent<NetworkTransform>();
-			val65.AddComponent<HermitHideout>();
-			val65.layer = LayerMask.NameToLayer("NoInteract");
-			((Object)val65).name = "LycansNewRoles.GameObjectHermitHideout";
-			RegisterGameObject(val65, "LycansNewRoles.GameObjectHermitHideout");
-			GameObject val66 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("HostParasite"));
+			val65.AddComponent<CultistSkullSpirit>();
+			((Object)val65).name = "LycansNewRoles.GameObjectCultistSkullSpirit";
+			RegisterGameObject(val65, "LycansNewRoles.GameObjectCultistSkullSpirit");
+			GameObject val66 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("HermitHideout"));
 			val66.AddComponent<NetworkObject>();
 			val66.AddComponent<NetworkTransform>();
-			val66.AddComponent<HostParasite>();
-			((Object)val66).name = "LycansNewRoles.GameObjectHostParasite";
-			RegisterGameObject(val66, "LycansNewRoles.GameObjectHostParasite");
-			GameObject val67 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("RunemasterRune"));
+			val66.AddComponent<HermitHideout>();
+			val66.layer = LayerMask.NameToLayer("NoInteract");
+			((Object)val66).name = "LycansNewRoles.GameObjectHermitHideout";
+			RegisterGameObject(val66, "LycansNewRoles.GameObjectHermitHideout");
+			GameObject val67 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("HostParasite"));
 			val67.AddComponent<NetworkObject>();
 			val67.AddComponent<NetworkTransform>();
-			val67.AddComponent<RunemasterRune>();
-			((Object)val67).name = "LycansNewRoles.GameObjectRunemasterRune";
-			RegisterGameObject(val67, "LycansNewRoles.GameObjectRunemasterRune");
-			GameObject val68 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("AcrobatSpot"));
+			val67.AddComponent<HostParasite>();
+			((Object)val67).name = "LycansNewRoles.GameObjectHostParasite";
+			RegisterGameObject(val67, "LycansNewRoles.GameObjectHostParasite");
+			GameObject val68 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("RunemasterRune"));
 			val68.AddComponent<NetworkObject>();
 			val68.AddComponent<NetworkTransform>();
-			val68.AddComponent<AcrobatSpot>();
-			((Object)val68).name = "LycansNewRoles.GameObjectAcrobatSpot";
-			RegisterGameObject(val68, "LycansNewRoles.GameObjectAcrobatSpot");
-			GameObject val69 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InventorDeviceSmoke"));
+			val68.AddComponent<RunemasterRune>();
+			((Object)val68).name = "LycansNewRoles.GameObjectRunemasterRune";
+			RegisterGameObject(val68, "LycansNewRoles.GameObjectRunemasterRune");
+			GameObject val69 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("AcrobatSpot"));
 			val69.AddComponent<NetworkObject>();
 			val69.AddComponent<NetworkTransform>();
-			val69.AddComponent<InventorSmoke>();
-			((Object)val69).name = "LycansNewRoles.GameObjectInventorSmoke";
-			RegisterGameObject(val69, "LycansNewRoles.GameObjectInventorSmoke");
+			val69.AddComponent<AcrobatSpot>();
+			((Object)val69).name = "LycansNewRoles.GameObjectAcrobatSpot";
+			RegisterGameObject(val69, "LycansNewRoles.GameObjectAcrobatSpot");
+			GameObject val70 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InventorDeviceSmoke"));
+			val70.AddComponent<NetworkObject>();
+			val70.AddComponent<NetworkTransform>();
+			val70.AddComponent<InventorSmoke>();
+			((Object)val70).name = "LycansNewRoles.GameObjectInventorSmoke";
+			RegisterGameObject(val70, "LycansNewRoles.GameObjectInventorSmoke");
 			InventorSmoke.InventorSmokeForOthersPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InventorDeviceSmoke"));
 			InventorSmoke.InventorSmokeForOthersPrefab.SetActive(false);
 			InventorSmoke.InventorSmokeForInventorPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InventorDeviceSmokeForInventor"));
 			InventorSmoke.InventorSmokeForInventorPrefab.SetActive(false);
-			GameObject val70 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InventorScrap"));
-			val70.AddComponent<NetworkObject>();
-			val70.AddComponent<NetworkTransform>();
-			val70.AddComponent<InventorScrap>();
-			((Object)val70).name = "LycansNewRoles.GameObjectInventorScrap";
-			RegisterGameObject(val70, "LycansNewRoles.GameObjectInventorScrap");
+			GameObject val71 = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("InventorScrap"));
+			val71.AddComponent<NetworkObject>();
+			val71.AddComponent<NetworkTransform>();
+			val71.AddComponent<InventorScrap>();
+			((Object)val71).name = "LycansNewRoles.GameObjectInventorScrap";
+			RegisterGameObject(val71, "LycansNewRoles.GameObjectInventorScrap");
 			PlayerNewAnimationsComponent.CustomAnimatorController = NewRolesCoreBundle.LoadAsset<RuntimeAnimatorController>("PlayerCustomAnimatorController");
 			PlayerCustom.SeeThroughShaderHuman = NewRolesCoreBundle.LoadAsset<Shader>("SeeThroughShaderBlue");
 			PlayerCustom.SeeThroughShaderWolf = NewRolesCoreBundle.LoadAsset<Shader>("SeeThroughShaderRed");
@@ -988,6 +1002,7 @@ public class Plugin : BaseUnityPlugin
 			AddSoundIfNeeded("TinyCrush");
 			AddSoundIfNeeded("ConfusionStun");
 			AddSoundIfNeeded("Polymorph");
+			AddSoundIfNeeded("GuardAttack");
 			AddSoundIfNeeded("SheepTalking1");
 			AddSoundIfNeeded("SheepTalking2");
 			AddSoundIfNeeded("SheepTalking3");
@@ -1006,12 +1021,12 @@ public class Plugin : BaseUnityPlugin
 				foreach (string text in array)
 				{
 					Logger.LogInfo((object)("Load hat: " + text));
-					GameObject val71 = newHatsBundle.LoadAsset<GameObject>(text);
-					Logger.LogInfo((object)("Loaded hat: " + (object)val71));
-					GameObject val72 = Object.Instantiate<GameObject>(val71);
-					val72.SetActive(false);
-					NewHats.Add(val72);
-					Logger.LogInfo((object)("Added hat: " + (object)val72));
+					GameObject val72 = newHatsBundle.LoadAsset<GameObject>(text);
+					Logger.LogInfo((object)("Loaded hat: " + (object)val72));
+					GameObject val73 = Object.Instantiate<GameObject>(val72);
+					val73.SetActive(false);
+					NewHats.Add(val73);
+					Logger.LogInfo((object)("Added hat: " + (object)val73));
 				}
 			}
 			PetNames.Clear();
@@ -1022,27 +1037,27 @@ public class Plugin : BaseUnityPlugin
 				foreach (string text2 in array2)
 				{
 					Logger.LogInfo((object)("Load pet: " + text2));
-					GameObject val73 = petBundle.LoadAsset<GameObject>(text2);
-					Logger.LogInfo((object)("Loaded pet: " + (object)val73));
-					GameObject val74 = Object.Instantiate<GameObject>(val73);
-					val74.AddComponent<NetworkObject>();
-					val74.AddComponent<PlayerPetComponent>();
-					NetworkCharacterControllerPrototype val75 = val74.AddComponent<NetworkCharacterControllerPrototype>();
-					val75.Controller.center = new Vector3(0f, 0.8f, 0f);
-					val75.Controller.height = 1.5f;
-					val75.Controller.radius = 0.25f;
-					val75.Controller.stepOffset = 0.07f * val74.transform.localScale.x;
-					val75.Controller.slopeLimit = 45f;
-					val75.Controller.skinWidth = 0.025f;
-					val75.maxSpeed = 5f;
-					val75.acceleration = 50f;
-					val75.braking = 50f;
+					GameObject val74 = petBundle.LoadAsset<GameObject>(text2);
+					Logger.LogInfo((object)("Loaded pet: " + (object)val74));
+					GameObject val75 = Object.Instantiate<GameObject>(val74);
+					val75.AddComponent<NetworkObject>();
+					val75.AddComponent<PlayerPetComponent>();
+					NetworkCharacterControllerPrototype val76 = val75.AddComponent<NetworkCharacterControllerPrototype>();
+					val76.Controller.center = new Vector3(0f, 0.8f, 0f);
+					val76.Controller.height = 1.5f;
+					val76.Controller.radius = 0.25f;
+					val76.Controller.stepOffset = 0.07f * val75.transform.localScale.x;
+					val76.Controller.slopeLimit = 45f;
+					val76.Controller.skinWidth = 0.025f;
+					val76.maxSpeed = 5f;
+					val76.acceleration = 50f;
+					val76.braking = 50f;
 					string text3 = "Pet" + PetNames.Count + 1;
 					PetNames.Add(text3);
-					((Object)val74).name = text3;
-					val74.SetActive(false);
-					RegisterGameObject(val74, text3);
-					Logger.LogInfo((object)("Added pet: " + ((object)val74)?.ToString() + " with name " + text3));
+					((Object)val75).name = text3;
+					val75.SetActive(false);
+					RegisterGameObject(val75, text3);
+					Logger.LogInfo((object)("Added pet: " + ((object)val75)?.ToString() + " with name " + text3));
 				}
 			}
 			foreach (CharacterSkin skin in Skins)
@@ -1061,53 +1076,60 @@ public class Plugin : BaseUnityPlugin
 				string[] allAssetNames3 = skinBundle.GetAllAssetNames();
 				foreach (string item in allAssetNames3.Where((string o) => o.EndsWith(".prefab")))
 				{
-					Logger.LogInfo((object)("Load skin: " + item));
-					GameObject val76 = skinBundle.LoadAsset<GameObject>(item);
-					Logger.LogInfo((object)("Loaded skin: " + (object)val76));
-					CharacterSkin characterSkin = new CharacterSkin();
-					characterSkin.SkinMeshRenderer = Object.Instantiate<GameObject>(((Component)val76.transform.Find("SkinnedMeshRenderer")).gameObject);
-					characterSkin.DefaultShader = ((Renderer)characterSkin.SkinMeshRenderer.GetComponent<SkinnedMeshRenderer>()).material.shader;
-					characterSkin.Metarig = Object.Instantiate<GameObject>(((Component)val76.transform.Find("metarig")).gameObject);
-					characterSkin.Avatar = val76.GetComponent<Animator>().avatar;
-					characterSkin.IsOriginalSkin = false;
-					characterSkin.SkinMeshRenderer.SetActive(true);
-					characterSkin.Metarig.SetActive(true);
-					string assetTexturePrefix = item.Replace(".prefab", "");
-					foreach (string item2 in allAssetNames3.Where((string o) => o.StartsWith(assetTexturePrefix + "_skin_")))
+					try
 					{
-						characterSkin.SkinTextures.Add(skinBundle.LoadAsset<Texture>(item2));
-						Logger.LogInfo((object)("Added skin texture: " + item2));
+						Logger.LogInfo((object)("Load skin: " + item));
+						GameObject val77 = skinBundle.LoadAsset<GameObject>(item);
+						Logger.LogInfo((object)("Loaded skin: " + (object)val77));
+						CharacterSkin characterSkin = new CharacterSkin();
+						characterSkin.SkinMeshRenderer = Object.Instantiate<GameObject>(((Component)val77.transform.Find("SkinnedMeshRenderer")).gameObject);
+						characterSkin.DefaultShader = ((Renderer)characterSkin.SkinMeshRenderer.GetComponent<SkinnedMeshRenderer>()).material.shader;
+						characterSkin.Metarig = Object.Instantiate<GameObject>(((Component)val77.transform.Find("metarig")).gameObject);
+						characterSkin.Avatar = val77.GetComponent<Animator>().avatar;
+						characterSkin.IsOriginalSkin = false;
+						characterSkin.SkinMeshRenderer.SetActive(true);
+						characterSkin.Metarig.SetActive(true);
+						string assetTexturePrefix = item.Replace(".prefab", "");
+						foreach (string item2 in allAssetNames3.Where((string o) => o.StartsWith(assetTexturePrefix + "_skin_")))
+						{
+							characterSkin.SkinTextures.Add(skinBundle.LoadAsset<Texture>(item2));
+							Logger.LogInfo((object)("Added skin texture: " + item2));
+						}
+						characterSkin.SkinPetrified = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_petrified.png");
+						characterSkin.SkinZombified = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_zombie.png");
+						characterSkin.SkinPoisoned = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_poison.png");
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_blue.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_green.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_yellow.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_red.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_cyan.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_pink.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_orange.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_gray.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_purple.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_brown.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_lemon.png"));
+						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_darkblue.png"));
+						Skins.Add(characterSkin);
+						Logger.LogInfo((object)("Added skin: " + ((object)characterSkin.SkinMeshRenderer)?.ToString() + " as index " + Skins.IndexOf(characterSkin)));
 					}
-					characterSkin.SkinPetrified = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_petrified.png");
-					characterSkin.SkinZombified = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_zombie.png");
-					characterSkin.SkinPoisoned = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_poison.png");
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_blue.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_green.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_yellow.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_red.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_cyan.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_pink.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_orange.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_gray.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_purple.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_brown.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_lemon.png"));
-					characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_darkblue.png"));
-					Skins.Add(characterSkin);
-					Logger.LogInfo((object)("Added skin: " + ((object)characterSkin.SkinMeshRenderer)?.ToString() + " as index " + Skins.IndexOf(characterSkin)));
+					catch (Exception)
+					{
+						Logger.LogError((object)("Issue with skin: " + item));
+					}
 				}
 			}
 			if (!MapManager.NewMapsByIdInfo.ContainsKey(1))
 			{
-				GameObject val77 = NewMapsCoreBundle.LoadAsset<GameObject>("minimap1");
-				val77.SetActive(true);
-				MapManager.NewMapsByIdInfo[1] = new CustomMap(1, "map_1", val77.transform.Find("OffsetMultiplier"), val77.transform.Find("CameraOffset"), val77.transform.Find("Rotation"), val77.transform.localScale);
+				GameObject val78 = NewMapsCoreBundle.LoadAsset<GameObject>("minimap1");
+				val78.SetActive(true);
+				MapManager.NewMapsByIdInfo[1] = new CustomMap(1, "map_1", val78.transform.Find("OffsetMultiplier"), val78.transform.Find("CameraOffset"), val78.transform.Find("Rotation"), val78.transform.localScale);
 			}
 			if (!MapManager.NewMapsByIdInfo.ContainsKey(2))
 			{
-				GameObject val78 = NewMapsCoreBundle.LoadAsset<GameObject>("minimap2");
-				val78.SetActive(true);
-				MapManager.NewMapsByIdInfo[2] = new CustomMap(2, "map_2", val78.transform.Find("OffsetMultiplier"), val78.transform.Find("CameraOffset"), val78.transform.Find("Rotation"), val78.transform.localScale);
+				GameObject val79 = NewMapsCoreBundle.LoadAsset<GameObject>("minimap2");
+				val79.SetActive(true);
+				MapManager.NewMapsByIdInfo[2] = new CustomMap(2, "map_2", val79.transform.Find("OffsetMultiplier"), val79.transform.Find("CameraOffset"), val79.transform.Find("Rotation"), val79.transform.localScale);
 			}
 			List<Transform> list2 = Traverse.Create((object)GameManager.Instance).Field<Transform[]>("mapSpawns").Value.ToList();
 			foreach (int key in NewMapPathById.Keys)
@@ -1120,9 +1142,9 @@ public class Plugin : BaseUnityPlugin
 			Physics.IgnoreLayerCollision(27, 3);
 			Physics.IgnoreLayerCollision(27, 25);
 		}
-		catch (Exception ex)
+		catch (Exception ex2)
 		{
-			Logger.LogError((object)("Error starting plugin: " + ex));
+			Logger.LogError((object)("Error starting plugin: " + ex2));
 		}
 	}
 

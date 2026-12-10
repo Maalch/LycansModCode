@@ -123,9 +123,7 @@ public class DraftManager : NetworkBehaviour
 	public void Init()
 	{
 		//IL_00db: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b02: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b07: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0fd3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f76: Unknown result type (might be due to invalid IL or missing references)
 		PlayersDraftDataByPlayerIndex.Clear();
 		List<PlayerCustom> allPlayers = PlayerCustomRegistry.AllPlayers;
 		allPlayers.Shuffle();
@@ -338,11 +336,6 @@ public class DraftManager : NetworkBehaviour
 			foreach (PlayerDraftData playerDraftData6 in PlayersDraftDataByPlayerIndex.Values.Where((PlayerDraftData o) => o.MainRole == DraftPlayerMainRole.EliteVillager || o.OfferedPowers.Contains(PlayerCustom.PlayerPrimaryRolePower.Impostor)))
 			{
 				List<PlayerCustom.PlayerPrimaryRolePower> list11 = list3.Where((PlayerCustom.PlayerPrimaryRolePower o) => !playerDraftData6.OfferedPowers.Contains(o)).ToList();
-				PlayerCustom player = PlayerCustomRegistry.GetPlayer(playerDraftData6.Index);
-				if (player.PlayerController.PlayerData.ID == "76561198085469315")
-				{
-					list11.RemoveAll((PlayerCustom.PlayerPrimaryRolePower o) => o == PlayerCustom.PlayerPrimaryRolePower.Hunter);
-				}
 				if (list11.Count <= 0)
 				{
 					continue;

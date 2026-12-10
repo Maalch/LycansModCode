@@ -54,42 +54,42 @@ internal class CheckHungerPatch
 		//IL_07da: Unknown result type (might be due to invalid IL or missing references)
 		//IL_09fc: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0881: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a8e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ab4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0535: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0a09: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0a0f: Invalid comparison between Unknown and I4
 		//IL_089b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_084c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0aa3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ac9: Unknown result type (might be due to invalid IL or missing references)
 		//IL_05f4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b41: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ab9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b67: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0adf: Unknown result type (might be due to invalid IL or missing references)
 		//IL_056a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a1c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a1f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_091f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b52: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ae1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b78: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b07: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0626: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0578: Unknown result type (might be due to invalid IL or missing references)
 		//IL_093c: Unknown result type (might be due to invalid IL or missing references)
 		//IL_08e6: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0959: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b8b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0bb1: Unknown result type (might be due to invalid IL or missing references)
 		//IL_06ab: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a5e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a61: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0976: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0671: Unknown result type (might be due to invalid IL or missing references)
 		//IL_077b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_06dd: Unknown result type (might be due to invalid IL or missing references)
 		//IL_099d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_06fa: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0bf5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c1b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_09bd: Unknown result type (might be due to invalid IL or missing references)
 		//IL_09c3: Invalid comparison between Unknown and I4
-		//IL_0c07: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0c3d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0c43: Invalid comparison between Unknown and I4
-		//IL_0c5a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c2d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c63: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c69: Invalid comparison between Unknown and I4
+		//IL_0c80: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			if (!NetworkBool.op_Implicit(DraftManager.Instance.Active) && !NetworkBool.op_Implicit(GameManager.LightingManager.IsTransition) && !NetworkBool.op_Implicit(__instance.IsDead))
@@ -357,7 +357,12 @@ internal class CheckHungerPatch
 						}
 						else if (!NetworkBool.op_Implicit(player.Tired))
 						{
-							player.IncreaseHealth(3.5f * ((SimulationBehaviour)__instance).Runner.DeltaTime);
+							float num4 = 1f;
+							if (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Enraged)
+							{
+								num4 = 1.75f;
+							}
+							player.IncreaseHealth(3.5f * num4 * ((SimulationBehaviour)__instance).Runner.DeltaTime);
 						}
 					}
 				}
@@ -367,12 +372,12 @@ internal class CheckHungerPatch
 					{
 						if (!NetworkBool.op_Implicit(BeastManager.Instance.BeastActive))
 						{
-							float num4 = 3f * ((SimulationBehaviour)__instance).Runner.DeltaTime;
+							float num5 = 3f * ((SimulationBehaviour)__instance).Runner.DeltaTime;
 							if (NetworkBool.op_Implicit(player.Tenacity))
 							{
-								num4 *= 2f;
+								num5 *= 2f;
 							}
-							player.IncreaseHealth(num4);
+							player.IncreaseHealth(num5);
 						}
 					}
 					else
@@ -392,8 +397,8 @@ internal class CheckHungerPatch
 				}
 				if ((Object)(object)player.Accessory != (Object)null && player.Accessory is AccessoryHorn && !NetworkBool.op_Implicit(player.Dying) && (!NetworkBool.op_Implicit(player.PlayerController.IsWolf) || !player.PlayerController.IsStarving()))
 				{
-					float num5 = ((player.NewPrimaryRole == PlayerCustom.PlayerNewPrimaryRole.Lover && (int)player.PlayerController.Role == 0) ? 0.15f : ((!NetworkBool.op_Implicit(__instance.IsWolf)) ? 0.3f : 0.2f));
-					__instance.Hunger = Mathf.Min((float)GameManager.Instance.MaxHunger, __instance.Hunger + num5 * ((SimulationBehaviour)__instance).Runner.DeltaTime);
+					float num6 = ((player.NewPrimaryRole == PlayerCustom.PlayerNewPrimaryRole.Lover && (int)player.PlayerController.Role == 0) ? 0.15f : ((!NetworkBool.op_Implicit(__instance.IsWolf)) ? 0.3f : 0.2f));
+					__instance.Hunger = Mathf.Min((float)GameManager.Instance.MaxHunger, __instance.Hunger + num6 * ((SimulationBehaviour)__instance).Runner.DeltaTime);
 				}
 			}
 			return false;

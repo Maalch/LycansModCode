@@ -199,7 +199,7 @@ public class CultistManager : NetworkBehaviour
 		NetworkObject val4 = runner.Spawn(networkObject, val, val2, (PlayerRef?)null, (OnBeforeSpawned)obj, (NetworkObjectPredictionKey?)null, true, (NetworkObject)null);
 		((Component)val4).GetComponent<CultistSkullSpirit>().SetCreatorRef(PlayerCustomRegistry.GetSpecificNewPrimaryRole(PlayerCustom.PlayerNewPrimaryRole.Cultist).Ref);
 		Vector3 position;
-		if (Random.value <= 0.25f)
+		if (Random.value <= 0.3f)
 		{
 			List<Teleporter> source = (from o in Object.FindObjectsOfType<Teleporter>()
 				where o.MapID == GameManager.Instance.MapID

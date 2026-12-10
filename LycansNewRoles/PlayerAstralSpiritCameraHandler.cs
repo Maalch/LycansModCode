@@ -17,6 +17,10 @@ public class PlayerAstralSpiritCameraHandler : MonoBehaviour
 
 	public Camera LocalCamera { get; private set; }
 
+	public float CameraRotationX => _cameraRotationX;
+
+	public float CameraRotationY => _cameraRotationY;
+
 	private void Awake()
 	{
 		LocalCamera = ((Component)this).GetComponent<Camera>();

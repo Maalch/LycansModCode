@@ -339,9 +339,9 @@ public static class BalancingValues
 
 	public const float CultistSpiritMoveSpeed = 2f;
 
-	public const float CultistSpiritCaptureCooldown = 2f;
+	public const float CultistSpiritCaptureCooldown = 1f;
 
-	public const float CultistSpiritInitialParalysisDuration = 8f;
+	public const float CultistSpiritInitialParalysisDuration = 6f;
 
 	public const float CultistInvokedSkullCreationIntervalBase = 8f;
 
@@ -353,7 +353,7 @@ public static class BalancingValues
 
 	public const float CultistInvokedSkullMoveSpeed = 1.5f;
 
-	public const float CultistInvokedSkullMoveSpeedWhenSlowed = 0.5f;
+	public const float CultistInvokedSkullMoveSpeedWhenSlowed = 0.6f;
 
 	public const float CultistInvokedSkullSlowDuration = 2f;
 
@@ -361,11 +361,11 @@ public static class BalancingValues
 
 	public static Color CultistActiveFogColor = new Color(0f, 0.6f, 0.6f, 1f);
 
-	public const float CultistPortalOnPlayerChance = 0.25f;
+	public const float CultistPortalOnPlayerChance = 0.3f;
 
 	public const float CultistSkullDestructionCooldownMultiplication = 0.5f;
 
-	public const float CultistFreeCastTime = 2f;
+	public const float CultistFreeCastTime = 3f;
 
 	public const float CultistHuntTimeSpeedMultiplier = 1.2f;
 
@@ -442,6 +442,8 @@ public static class BalancingValues
 
 	public const float BomberBombDetectedDuration = 600f;
 
+	public const float BomberBombDetectedDurationBeast = 45f;
+
 	public const float BomberBombWoundedDurationOnHuman = 600f;
 
 	public const float BomberBombWoundedDurationOnWolf = 30f;
@@ -505,6 +507,8 @@ public static class BalancingValues
 	public const float AcrobatMaximumRangeToSpot = 1f;
 
 	public const bool AcrobatCanJumpInHumanForm = false;
+
+	public const float AcrobatQuicknessDurationAfterJump = 4f;
 
 	public static Dictionary<int, List<AcrobatSpotData>> AcrobatSpotsByMapId = new Dictionary<int, List<AcrobatSpotData>>
 	{
@@ -649,6 +653,10 @@ public static class BalancingValues
 	public const float ImpostorSpotterSeethroughRangeWithPowerActive = 12f;
 
 	public const float ImpostorPurifierBurnHealthIncreaseWolfForm = 8f;
+
+	public const float EnragedMovementSpeed = 1.15f;
+
+	public const float EnragedHealthRegenerationMultiplier = 1.75f;
 
 	public static Dictionary<PlayerCustom.PlayerSecondaryRole, int> SecondaryRoleMaxAmountInDraft = new Dictionary<PlayerCustom.PlayerSecondaryRole, int>
 	{
@@ -1192,6 +1200,62 @@ public static class BalancingValues
 
 	public const float PurifierBurnFogMaximumDistance = 25f;
 
+	public const int GuardAttackCooldown = 10;
+
+	public const float GuardAttackDistance = 1.5f;
+
+	public const float GuardAttackRadius = 1.5f;
+
+	public const float GuardAttackDamagePercentageOnHumans = 0.25f;
+
+	public const float GuardAttackDamagePercentageOnWolves = 0.2f;
+
+	public const float GuardAttackDamageMinimumHealthOnWolves = 0.15f;
+
+	public const float GuardAttackWoundedDurationOnHumans = 10f;
+
+	public const float GuardAttackWoundedDurationOnWolves = 10f;
+
+	public const float GuardAttackResilienceDurationOnWolf = 5f;
+
+	public const float GuardAttackKnockbackPowerOnHuman = 10f;
+
+	public const float GuardAttackKnockbackReductionPerSecondOnHuman = 9f;
+
+	public const float GuardAttackKnockbackPowerOnWolf = 10f;
+
+	public const float GuardAttackKnockbackReductionPerSecondOnWolf = 9f;
+
+	public const float GuardArmorKnockbackPower = 15f;
+
+	public const float GuardArmorKnockbackReductionPerSecond = 10f;
+
+	public const float GuardArmorDisorientedDuration = 5f;
+
+	public const float GuardArmorResilienceDuration = 8f;
+
+	public const float GuardArmorFleeingDuration = 8f;
+
+	public const int InquisitorSpiritChargeCostInitial = 20;
+
+	public const int InquisitorSpiritChargeCostPerSecond = 4;
+
+	public const float InquisitorSpiritCastTime = 3f;
+
+	public const float InquisitorSpiritMoveSpeed = 3.2f;
+
+	public const float InquisitorSpiritMoveSpeedWhenFleeing = 4.5f;
+
+	public const float InquisitorSpiritWolfContactBanishedDuration = 5f;
+
+	public const float InquisitorSpiritWolfContactBlindDuration = 9f;
+
+	public const float InquisitorSpiritWolfContactResilienceDuration = 12f;
+
+	public const float InquisitorSpiritWolfContactFleeingDuration = 6f;
+
+	public const int InquisitorMaterialsGainForBulletRecharge = 100;
+
 	public static int VillageIdiotTrapItemCooldown = 75;
 
 	public static int VillageIdiotBombCooldown = 110;
@@ -1424,6 +1488,8 @@ public static class BalancingValues
 
 	public const float PolymorphMovementSpeedMultiplierWolf = 0.4f;
 
+	public static Color PolymorphFogColor = new Color(0f, 0.75f, 0.75f, 1f);
+
 	public const float EnduranceHungerMultiplier = 0.2f;
 
 	public const float ResilienceEffectsDurationMultiplier = 0.5f;
@@ -1442,7 +1508,7 @@ public static class BalancingValues
 
 	public const float MercenaryHuntSneakyDuration = 10f;
 
-	public const float EscapingSpeedMultiplier = 1.1f;
+	public const float EscapingSpeedMultiplier = 1.15f;
 
 	public const float WolfKillRange = 1.75f;
 
@@ -2215,7 +2281,23 @@ public static class BalancingValues
 
 	public static int CultistTargetAmount(int survivingPlayers)
 	{
-		return Mathf.CeilToInt((float)survivingPlayers * 0.8f);
+		return survivingPlayers switch
+		{
+			2 => 2, 
+			3 => 2, 
+			4 => 2, 
+			5 => 3, 
+			6 => 4, 
+			7 => 4, 
+			8 => 5, 
+			9 => 5, 
+			10 => 5, 
+			11 => 6, 
+			12 => 7, 
+			13 => 7, 
+			14 => 8, 
+			_ => Mathf.CeilToInt((float)survivingPlayers * 0.8f), 
+		};
 	}
 
 	public static float PossessorMaximumRangeByMap(int mapId)
@@ -2614,6 +2696,7 @@ public static class BalancingValues
 			PlayerCustom.PlayerPrimaryRolePower.Investigator => 30, 
 			PlayerCustom.PlayerPrimaryRolePower.Hermit => 20, 
 			PlayerCustom.PlayerPrimaryRolePower.Angel => 6 * totalCycleTime, 
+			PlayerCustom.PlayerPrimaryRolePower.Guard => 10, 
 			_ => null, 
 		};
 	}
@@ -2643,6 +2726,7 @@ public static class BalancingValues
 			PlayerCustom.PlayerPrimaryRolePower.Alchemist => new PowerMaterialsInfo(40, 5f, 2.006f, gainsMaterialsOnCollect: false, 0f), 
 			PlayerCustom.PlayerPrimaryRolePower.Spotter => new PowerMaterialsInfo(100, 3f, 1.5f, gainsMaterialsOnCollect: false, 0f), 
 			PlayerCustom.PlayerPrimaryRolePower.Purifier => new PowerMaterialsInfo(100, 3f, 1.5f, gainsMaterialsOnCollect: false, 0f), 
+			PlayerCustom.PlayerPrimaryRolePower.Inquisitor => new PowerMaterialsInfo(100, 3f, 1.5f, gainsMaterialsOnCollect: false, 0f), 
 			_ => null, 
 		};
 	}
@@ -2808,6 +2892,7 @@ public static class BalancingValues
 			PlayerCustom.PlayerPrimaryRolePower.Inventor => 2, 
 			PlayerCustom.PlayerPrimaryRolePower.Spotter => 3, 
 			PlayerCustom.PlayerPrimaryRolePower.Purifier => 3, 
+			PlayerCustom.PlayerPrimaryRolePower.Inquisitor => 3, 
 			PlayerCustom.PlayerPrimaryRolePower.Ritualist => 100, 
 			PlayerCustom.PlayerPrimaryRolePower.Saboteur => 200, 
 			PlayerCustom.PlayerPrimaryRolePower.Host => 2, 

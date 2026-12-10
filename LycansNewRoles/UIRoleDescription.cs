@@ -63,8 +63,8 @@ public class UIRoleDescription : MonoBehaviour
 		//IL_0042: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00f3: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00f9: Invalid comparison between Unknown and I4
-		//IL_0d72: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d77: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0df5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0dfa: Unknown result type (might be due to invalid IL or missing references)
 		if (PlayerCustom.Local.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Possessor)
 		{
 			PlayerRef primaryRoleTargetRef = PlayerCustom.Local.PrimaryRoleTargetRef;
@@ -257,6 +257,20 @@ public class UIRoleDescription : MonoBehaviour
 					break;
 				case PlayerCustom.PlayerPrimaryRolePower.Purifier:
 					list = new List<string> { LycansUtility.GetInputDisplayCustom((InputActionName)5).Replace(" -", "") };
+					break;
+				case PlayerCustom.PlayerPrimaryRolePower.Guard:
+					list = new List<string>
+					{
+						LycansUtility.GetInputDisplayCustom((InputActionName)5).Replace(" -", ""),
+						10.ToString()
+					};
+					break;
+				case PlayerCustom.PlayerPrimaryRolePower.Inquisitor:
+					list = new List<string>
+					{
+						LycansUtility.GetInputDisplayCustom((InputActionName)5).Replace(" -", ""),
+						3f.ToString()
+					};
 					break;
 				}
 			}

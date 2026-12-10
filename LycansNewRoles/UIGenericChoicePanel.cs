@@ -375,13 +375,15 @@ public class UIGenericChoicePanel : MonoBehaviour
 
 	public static List<GameObject> GetButtonsForImpostor()
 	{
-		//IL_00eb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00fd: Unknown result type (might be due to invalid IL or missing references)
 		List<GameObject> list = new List<GameObject>();
 		List<PlayerCustom.PlayerPrimaryRolePower> list2 = new List<PlayerCustom.PlayerPrimaryRolePower>();
 		list2.Add(PlayerCustom.PlayerPrimaryRolePower.Hunter);
 		list2.Add(PlayerCustom.PlayerPrimaryRolePower.Alchemist);
 		list2.Add(PlayerCustom.PlayerPrimaryRolePower.Spotter);
 		list2.Add(PlayerCustom.PlayerPrimaryRolePower.Purifier);
+		list2.Add(PlayerCustom.PlayerPrimaryRolePower.Guard);
+		list2.Add(PlayerCustom.PlayerPrimaryRolePower.Inquisitor);
 		foreach (PlayerCustom.PlayerPrimaryRolePower role in list2)
 		{
 			string text = TranslationManager.Instance.GetTranslation("NALES_ROLE_" + PlayerCustom.GetPrimaryRolePowerString(role));

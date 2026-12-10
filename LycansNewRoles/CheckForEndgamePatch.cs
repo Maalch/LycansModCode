@@ -20,52 +20,51 @@ internal class CheckForEndgamePatch
 		//IL_0128: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0139: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00ba: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01c6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_01cc: Invalid comparison between Unknown and I4
-		//IL_017f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_018c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_033e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0365: Unknown result type (might be due to invalid IL or missing references)
-		//IL_036b: Invalid comparison between Unknown and I4
-		//IL_034c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03c7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0269: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03ee: Unknown result type (might be due to invalid IL or missing references)
-		//IL_03f4: Invalid comparison between Unknown and I4
-		//IL_03d5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_044a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_02d3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_057f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_049e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_04a4: Invalid comparison between Unknown and I4
-		//IL_058d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_068d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0176: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01d8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01de: Invalid comparison between Unknown and I4
+		//IL_0350: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0377: Unknown result type (might be due to invalid IL or missing references)
+		//IL_037d: Invalid comparison between Unknown and I4
+		//IL_035e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03d9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_027b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0400: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0406: Invalid comparison between Unknown and I4
+		//IL_03e7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_045c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02e5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0591: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04b0: Unknown result type (might be due to invalid IL or missing references)
+		//IL_04b6: Invalid comparison between Unknown and I4
+		//IL_059f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_069f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0509: Unknown result type (might be due to invalid IL or missing references)
-		//IL_050f: Invalid comparison between Unknown and I4
-		//IL_06f2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0700: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0631: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0637: Invalid comparison between Unknown and I4
-		//IL_0751: Unknown result type (might be due to invalid IL or missing references)
-		//IL_075f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_07d0: Unknown result type (might be due to invalid IL or missing references)
-		//IL_07da: Unknown result type (might be due to invalid IL or missing references)
-		//IL_08f3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_086a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0870: Invalid comparison between Unknown and I4
-		//IL_0949: Unknown result type (might be due to invalid IL or missing references)
-		//IL_094f: Invalid comparison between Unknown and I4
-		//IL_0a74: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0a7a: Invalid comparison between Unknown and I4
-		//IL_09a6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_09ac: Invalid comparison between Unknown and I4
-		//IL_0b15: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0b1b: Invalid comparison between Unknown and I4
-		//IL_0a9b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0abc: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ac2: Invalid comparison between Unknown and I4
-		//IL_0aa9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_06b1: Unknown result type (might be due to invalid IL or missing references)
+		//IL_051b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0521: Invalid comparison between Unknown and I4
+		//IL_0704: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0712: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0643: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0649: Invalid comparison between Unknown and I4
+		//IL_0763: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0771: Unknown result type (might be due to invalid IL or missing references)
+		//IL_07e2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_07ec: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0905: Unknown result type (might be due to invalid IL or missing references)
+		//IL_087c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0882: Invalid comparison between Unknown and I4
+		//IL_095b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0961: Invalid comparison between Unknown and I4
+		//IL_0a86: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0a8c: Invalid comparison between Unknown and I4
+		//IL_09b8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_09be: Invalid comparison between Unknown and I4
+		//IL_0b27: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0b2d: Invalid comparison between Unknown and I4
+		//IL_0aad: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ace: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ad4: Invalid comparison between Unknown and I4
+		//IL_0abb: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			if (NetworkBool.op_Implicit(__instance.IsStarted) && !NetworkBool.op_Implicit(__instance.IsFinished))
@@ -94,14 +93,10 @@ internal class CheckForEndgamePatch
 				}
 				LycansUtility.AddLogOnlyForMe("CheckForEndGame: village idiot");
 				PlayerCustom specificNewPrimaryRole2 = PlayerCustomRegistry.GetSpecificNewPrimaryRole(PlayerCustom.PlayerNewPrimaryRole.VillageIdiot);
-				if ((Object)(object)specificNewPrimaryRole2 != (Object)null)
+				if ((Object)(object)specificNewPrimaryRole2 != (Object)null && !NetworkBool.op_Implicit(specificNewPrimaryRole2.PlayerController.IsDead) && PlayerRegistry.CountWhere((Predicate<PlayerController>)((PlayerController o) => !NetworkBool.op_Implicit(o.IsDead))) == 1)
 				{
-					PlayerController playerController = specificNewPrimaryRole2.PlayerController;
-					if (NetworkBool.op_Implicit(playerController.IsDead) && NetworkBool.op_Implicit(specificNewPrimaryRole2.RoleDeathUniqueBool))
-					{
-						PlayerCustom.Rpc_End_Game(((SimulationBehaviour)__instance).Runner, specificNewPrimaryRole2.Index);
-						return false;
-					}
+					PlayerCustom.Rpc_End_Game(((SimulationBehaviour)__instance).Runner, specificNewPrimaryRole2.Index);
+					return false;
 				}
 				LycansUtility.AddLogOnlyForMe("CheckForEndGame: agent");
 				if ((int)GameManager.LocalGameState == 4 && PlayerRegistry.CountWhere((Predicate<PlayerController>)((PlayerController o) => !NetworkBool.op_Implicit(o.IsDead))) <= BalancingValues.AgentMaxSurvivorsToWin(PlayerCustomRegistry.Count))
@@ -112,8 +107,8 @@ internal class CheckForEndgamePatch
 						int num = 0;
 						foreach (PlayerCustom item in enumerable)
 						{
-							PlayerController playerController2 = item.PlayerController;
-							if (!NetworkBool.op_Implicit(playerController2.IsDead))
+							PlayerController playerController = item.PlayerController;
+							if (!NetworkBool.op_Implicit(playerController.IsDead))
 							{
 								num++;
 							}
