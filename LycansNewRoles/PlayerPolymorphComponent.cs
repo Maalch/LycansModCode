@@ -36,13 +36,18 @@ public class PlayerPolymorphComponent : MonoBehaviour
 
 	private void Update()
 	{
-		//IL_0012: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0031: Unknown result type (might be due to invalid IL or missing references)
-		//IL_003e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_00c4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_005a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0060: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0107: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0050: Unknown result type (might be due to invalid IL or missing references)
+		//IL_005d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_00e6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0079: Unknown result type (might be due to invalid IL or missing references)
+		//IL_007f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0129: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0140: Unknown result type (might be due to invalid IL or missing references)
+		if ((Object)(object)PlayerController.Local.LocalCameraHandler.PovPlayer == (Object)null)
+		{
+			return;
+		}
 		PlayerController povPlayer = PlayerController.Local.LocalCameraHandler.PovPlayer;
 		PlayerCustom player = PlayerCustomRegistry.GetPlayer(povPlayer.Ref);
 		if ((Object)(object)_playerCustom != (Object)null && (NetworkBool.op_Implicit(_playerCustom.Polymorph) || (NetworkBool.op_Implicit(povPlayer.IsWolf) && player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Enraged && _playerCustom.Ref != povPlayer.Ref)))
@@ -59,7 +64,7 @@ public class PlayerPolymorphComponent : MonoBehaviour
 				_animator.SetBool("walk", false);
 				break;
 			}
-			if (NetworkBool.op_Implicit(_playerCustom.PlayerController.IsTalking) && (!_sheepSoundCooldown.IsRunning || _sheepSoundCooldown.ElapsedMilliseconds >= 3000))
+			if (NetworkBool.op_Implicit(_playerCustom.PlayerController.IsTalking) && !NetworkBool.op_Implicit(_playerCustom.PlayerController.IsDead) && !_playerCustom.IsOutOfTheWorld && (!_sheepSoundCooldown.IsRunning || _sheepSoundCooldown.ElapsedMilliseconds >= 3000))
 			{
 				string text = CollectionsUtil.Grab<string>(SheepSoundNames, 1).First();
 				AudioManager.PlayAndFollow(text, ((Component)_playerCustom.PlayerController).transform, (MixerTarget)2, 10f, 0.6f);

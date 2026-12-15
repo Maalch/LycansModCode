@@ -41,7 +41,7 @@ public class EventsManager
 		{
 		case EventType.Fog:
 			_currentEventStopwatch.Restart();
-			_currentEventUniqueInt = Mathf.RoundToInt(Random.Range(50f, 90f) / 2f);
+			_currentEventUniqueInt = Mathf.RoundToInt(Random.Range(60f, 90f) / 2f);
 			break;
 		case EventType.Spellstorm:
 			foreach (PlayerCustom allPlayer in PlayerCustomRegistry.AllPlayers)
@@ -124,10 +124,10 @@ public class EventsManager
 			}
 			foreach (PlayerCustom item in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead)))
 			{
-				PlayerCustom.ApplyEffectToPlayer(item.PlayerController, "LycansNewRoles.EffectStealthing", runner, 1f, 30f);
+				PlayerCustom.ApplyEffectToPlayer(item.PlayerController, "LycansNewRoles.EffectStealthing", runner, 1f, 25f);
 			}
 			_currentEventStopwatch.Restart();
-			_currentEventUniqueInt = Mathf.RoundToInt(Random.Range(50f, 90f));
+			_currentEventUniqueInt = Mathf.RoundToInt(Random.Range(60f, 90f));
 			break;
 		case EventType.Rage:
 			if (!CurrentEventUniqueBool && (float)_currentEventStopwatch.ElapsedMilliseconds >= 20000f)

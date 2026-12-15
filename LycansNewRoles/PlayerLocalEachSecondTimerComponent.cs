@@ -38,13 +38,13 @@ public class PlayerLocalEachSecondTimerComponent : MonoBehaviour
 	private void Update()
 	{
 		//IL_0015: Unknown result type (might be due to invalid IL or missing references)
-		//IL_062b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0646: Unknown result type (might be due to invalid IL or missing references)
-		//IL_064c: Invalid comparison between Unknown and I4
+		//IL_063c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0657: Unknown result type (might be due to invalid IL or missing references)
+		//IL_065d: Invalid comparison between Unknown and I4
 		//IL_00fe: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0675: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0686: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01a1: Unknown result type (might be due to invalid IL or missing references)
-		//IL_068c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_069d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_024e: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02f9: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0170: Unknown result type (might be due to invalid IL or missing references)
@@ -52,12 +52,12 @@ public class PlayerLocalEachSecondTimerComponent : MonoBehaviour
 		//IL_02a0: Unknown result type (might be due to invalid IL or missing references)
 		//IL_03a5: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0221: Unknown result type (might be due to invalid IL or missing references)
-		//IL_06f2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0703: Unknown result type (might be due to invalid IL or missing references)
 		//IL_03bd: Unknown result type (might be due to invalid IL or missing references)
 		//IL_03c3: Invalid comparison between Unknown and I4
 		//IL_0351: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0719: Unknown result type (might be due to invalid IL or missing references)
 		//IL_072a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_073b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0451: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0456: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0459: Unknown result type (might be due to invalid IL or missing references)
@@ -67,6 +67,7 @@ public class PlayerLocalEachSecondTimerComponent : MonoBehaviour
 		//IL_0574: Unknown result type (might be due to invalid IL or missing references)
 		//IL_057a: Invalid comparison between Unknown and I4
 		//IL_0592: Unknown result type (might be due to invalid IL or missing references)
+		//IL_05b1: Unknown result type (might be due to invalid IL or missing references)
 		if ((Object)(object)_playerCustom != (Object)null && NetworkBool.op_Implicit(_playerCustom.Confused))
 		{
 			if (!_confusedWatch.IsRunning)
@@ -142,7 +143,7 @@ public class PlayerLocalEachSecondTimerComponent : MonoBehaviour
 					}
 					povPlayerCustom.MoleWarningIssued = true;
 				}
-				if ((int)povPlayerCustom.PlayerController.Role == 1 && povPlayerCustom.WolfDaysWithoutTransformation >= 3 && !NetworkBool.op_Implicit(povPlayerCustom.IsWolfPup) && !povPlayerCustom.WolfForcedTransformationWarningIssued && GameManager.LightingManager.TimeOfDay >= 10f)
+				if ((int)povPlayerCustom.PlayerController.Role == 1 && povPlayerCustom.WolfDaysWithoutTransformation >= 3 && !NetworkBool.op_Implicit(povPlayerCustom.IsWolfPup) && !povPlayerCustom.WolfForcedTransformationWarningIssued && !NetworkBool.op_Implicit(CultistManager.Instance.CultistActive) && GameManager.LightingManager.TimeOfDay >= 10f)
 				{
 					povPlayerCustom.WolfForcedTransformationWarningIssued = true;
 					UIManager.ShowRedCenterMessage("NALES_UI_FORCED_TRANSFORMATION_TODAY", 0.5f, 5f);

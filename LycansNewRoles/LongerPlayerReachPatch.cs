@@ -133,7 +133,7 @@ internal class LongerPlayerReachPatch
 				{
 					text = ((!(distance < num.Value)) ? "" : "???");
 				}
-				else if (NetworkBool.op_Implicit(targetPlayer.IsWolf) || NetworkBool.op_Implicit(povPlayer.PlayerEffectManager.Paranoia) || NetworkBool.op_Implicit(player.Polymorph) || player.IsSeenAsSheepByPlayer(player3))
+				else if (NetworkBool.op_Implicit(targetPlayer.IsWolf) || NetworkBool.op_Implicit(povPlayer.PlayerEffectManager.Paranoia) || NetworkBool.op_Implicit(player.Polymorph) || player.IsSeenByEnragedWolf(player3))
 				{
 					text = "???";
 				}

@@ -266,7 +266,7 @@ internal class VoiceEffectPatch
 				return;
 			}
 			bool flag = false;
-			if (NetworkBool.op_Implicit(player.Mute) || NetworkBool.op_Implicit(player.Polymorph) || player.IsSeenAsSheepByPlayer(player2) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Petrified) || (NetworkBool.op_Implicit(player.Isolation) && !NetworkBool.op_Implicit(povPlayer.IsWolf) && player2.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Zombie) || (NetworkBool.op_Implicit(player2.Isolation) && !NetworkBool.op_Implicit(value.IsWolf)))
+			if (NetworkBool.op_Implicit(player.Mute) || NetworkBool.op_Implicit(player.Polymorph) || player.IsSeenByEnragedWolf(player2) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Petrified) || (NetworkBool.op_Implicit(player.Isolation) && !NetworkBool.op_Implicit(povPlayer.IsWolf) && player2.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Zombie) || (NetworkBool.op_Implicit(player2.Isolation) && !NetworkBool.op_Implicit(value.IsWolf)))
 			{
 				value2.maxDistance = 0f;
 				value2.mute = true;

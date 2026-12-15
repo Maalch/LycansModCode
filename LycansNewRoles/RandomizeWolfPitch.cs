@@ -7,6 +7,24 @@ namespace LycansNewRoles;
 [HarmonyPatch(typeof(PlayerController), "UpdateModel")]
 public class RandomizeWolfPitch
 {
+	private static bool Prefix(bool isWolf, PlayerController __instance)
+	{
+		//IL_001d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0029: Unknown result type (might be due to invalid IL or missing references)
+		if (!isWolf)
+		{
+			return true;
+		}
+		PlayerCustom player = PlayerCustomRegistry.GetPlayer(PlayerController.Local.LocalCameraHandler.PovPlayer.Ref);
+		PlayerCustom player2 = PlayerCustomRegistry.GetPlayer(__instance.Ref);
+		if (player2.IsSeenByEnragedWolf(player))
+		{
+			__instance.UpdateModel(false);
+			return false;
+		}
+		return true;
+	}
+
 	private static void Postfix(bool isWolf, PlayerController __instance)
 	{
 		//IL_0003: Unknown result type (might be due to invalid IL or missing references)

@@ -134,31 +134,35 @@ public class TransformClass
 
 	public static void TransformPostfix(PlayerController __instance)
 	{
-		//IL_003f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_004c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_006e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0308: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0219: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0332: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0337: Unknown result type (might be due to invalid IL or missing references)
-		//IL_033c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0382: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0237: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0242: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0175: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0182: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0188: Invalid comparison between Unknown and I4
+		//IL_002c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0074: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0096: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0330: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0241: Unknown result type (might be due to invalid IL or missing references)
+		//IL_035a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_035f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0364: Unknown result type (might be due to invalid IL or missing references)
+		//IL_03aa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_025f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_026a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_019d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01aa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01b0: Invalid comparison between Unknown and I4
 		try
 		{
 			if ((Object)(object)__instance == (Object)(object)PlayerController.Local && ((SimulationBehaviour)__instance).Object.HasInputAuthority)
 			{
 				ShowRoleDescriptionPatch.NeedsUpdate = true;
 			}
+			PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.Ref);
+			if (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Enraged)
+			{
+				AudioManager.Play("EnragedTransformation", (MixerTarget)2, 0.6f, 1f);
+			}
 			if (!((SimulationBehaviour)__instance).Object.HasStateAuthority)
 			{
 				return;
 			}
-			PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.Ref);
 			__instance.IsAiming = NetworkBool.op_Implicit(false);
 			__instance.Hunger = GameManager.Instance.MaxHunger;
 			if (!NetworkBool.op_Implicit(BeastManager.Instance.BeastActive))

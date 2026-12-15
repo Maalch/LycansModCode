@@ -124,7 +124,7 @@ public class PlayerPetComponent : NetworkBehaviour
 		//IL_00f4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00fa: Invalid comparison between Unknown and I4
 		PlayerCustom player = PlayerCustomRegistry.GetPlayer(PlayerController.Local.LocalCameraHandler.PovPlayer.Ref);
-		if ((Object)(object)_ownerCustom == (Object)null || NetworkBool.op_Implicit(_ownerCustom.PlayerController.IsDead) || NetworkBool.op_Implicit(_ownerCustom.PlayerController.IsWolf) || NetworkBool.op_Implicit(_ownerCustom.Dying) || NetworkBool.op_Implicit(_ownerCustom.Polymorph) || _ownerCustom.IsSeenAsSheepByPlayer(player) || NetworkBool.op_Implicit(player.Confused) || LycansUtility.WolvesCanTransform || (!_ownerCustom.Visible && !_ownerCustom.IsCurrentlyPlayedOrObserved) || _ownerCustom.CamouflageLevelForPovPlayer > 0 || NetworkBool.op_Implicit(player.PlayerController.PlayerEffectManager.Paranoia) || (ExtraSettings.Instance.HidePets && (int)GameManager.LocalGameState != 1))
+		if ((Object)(object)_ownerCustom == (Object)null || NetworkBool.op_Implicit(_ownerCustom.PlayerController.IsDead) || NetworkBool.op_Implicit(_ownerCustom.PlayerController.IsWolf) || NetworkBool.op_Implicit(_ownerCustom.Dying) || NetworkBool.op_Implicit(_ownerCustom.Polymorph) || _ownerCustom.IsSeenByEnragedWolf(player) || NetworkBool.op_Implicit(player.Confused) || LycansUtility.WolvesCanTransform || (!_ownerCustom.Visible && !_ownerCustom.IsCurrentlyPlayedOrObserved) || _ownerCustom.CamouflageLevelForPovPlayer > 0 || NetworkBool.op_Implicit(player.PlayerController.PlayerEffectManager.Paranoia) || (ExtraSettings.Instance.HidePets && (int)GameManager.LocalGameState != 1))
 		{
 			_visual.SetActive(false);
 		}

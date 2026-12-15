@@ -40,11 +40,11 @@ public class PlayerCustomRegistry : NetworkBehaviour, INetworkRunnerCallbacks, I
 	public static List<PlayerCustom> AllPlayersIncludingSpectators => ((IEnumerable<KeyValuePair<PlayerRef, PlayerCustom>>)(object)Instance.PlayersCustom).Select((KeyValuePair<PlayerRef, PlayerCustom> o) => o.Value).ToList();
 
 	public static List<PlayerCustom> AllPlayers => (from o in (IEnumerable<KeyValuePair<PlayerRef, PlayerCustom>>)(object)Instance.PlayersCustom
-		where !NetworkBool.op_Implicit(o.Value.IsSpectator)
+		where (Object)(object)o.Value != (Object)null && !NetworkBool.op_Implicit(o.Value.IsSpectator)
 		select o.Value).ToList();
 
 	public static List<PlayerCustom> AllSpectators => (from o in (IEnumerable<KeyValuePair<PlayerRef, PlayerCustom>>)(object)Instance.PlayersCustom
-		where NetworkBool.op_Implicit(o.Value.IsSpectator)
+		where (Object)(object)o.Value != (Object)null && NetworkBool.op_Implicit(o.Value.IsSpectator)
 		select o.Value).ToList();
 
 	public override void Spawned()

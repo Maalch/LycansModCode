@@ -17,40 +17,42 @@ internal class FootstepsPatch
 		//IL_003d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0058: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0066: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0215: Unknown result type (might be due to invalid IL or missing references)
+		//IL_022a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0077: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0088: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0251: Unknown result type (might be due to invalid IL or missing references)
-		//IL_025c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_026a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0274: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0266: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0271: Unknown result type (might be due to invalid IL or missing references)
+		//IL_027f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0289: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0099: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00b7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_02c3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_02cd: Unknown result type (might be due to invalid IL or missing references)
-		//IL_02a9: Unknown result type (might be due to invalid IL or missing references)
-		//IL_02b4: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02d8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02e2: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02be: Unknown result type (might be due to invalid IL or missing references)
+		//IL_02c9: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00db: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00ca: Unknown result type (might be due to invalid IL or missing references)
 		//IL_010d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_00e8: Unknown result type (might be due to invalid IL or missing references)
-		//IL_02f5: Unknown result type (might be due to invalid IL or missing references)
+		//IL_030a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0120: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0331: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0318: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0323: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0346: Unknown result type (might be due to invalid IL or missing references)
+		//IL_032d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0338: Unknown result type (might be due to invalid IL or missing references)
 		//IL_014d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_018b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_016e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0386: Unknown result type (might be due to invalid IL or missing references)
+		//IL_039b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_019e: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0181: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0187: Invalid comparison between Unknown and I4
-		//IL_0478: Unknown result type (might be due to invalid IL or missing references)
+		//IL_048d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01bf: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01dc: Unknown result type (might be due to invalid IL or missing references)
-		//IL_055b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_056e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01ea: Unknown result type (might be due to invalid IL or missing references)
+		//IL_01ef: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0570: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0583: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			if ((int)GameManager.LocalGameState != 2)
@@ -61,9 +63,17 @@ internal class FootstepsPatch
 			{
 				PlayerCustom player = PlayerCustomRegistry.GetPlayer(__instance.Ref);
 				PlayerCustom player2 = PlayerCustomRegistry.GetPlayer(PlayerController.Local.LocalCameraHandler.PovPlayer.Ref);
-				if (NetworkBool.op_Implicit(player.Tiny) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Sneaky) || NetworkBool.op_Implicit(player.Camouflage) || player.CamouflageLevelForPovPlayer > 0 || (NetworkBool.op_Implicit(player.Sanctuary) && NetworkBool.op_Implicit(player2.PlayerController.IsWolf)) || (NetworkBool.op_Implicit(player.Isolation) && !NetworkBool.op_Implicit(__instance.IsWolf) && !player.IsCurrentlyPlayedOrObserved && player2.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Zombie) || (NetworkBool.op_Implicit(player2.Isolation) && !NetworkBool.op_Implicit(player.PlayerController.IsWolf) && !player.IsCurrentlyPlayedOrObserved) || (player.Accessory is AccessoryBoots && !NetworkBool.op_Implicit(player.PlayerController.IsWolf)) || (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Spotter && NetworkBool.op_Implicit(player2.PlayerController.IsWolf) && (int)player.PlayerController.Role != 1) || (NetworkBool.op_Implicit(player.Hidden) && NetworkBool.op_Implicit(player2.PlayerController.IsWolf)) || (player.InventorDeviceInfo.IsActive && NetworkBool.op_Implicit(player2.PlayerController.IsWolf)) || (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Predator && NetworkBool.op_Implicit(player.PlayerController.IsWolf)))
+				if (NetworkBool.op_Implicit(player.Tiny) || NetworkBool.op_Implicit(player.Phasing) || NetworkBool.op_Implicit(player.Sneaky) || NetworkBool.op_Implicit(player.Camouflage) || player.CamouflageLevelForPovPlayer > 0 || (NetworkBool.op_Implicit(player.Sanctuary) && NetworkBool.op_Implicit(player2.PlayerController.IsWolf)) || (NetworkBool.op_Implicit(player.Isolation) && !NetworkBool.op_Implicit(__instance.IsWolf) && !player.IsCurrentlyPlayedOrObserved && player2.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Zombie) || (NetworkBool.op_Implicit(player2.Isolation) && !NetworkBool.op_Implicit(player.PlayerController.IsWolf) && !player.IsCurrentlyPlayedOrObserved) || (player.Accessory is AccessoryBoots && !NetworkBool.op_Implicit(player.PlayerController.IsWolf)) || (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Spotter && NetworkBool.op_Implicit(player2.PlayerController.IsWolf) && (int)player.PlayerController.Role != 1) || (NetworkBool.op_Implicit(player.Hidden) && NetworkBool.op_Implicit(player2.PlayerController.IsWolf)) || (player.InventorDeviceInfo.IsActive && NetworkBool.op_Implicit(player2.PlayerController.IsWolf)))
 				{
-					return false;
+					goto IL_0207;
+				}
+				if (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Predator && NetworkBool.op_Implicit(player.PlayerController.IsWolf))
+				{
+					TickTimer curseTimer = player.CurseTimer;
+					if (!((TickTimer)(ref curseTimer)).IsRunning)
+					{
+						goto IL_0207;
+					}
 				}
 			}
 			Traverse<bool> val = Traverse.Create((object)__instance).Field<bool>("_isPlayingFootstep");
@@ -152,6 +162,8 @@ internal class FootstepsPatch
 					}
 				}
 			}
+			return false;
+			IL_0207:
 			return false;
 		}
 		catch (Exception ex)

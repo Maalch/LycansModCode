@@ -22,6 +22,7 @@
     <Reference Include="Fusion.Runtime" />
     <Reference Include="0Harmony" />
     <Reference Include="UnityEngine.AnimationModule" />
+    <Reference Include="UnityEngine.AssetBundleModule" />
     <Reference Include="UnityEngine.UI" />
     <Reference Include="Unity.Localization" />
     <Reference Include="Unity.TextMeshPro" />
@@ -32,7 +33,6 @@
     <Reference Include="Unity.RenderPipelines.Core.Runtime" />
     <Reference Include="Fusion.Sockets" />
     <Reference Include="BepInEx" />
-    <Reference Include="UnityEngine.AssetBundleModule" />
     <Reference Include="UnityEngine.UIModule" />
     <Reference Include="Unity.RenderPipelines.Universal.Runtime" />
     <Reference Include="DynamicSmokeSystem" />

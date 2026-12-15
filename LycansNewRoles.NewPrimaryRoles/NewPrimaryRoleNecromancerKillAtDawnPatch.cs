@@ -28,6 +28,7 @@ internal class NewPrimaryRoleNecromancerKillAtDawnPatch
 		//IL_0215: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0245: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0256: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0277: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			if ((Object)(object)PlayerController.Local.LocalCameraHandler.PovPlayer != (Object)null)
@@ -65,6 +66,10 @@ internal class NewPrimaryRoleNecromancerKillAtDawnPatch
 					player.Stats.UpdateDeathType("HUNT_FAILED");
 					player.PlayerController.Rpc_Kill(PlayerRef.None);
 					VoodooManager.Instance.VoodooActive = NetworkBool.op_Implicit(false);
+				}
+				if (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Inquisitor)
+				{
+					player.NewPrimaryRoleUniqueBool = NetworkBool.op_Implicit(false);
 				}
 			}
 		}

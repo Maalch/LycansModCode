@@ -397,7 +397,7 @@ internal class MovementSpeedChangesPatch
 					((Quaternion)(ref rotation2)).eulerAngles = new Vector3(0f, ((Quaternion)(ref rotation2)).eulerAngles.y, ((Quaternion)(ref rotation2)).eulerAngles.z);
 					((Component)component).transform.rotation = rotation2;
 					float num5 = 0f;
-					num5 = ((player.PrimaryRolePower != PlayerCustom.PlayerPrimaryRolePower.Inquisitor) ? (NetworkBool.op_Implicit(value.IsWolf) ? 9f : 5f) : (NetworkBool.op_Implicit(player.Fleeing) ? 4.5f : 3.2f));
+					num5 = ((player.PrimaryRolePower != PlayerCustom.PlayerPrimaryRolePower.Inquisitor) ? (NetworkBool.op_Implicit(value.IsWolf) ? 9f : 5f) : (NetworkBool.op_Implicit(player.Fleeing) ? 4.5f : 3.1f));
 					Vector3 val4 = ((Component)component).transform.forward * y + ((Component)component).transform.right * x;
 					((Vector3)(ref val4)).Normalize();
 					val.Value = Maths.Lerp(val.Value, x * ((NetworkCharacterControllerPrototypeCustom)component).maxSpeed * num5 * 8f, ((SimulationBehaviour)__instance).Runner.DeltaTime * 8.9f);

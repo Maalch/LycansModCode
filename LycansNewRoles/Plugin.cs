@@ -19,7 +19,7 @@ using UnityEngine;
 
 namespace LycansNewRoles;
 
-[BepInPlugin("LycansNewRoles", "Lycans New Roles", "0.386")]
+[BepInPlugin("LycansNewRoles", "Lycans New Roles", "0.389")]
 public class Plugin : BaseUnityPlugin
 {
 	public static NetworkObject NetworkObject;
@@ -145,6 +145,8 @@ public class Plugin : BaseUnityPlugin
 	public const string SoundPolymorph = "Polymorph";
 
 	public const string SoundGuardAttack = "GuardAttack";
+
+	public const string SoundEnragedTransformation = "EnragedTransformation";
 
 	public const string SoundSheepTalking1 = "SheepTalking1";
 
@@ -274,10 +276,10 @@ public class Plugin : BaseUnityPlugin
 		//IL_21b6: Unknown result type (might be due to invalid IL or missing references)
 		//IL_21e4: Unknown result type (might be due to invalid IL or missing references)
 		//IL_2200: Unknown result type (might be due to invalid IL or missing references)
-		//IL_39fc: Unknown result type (might be due to invalid IL or missing references)
-		//IL_3a82: Unknown result type (might be due to invalid IL or missing references)
-		//IL_330b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_334d: Unknown result type (might be due to invalid IL or missing references)
+		//IL_3824: Unknown result type (might be due to invalid IL or missing references)
+		//IL_38aa: Unknown result type (might be due to invalid IL or missing references)
+		//IL_333b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_337d: Unknown result type (might be due to invalid IL or missing references)
 		try
 		{
 			NewEffects.Clear();
@@ -799,6 +801,8 @@ public class Plugin : BaseUnityPlugin
 			PlayerPolymorphComponent.PolymorphEffectPrefab.SetActive(false);
 			PlayerCustom.GuardAttackParticleSystemPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("GuardAttackParticleSystem"));
 			PlayerCustom.GuardAttackParticleSystemPrefab.SetActive(false);
+			PlayerGuardComponent.GuardIconPrefab = Object.Instantiate<GameObject>(NewRolesCoreBundle.LoadAsset<GameObject>("GuardIcon"));
+			PlayerGuardComponent.GuardIconPrefab.SetActive(false);
 			MinimapPlayerComponent.MinimapPlayerPrefab = Object.Instantiate<GameObject>(NewMapsCoreBundle.LoadAsset<GameObject>("MinimapPlayer"));
 			MinimapPlayerComponent.MinimapPlayerPrefab.AddComponent<MinimapPlayerComponent>();
 			MinimapPlayerComponent.MinimapPlayerPrefab.SetActive(false);
@@ -1003,6 +1007,7 @@ public class Plugin : BaseUnityPlugin
 			AddSoundIfNeeded("ConfusionStun");
 			AddSoundIfNeeded("Polymorph");
 			AddSoundIfNeeded("GuardAttack");
+			AddSoundIfNeeded("EnragedTransformation");
 			AddSoundIfNeeded("SheepTalking1");
 			AddSoundIfNeeded("SheepTalking2");
 			AddSoundIfNeeded("SheepTalking3");
@@ -1095,21 +1100,7 @@ public class Plugin : BaseUnityPlugin
 							characterSkin.SkinTextures.Add(skinBundle.LoadAsset<Texture>(item2));
 							Logger.LogInfo((object)("Added skin texture: " + item2));
 						}
-						characterSkin.SkinPetrified = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_petrified.png");
-						characterSkin.SkinZombified = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_zombie.png");
-						characterSkin.SkinPoisoned = skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_poison.png");
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_blue.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_green.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_yellow.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_red.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_cyan.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_pink.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_orange.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_gray.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_purple.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_brown.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_lemon.png"));
-						characterSkin.TopTextures.Add(skinBundle.LoadAsset<Texture>(assetTexturePrefix + "_darkblue.png"));
+						characterSkin.LoadTextures(skinBundle, assetTexturePrefix);
 						Skins.Add(characterSkin);
 						Logger.LogInfo((object)("Added skin: " + ((object)characterSkin.SkinMeshRenderer)?.ToString() + " as index " + Skins.IndexOf(characterSkin)));
 					}
@@ -1206,6 +1197,8 @@ public class Plugin : BaseUnityPlugin
 		DestroyComponentIfExists<PlayerHeartSeethroughComponent>(val);
 		DestroyComponentIfExists<PlayerLocalEachSecondTimerComponent>(val);
 		DestroyComponentIfExists<PlayerAskForSpeechIconComponent>(val);
+		DestroyComponentIfExists<PlayerPolymorphComponent>(val);
+		DestroyComponentIfExists<PlayerGuardComponent>(val);
 		PlayerIllusionNetworkCharacterController playerIllusionNetworkCharacterController = val.AddComponent<PlayerIllusionNetworkCharacterController>();
 		((NetworkCharacterControllerPrototypeCustom)playerIllusionNetworkCharacterController).acceleration = 500f;
 		((NetworkCharacterControllerPrototypeCustom)playerIllusionNetworkCharacterController).braking = 500f;
@@ -1276,6 +1269,8 @@ public class Plugin : BaseUnityPlugin
 		DestroyComponentIfExists<PlayerGlowingChangesComponent>(val5);
 		DestroyComponentIfExists<PlayerHeartSeethroughComponent>(val5);
 		DestroyComponentIfExists<PlayerAskForSpeechIconComponent>(val5);
+		DestroyComponentIfExists<PlayerPolymorphComponent>(val5);
+		DestroyComponentIfExists<PlayerGuardComponent>(val5);
 		list = new List<GameObject>();
 		for (int k = 0; k < val5.transform.childCount; k++)
 		{

@@ -360,7 +360,7 @@ internal class CheckHungerPatch
 							float num4 = 1f;
 							if (player.PrimaryRolePower == PlayerCustom.PlayerPrimaryRolePower.Enraged)
 							{
-								num4 = 1.75f;
+								num4 = 2f;
 							}
 							player.IncreaseHealth(3.5f * num4 * ((SimulationBehaviour)__instance).Runner.DeltaTime);
 						}

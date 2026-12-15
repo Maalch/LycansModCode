@@ -383,83 +383,83 @@ public class GameManagerCustom : NetworkBehaviour
 		//IL_004d: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0052: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0040: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1557: Unknown result type (might be due to invalid IL or missing references)
+		//IL_15ad: Unknown result type (might be due to invalid IL or missing references)
 		//IL_012b: Unknown result type (might be due to invalid IL or missing references)
-		//IL_18de: Unknown result type (might be due to invalid IL or missing references)
-		//IL_17dc: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1934: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1832: Unknown result type (might be due to invalid IL or missing references)
 		//IL_027c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_17f4: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1811: Unknown result type (might be due to invalid IL or missing references)
+		//IL_184a: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1867: Unknown result type (might be due to invalid IL or missing references)
 		//IL_03a9: Unknown result type (might be due to invalid IL or missing references)
 		//IL_058b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0590: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1836: Unknown result type (might be due to invalid IL or missing references)
-		//IL_183c: Invalid comparison between Unknown and I4
+		//IL_188c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1892: Invalid comparison between Unknown and I4
 		//IL_05b0: Unknown result type (might be due to invalid IL or missing references)
 		//IL_05df: Unknown result type (might be due to invalid IL or missing references)
 		//IL_05f0: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0178: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0189: Unknown result type (might be due to invalid IL or missing references)
-		//IL_15f3: Unknown result type (might be due to invalid IL or missing references)
-		//IL_15f8: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d0a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d0f: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e73: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e78: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1649: Unknown result type (might be due to invalid IL or missing references)
+		//IL_164e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d60: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d65: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ec9: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0ece: Unknown result type (might be due to invalid IL or missing references)
 		//IL_070f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0618: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0641: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02ce: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02df: Unknown result type (might be due to invalid IL or missing references)
 		//IL_02f2: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1885: Unknown result type (might be due to invalid IL or missing references)
-		//IL_18a0: Unknown result type (might be due to invalid IL or missing references)
-		//IL_160e: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1613: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d26: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d30: Unknown result type (might be due to invalid IL or missing references)
+		//IL_18db: Unknown result type (might be due to invalid IL or missing references)
+		//IL_18f6: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1664: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1669: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d7c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d86: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01e2: Unknown result type (might be due to invalid IL or missing references)
 		//IL_01e8: Invalid comparison between Unknown and I4
 		//IL_0770: Unknown result type (might be due to invalid IL or missing references)
 		//IL_077c: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1665: Unknown result type (might be due to invalid IL or missing references)
-		//IL_166a: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1687: Unknown result type (might be due to invalid IL or missing references)
+		//IL_16bb: Unknown result type (might be due to invalid IL or missing references)
+		//IL_16c0: Unknown result type (might be due to invalid IL or missing references)
+		//IL_16dd: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0410: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0421: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0434: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e39: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1152: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0ec6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0eef: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f00: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e8f: Unknown result type (might be due to invalid IL or missing references)
+		//IL_11a8: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f1c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f45: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f56: Unknown result type (might be due to invalid IL or missing references)
 		//IL_084f: Unknown result type (might be due to invalid IL or missing references)
 		//IL_04fd: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0bac: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0d9d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0fae: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0f28: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1013: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1024: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0df3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1004: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0f7e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_1069: Unknown result type (might be due to invalid IL or missing references)
+		//IL_107a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0a8a: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0a9b: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0ab2: Unknown result type (might be due to invalid IL or missing references)
 		//IL_0ada: Unknown result type (might be due to invalid IL or missing references)
 		//IL_08db: Unknown result type (might be due to invalid IL or missing references)
-		//IL_126d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1273: Invalid comparison between Unknown and I4
-		//IL_0f91: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0dbd: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12c3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12c9: Invalid comparison between Unknown and I4
+		//IL_0fe7: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e13: Unknown result type (might be due to invalid IL or missing references)
 		//IL_04b6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0c59: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0cb6: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0cc7: Unknown result type (might be due to invalid IL or missing references)
-		//IL_0e18: Unknown result type (might be due to invalid IL or missing references)
-		//IL_12a8: Unknown result type (might be due to invalid IL or missing references)
-		//IL_146d: Unknown result type (might be due to invalid IL or missing references)
-		//IL_14d5: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1315: Unknown result type (might be due to invalid IL or missing references)
-		//IL_1326: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0c27: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0e6e: Unknown result type (might be due to invalid IL or missing references)
+		//IL_12fe: Unknown result type (might be due to invalid IL or missing references)
+		//IL_14c3: Unknown result type (might be due to invalid IL or missing references)
+		//IL_152b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_136b: Unknown result type (might be due to invalid IL or missing references)
+		//IL_137c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d0c: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0d1d: Unknown result type (might be due to invalid IL or missing references)
 		if (!((SimulationBehaviour)this).Runner.IsServer)
 		{
 			return;
@@ -675,7 +675,7 @@ public class GameManagerCustom : NetworkBehaviour
 					{
 						break;
 					}
-					playerCustom.PrimaryRolePowerCurrentMaterials = Mathf.Max(0, playerCustom.PrimaryRolePowerCurrentMaterials - 4);
+					playerCustom.PrimaryRolePowerCurrentMaterials = Mathf.Max(0, playerCustom.PrimaryRolePowerCurrentMaterials - 5);
 					if (playerCustom.PrimaryRolePowerCurrentMaterials <= 0)
 					{
 						playerCustom.NewPrimaryRoleUniqueBool = NetworkBool.op_Implicit(false);
@@ -683,11 +683,14 @@ public class GameManagerCustom : NetworkBehaviour
 					IEnumerable<PlayerCustom> enumerable4 = PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != player.Ref && NetworkBool.op_Implicit(o.PlayerController.IsWolf) && !NetworkBool.op_Implicit(o.MarkedByInquisitor) && Vector3.Distance(((Component)playerCustom.AstralSpirit).transform.position, ((Component)o.PlayerController).transform.position) <= 3f);
 					foreach (PlayerCustom item5 in enumerable4)
 					{
-						PlayerCustom.ApplyEffectToPlayer(item5.PlayerController, "LycansNewRoles.EffectBanished", ((SimulationBehaviour)playerCustom).Runner, 1f, 5f);
-						PlayerCustom.ApplyEffectToPlayer(item5.PlayerController, "LycansNewRoles.EffectBlind", ((SimulationBehaviour)playerCustom).Runner, 1f, 9f);
-						item5.GrantResilience(12f);
+						PlayerCustom.ApplyEffectToPlayer(item5.PlayerController, "LycansNewRoles.EffectBanished", ((SimulationBehaviour)playerCustom).Runner, 1f, 4f);
+						item5.GrantResilience(10f);
 						item5.MarkedByInquisitor = NetworkBool.op_Implicit(true);
 						PlayerCustom.ApplyEffectToPlayer(playerCustom.PlayerController, "LycansNewRoles.EffectFleeing", ((SimulationBehaviour)playerCustom).Runner, 1f, 6f);
+						foreach (PlayerCustom item6 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != player.Ref && !NetworkBool.op_Implicit(o.PlayerController.IsWolf) && Vector3.Distance(((Component)playerCustom.AstralSpirit).transform.position, ((Component)o.PlayerController).transform.position) <= 10f))
+						{
+							PlayerCustom.ApplyEffectToPlayer(item6.PlayerController, "LycansNewRoles.EffectFleeing", ((SimulationBehaviour)playerCustom).Runner, 1f, 6f);
+						}
 						GameManager.Rpc_BroadcastFollowSound(((SimulationBehaviour)playerCustom).Runner, NetworkString<_16>.op_Implicit("Banish"), ((Component)item5.PlayerController).transform.position, 10f, 0.7f);
 					}
 					break;
@@ -740,9 +743,9 @@ public class GameManagerCustom : NetworkBehaviour
 				case PlayerCustom.PlayerPrimaryRolePower.Ritualist:
 				{
 					float num19 = 0f;
-					foreach (PlayerCustom item6 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != player.Ref))
+					foreach (PlayerCustom item7 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != player.Ref))
 					{
-						float num20 = Vector3.Distance(((Component)player).transform.position, ((Component)item6.PlayerController).transform.position);
+						float num20 = Vector3.Distance(((Component)player).transform.position, ((Component)item7.PlayerController).transform.position);
 						float num21 = 25f * BalancingValues.DistanceMultiplierByMap(GameManager.Instance.MapID);
 						if (num20 <= num21)
 						{
@@ -784,9 +787,9 @@ public class GameManagerCustom : NetworkBehaviour
 				if (Instance.EventsManager.CurrentEvent == EventsManager.EventType.Plague && (int)playerCustom.PlayerController.Role != 1 && playerCustom.NewPrimaryRole != PlayerCustom.PlayerNewPrimaryRole.Lover && !playerCustom.IsOutOfTheWorld && !NetworkBool.op_Implicit(playerCustom.Dying))
 				{
 					float num25 = 0.4f;
-					foreach (PlayerCustom item7 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != player.Ref))
+					foreach (PlayerCustom item8 in PlayerCustomRegistry.Where((PlayerCustom o) => !NetworkBool.op_Implicit(o.PlayerController.IsDead) && o.Ref != player.Ref))
 					{
-						float num26 = Vector3.Distance(((Component)player).transform.position, ((Component)item7.PlayerController).transform.position);
+						float num26 = Vector3.Distance(((Component)player).transform.position, ((Component)item8.PlayerController).transform.position);
 						float num27 = 10f * BalancingValues.DistanceMultiplierByMap(GameManager.Instance.MapID);
 						if (num26 <= num27)
 						{
